@@ -19,6 +19,9 @@ $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 
 # RR flags
 TARGET_EXCLUDES_AUDIOFX := true
+TARGET_SUPPORTS_BLUR := true
+TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
 TARGET_HAS_UDFPS := true
 WITH_GMS := true
 WITH_DUCK_RKP := true
