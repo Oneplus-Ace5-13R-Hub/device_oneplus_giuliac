@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2016-2023 crDroid Android Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="device_title">OnePlus Settings</string>
+    <string name="device_summary">Extra settings for OnePlus 15</string>
+
+    <!-- App picker -->
+    <string name="notification_slider_app_none">No app selected</string>
+    <string name="notification_slider_app_dialog_title">Select app</string>
+    <string name="notification_slider_app_clear">Clear</string>
+
+    <!-- Gaming category -->
+    <string name="gaming_category_title">Gaming</string>
+    <string name="gaming_category_summary">Extra settings for gamers</string>
+
+    <!-- Battery category -->
+    <string name="battery_category_title">Battery</string>
+    <string name="fast_charging_title">Fast charging</string>
+    <string name="fast_charging_summary">Allow full-speed SuperVOOC</string>
+    <string name="night_charging_title">Night mode</string>
+    <string name="night_charging_summary">Limit charging current to 1.5A</string>
+
+    <!-- Bypass chargings -->
+    <string name="bypass_charging_category_title" translatable="false">@string/bypass_charging_title</string>
+    <string name="bypass_charging_title">Bypass charging</string>
+    <string name="bypass_charging_summary">Supply power directly to the phone</string>
+    <string name="bypass_charging_info_title">Bypass charging supplies power directly to the board, instead of the battery, helping to reduce device heat, when running demanding applications like games.</string>
+    <string name="bypass_charging_unavailable">Bypass charging is not supported on this device</string>
+    <string name="bypass_charging_enabled">Enabled</string>
+    <string name="bypass_charging_disabled">Disabled</string>
+    <string name="bypass_charging_error">It was not possible to change Bypass Charging status. Please, try again later.</string>
+    <string name="bypass_charging_target_title">Target level</string>
+    <string name="bypass_charging_target_summary">Battery will charge until it reaches target level, then bypass charging will be activated.</string>
+    <string name="bypass_charging_waiting">Waiting for target level</string>
+    <string name="bypass_charging_waiting_for_target">Waiting to reach %d%%</string>
+    <string name="bypass_charging_waiting_for_app">Waiting to reach %2$d%% for %1$s</string>
+    <string name="bypass_charging_waiting_for_app_fallback">Waiting to reach %d%% for app</string>
+    <string name="bypass_charging_progress">Charging: %1$d%% / %2$d%%</string>
+    <string name="bypass_charging_progress_for_app">Charging for %3$s: %1$d%% / %2$d%%</string>
+    <string name="bypass_charging_progress_for_app_fallback">Charging for app: %1$d%% / %2$d%%</string>
+    <string name="bypass_charging_app_picker_title">Auto-enable bypass charging for the following apps</string>
+    <string name="add_bypass_charging_package_title">Add app to the bypass list</string>
+    <string name="bypass_app_monitor_title">Bypass charging monitor service</string>
+    <string name="bypass_app_monitor_desc">Checking if bypass charging should be enabled for currently active app</string>
+    <string name="bypass_notification_title">Bypass charging on</string>
+    <string name="bypass_notification_text">Running on the charger. The battery stays at %1$d%%.</string>
+    <string name="bypass_notification_app">Running on the charger while %1$s is open.</string>
+    <string name="bypass_notification_turn_off">Turn off</string>
+    <!-- Bypass notification text -->
+    <string name="bypass_notif_idle">Status: idle</string>
+    <!-- Global ON -->
+    <string name="bypass_notif_global_on">
+    Status: on&#10;Bypass mode: global
+    </string>
+    <!-- Global WAITING: args = target, current -->
+    <string name="bypass_notif_global_waiting">
+    Status: waiting for target&#10;Target: %1$d%%&#10;Current battery level: %2$d%%&#10;Bypass mode: global
+    </string>
+    <!-- App list present but no bypass app in foreground -->
+    <string name="bypass_notif_waiting_app">
+    Status: waiting for app&#10;Bypass mode: bypass list
+    </string>
+    <!-- App WAITING: args = appLabel, target, current -->
+    <string name="bypass_notif_app_waiting">
+    Status: waiting for target for %1$s&#10;Target: %2$d%%&#10;Current battery level: %3$d%%&#10;Bypass mode: bypass list
+    </string>
+    <!-- App ON: args = appLabel -->
+    <string name="bypass_notif_app_on">
+    Status: on for %1$s&#10;Bypass mode: bypass list
+    </string>
+    <!-- Bypass charging manager notification lines -->
+    <string name="bc_status_on">Status: on</string>
+    <string name="bc_status_waiting_for_target">Status: waiting for target</string>
+    <string name="bc_status_waiting_for_target_for_app">Status: waiting for target for %1$s</string>
+    <string name="bc_status_on_for_app">Status: on for %1$s</string>
+    <string name="bc_status_waiting_for_app">Status: waiting for app</string>
+    <string name="bc_status_idle">Status: idle</string>
+    <string name="bc_target_with_value">Target: %1$d%%</string>
+    <string name="bc_current_level_with_value">Current battery level: %1$d%%</string>
+    <string name="bc_mode_global">Bypass mode: global</string>
+    <string name="bc_mode_list">Bypass mode: bypass list</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Value: <xliff:g id="v">%s</xliff:g></string>
+    <string name="custom_seekbar_default_value">by default</string>
+    <string name="custom_seekbar_default_value_to_set">Default value: <xliff:g id="v">%s</xliff:g>\nLong tap to set</string>
+    <string name="custom_seekbar_default_value_is_set">Default value is set</string>
+
+    <!-- GameBar -->
+    <string name="game_bar_title">GameBar</string>
+    <string name="game_bar_summary">Enable the system overlay (FPS, Temp, etc.)</string>
+    <string name="overlay_permission_required">Overlay permission is required</string>
+    <string name="overlay_permission_granted">Overlay permission granted</string>
+    <string name="overlay_permission_denied">Overlay permission denied</string>
+    <string name="game_bar_tile_label">GameBar</string>
+    <string name="game_bar_tile_description">Toggle the game overlay</string>
+    <string name="game_bar_overlay_features_title">Overlay Features</string>
+    <string name="game_bar_enable">Enable GameBar Overlay</string>
+    <string name="game_bar_enable_summary">Show performance metrics overlay in-game</string>
+    <string name="game_bar_stats_display">Stats Display</string>
+    <string name="game_bar_fps_enable">FPS</string>
+    <string name="game_bar_fps_enable_summary">Show current frames per second</string>
+    <string name="game_bar_fps_method_title">FPS Measurement Method</string>
+    <string name="game_bar_fps_method_select_title">Select FPS Method</string>
+    <string name="game_bar_fps_method_select_summary">Choose between the New API method (default) and Legacy Sysfs</string>
+    <string name="game_bar_temp_enable">Battery Temperature</string>
+    <string name="game_bar_temp_enable_summary">Show device battery temperature</string>
+    <string name="game_bar_cpu_usage_enable">CPU Usage</string>
+    <string name="game_bar_cpu_usage_enable_summary">Show CPU usage percentage</string>
+    <string name="game_bar_cpu_clock_enable">CPU Clock Speeds</string>
+    <string name="game_bar_cpu_clock_enable_summary">Show CPU clock speeds for each core</string>
+    <string name="game_bar_cpu_temp_enable">CPU Temperature</string>
+    <string name="game_bar_cpu_temp_enable_summary">Show CPU temperature from thermal zone</string>
+    <string name="game_bar_ram_enable">RAM Usage</string>
+    <string name="game_bar_ram_enable_summary">Show RAM usage in MB</string>
+    <string name="game_bar_gpu_usage_enable">GPU Usage</string>
+    <string name="game_bar_gpu_usage_enable_summary">Show GPU usage percentage</string>
+    <string name="game_bar_gpu_clock_enable">GPU Clock Speed</string>
+    <string name="game_bar_gpu_clock_enable_summary">Show current GPU frequency</string>
+    <string name="game_bar_gpu_temp_enable">GPU Temperature</string>
+    <string name="game_bar_gpu_temp_enable_summary">Show GPU temperature</string>
+    <string name="game_bar_customization_title">Customization</string>
+    <string name="game_bar_ui_customization">UI Customization</string>
+    <string name="game_bar_position">Overlay Position</string>
+    <string name="game_bar_position_summary">Select where the overlay appears on screen</string>
+    <string name="game_bar_reset_position">Reset Position</string>
+    <string name="game_bar_reset_position_summary">Return overlay to top-left corner</string>
+    <string name="game_bar_split_mode">Layout Mode</string>
+    <string name="game_bar_split_config_title">Split Config</string>
+    <string name="game_bar_split_mode_summary">Choose how stats are arranged (Stacked or Side-by-Side)</string>
+    <string name="game_bar_text_size">Text Size</string>
+    <string name="game_bar_text_size_summary">Adjust overlay text size (toggle overlay to preview)</string>
+    <string name="game_bar_background_alpha">Background Transparency</string>
+    <string name="game_bar_background_alpha_summary">Adjust overlay background opacity (0-100%)</string>
+    <string name="game_bar_corner_radius">Corner Radius</string>
+    <string name="game_bar_corner_radius_summary">Adjust how rounded overlay corners are</string>
+    <string name="game_bar_padding">Padding</string>
+    <string name="game_bar_padding_summary">Adjust space around stats</string>
+    <string name="game_bar_item_spacing">Item Spacing</string>
+    <string name="game_bar_item_spacing_summary">Adjust spacing between stat lines</string>
+    <string name="game_bar_title_color">Title Color</string>
+    <string name="game_bar_title_color_summary">Color for the labels</string>
+    <string name="game_bar_value_color">Value Color</string>
+    <string name="game_bar_value_color_summary">Color for the numeric values</string>
+    <string name="game_bar_update_interval">Update Interval</string>
+    <string name="game_bar_update_interval_summary">How often overlay refreshes values (milliseconds)</string>
+    <string name="game_bar_gesture_title">Overlay Gesture Controls</string>
+    <string name="game_bar_gestures">Gesture Controls</string>
+    <string name="game_bar_single_tap_toggle">Single Tap Toggle</string>
+    <string name="game_bar_single_tap_toggle_summary">Tap overlay to switch between stacked and side-by-side layout</string>
+    <string name="game_bar_doubletap_capture">Double Tap Capture</string>
+    <string name="game_bar_doubletap_capture_summary">Double-tap overlay to start/stop capture logs</string>
+    <string name="game_bar_longpress_enable">Long Press Settings</string>
+    <string name="game_bar_longpress_enable_summary">Long-press overlay to open GameBar settings</string>
+    <string name="game_bar_longpress_timeout">Long Press Duration</string>
+    <string name="game_bar_longpress_timeout_summary">How long to hold before settings open (milliseconds)</string>
+    <string name="game_bar_capture_title">Capture Logs</string>
+    <string name="game_bar_data_capture">Data Capture</string>
+    <string name="game_bar_capture_start">Start Logging</string>
+    <string name="game_bar_capture_start_summary">Begin capturing FPS and performance metrics</string>
+    <string name="game_bar_capture_stop">Stop Logging</string>
+    <string name="game_bar_capture_stop_summary">Stop capturing performance data</string>
+    <string name="game_bar_capture_export">Export Log Data</string>
+    <string name="game_bar_capture_export_summary">Save captured data as CSV file</string>
+    <string name="game_bar_auto_enable_title">Auto-Enable Apps for GameBar</string>
+    <string name="game_bar_add_packages_summary">Add apps that should auto-enable GameBar</string>
+    <string name="game_bar_applications">Applications</string>
+    <string name="game_bar_position_top_left">Top Left</string>
+    <string name="game_bar_position_top_center">Top Center</string>
+    <string name="game_bar_position_top_right">Top Right</string>
+    <string name="game_bar_position_bottom_left">Bottom Left</string>
+    <string name="game_bar_position_bottom_center">Bottom Center</string>
+    <string name="game_bar_position_bottom_right">Bottom Right</string>
+    <string name="game_bar_position_draggable">Draggable</string>
+    <string name="game_bar_split_mode_stacked">Stacked (Vertical)</string>
+    <string name="game_bar_split_mode_side_by_side">Side-by-Side (Horizontal)</string>
+    <string name="game_bar_color_white">White</string>
+    <string name="game_bar_color_black">Black</string>
+    <string name="game_bar_color_red">Red</string>
+    <string name="game_bar_color_green">Green</string>
+    <string name="game_bar_color_blue">Blue</string>
+    <string name="game_bar_color_yellow">Yellow</string>
+    <string name="game_bar_color_cyan">Cyan</string>
+    <string name="game_bar_color_magenta">Magenta</string>
+    <string name="game_bar_color_light_gray">Light Gray</string>
+    <string name="game_bar_color_dark_gray">Dark Gray</string>
+    <string name="game_bar_update_interval_fast">500ms (Fast)</string>
+    <string name="game_bar_update_interval_normal">1000ms (Normal)</string>
+    <string name="game_bar_update_interval_slow">2000ms (Slow)</string>
+    <string name="game_bar_update_interval_very_slow">3000ms (Very Slow)</string>
+    <string name="game_bar_longpress_timeout_very_fast">500ms (Very Fast)</string>
+    <string name="game_bar_longpress_timeout_fast">1000ms (Fast)</string>
+    <string name="game_bar_longpress_timeout_normal">1500ms (Normal)</string>
+    <string name="game_bar_longpress_timeout_slow">2000ms (Slow)</string>
+
+    <!-- Display -->
+    <string name="display_category_title">Display</string>
+
+    <!-- One-Pulse PWM (Classic) mode -->
+    <string name="onepulse_pwm_mode_title">One-Pulse PWM</string>
+    <string name="onepulse_pwm_mode_summary">Use one-pulse, DC-like dimming at low brightness too, instead of high-frequency PWM. Works at 120 Hz and below and skips the dimmest levels</string>
+
+    <!-- HBM -->
+    <string name="hbm_category_title" translatable="false">@string/hbm_title</string>
+    <string name="hbm_title">HBM</string>
+    <string name="hbm_summary">High Brightness Mode</string>
+    <string name="sunlight_boost_title">Auto sunlight boost</string>
+    <string name="sunlight_boost_summary">Boost to peak panel brightness in direct sunlight (above 40,000 lux), like stock. Releases below 20,000 lux</string>
+    <string name="hbm_unavailable">High Brightness Mode is not supported on this device</string>
+    <string name="hbm_warning_title">Warning</string>
+    <string name="hbm_warning_summary">HBM accelerates cumulative panel degradation. So use it only when necessary and for short periods of time.\n</string>
+    <string name="hbm_btn_enable">Enable</string>
+    <string name="hbm_warning_dont_show_again">Don\'t show this warning again</string>
+
+    <!-- AOD brightness (stock: 10 nits default, 50 nits optional high) -->
+    <string name="aod_high_brightness_title">High brightness AOD</string>
+    <string name="aod_high_brightness_summary">Use 50 nits for Always On Display instead of the default 10 nits</string>
+
+    <!-- Refresh Rate Settings -->
+    <string name="refresh_rate_title">Refresh rate</string>
+    <string name="refresh_rate_app_title">Per-App Refresh Rate</string>
+    <string name="refresh_rate_app_summary">Customize refresh rate per application</string>
+    <string name="refresh_rate_settings">Display Refresh Rate</string>
+    <string name="refresh_rate_global_title">Global Refresh Rate</string>
+    <string name="refresh_rate_global_summary">Default refresh rate for all apps</string>
+    <string name="refresh_rate_overrides_title">Per-App Overrides</string>
+    <string name="refresh_rate_app_title_dialog">Select Refresh Rate</string>
+    <string name="no_app_overrides">No app-specific overrides configured</string>
+    <string name="ltpo_title">LTPO (adaptive refresh rate)</string>
+    <string name="ltpo_summary">Allow the panel to self-refresh at low rates (down to 1 Hz) when the screen is idle, saving power</string>
+    <string name="ltpo_tile_label">LTPO</string>
+    <string name="ltpo_tile_description">Toggle adaptive (LTPO) refresh rate</string>
+    <string name="ltpo_adaptive">Adaptive</string>
+    <string name="ltpo_fixed">Fixed</string>
+    <string name="refresh_rate_auto">Auto</string>
+    <string name="refresh_rate_60hz" translatable="false"> 60 Hz</string>
+    <string name="refresh_rate_90hz" translatable="false"> 90 Hz</string>
+    <string name="refresh_rate_120hz" translatable="false">120 Hz</string>
+    <string name="refresh_rate_144hz" translatable="false">144 Hz</string>
+    <string name="refresh_rate_165hz" translatable="false">165 Hz</string>
+    <string name="refresh_rate_ltpo_title">Refresh rate · LTPO</string>
+    <string name="ltpo_panel_now">Panel now</string>
+    <string name="ltpo_mode_tag">%1$d Hz mode</string>
+    <string name="ltpo_status_unknown">Waiting for the panel</string>
+    <string name="ltpo_status_fixed">Fixed %1$d Hz. LTPO pauses at this rate</string>
+    <string name="ltpo_status_off">Held at %1$d Hz. No idle drop</string>
+    <string name="ltpo_status_full">Full %1$d Hz while things move</string>
+    <string name="ltpo_status_floor">Idle, held at your %1$d Hz floor</string>
+    <string name="ltpo_status_idle">Idle. The panel refreshes once a second</string>
+    <string name="ltpo_status_stepping">Stepping down while nothing moves</string>
+    <string name="ltpo_steps_note">The panel\'s own ADFR steps in this mode.</string>
+    <string name="ltpo_floor_title">Minimum refresh rate</string>
+    <string name="ltpo_floor_auto_summary">Auto · steps down to 1 Hz when nothing moves</string>
+    <string name="ltpo_floor_summary">%1$d Hz · never goes below %1$d Hz</string>
+    <string name="ltpo_floor_off_summary">120 Hz · LTPO off, no idle drop</string>
+    <string name="ltpo_keyguard_title">Lock screen and AOD at 1 Hz</string>
+    <string name="ltpo_keyguard_summary">Let LTPO idle on the lock screen instead of holding 60 Hz</string>
+    <string name="ltpo_overlay_title">Show live rate on screen</string>
+    <string name="ltpo_overlay_summary">Overlay reads the panel, so it shows 1 Hz too</string>
+
+    <!-- HBM/PWM/RefreshRate tile messages -->
+    <string name="hbm_unavailable_pwm_active">PWM is active</string>
+    <string name="refresh_rate_locked_hbm">Locked at 120Hz (HBM)</string>
+
+    <!-- Generic -->
+    <string name="delete">Delete</string>
+    <string name="delete_message">Remove selected item?</string>
+    <string name="add_app">Add Application</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+
+    <!-- Plus Key -->
+    <string name="pluskey_title">Plus Key</string>
+    <string name="pluskey_try_it">Try it</string>
+    <string name="pluskey_try_hint">Press the key now. This card shows what it caught.</string>
+    <string name="pluskey_ring">Ring</string>
+    <string name="pluskey_gesture_press">Press</string>
+    <string name="pluskey_gesture_double">Double press</string>
+    <string name="pluskey_gesture_hold">Long press</string>
+    <string name="pluskey_tab_press">Press</string>
+    <string name="pluskey_tab_double">Double</string>
+    <string name="pluskey_tab_hold">Hold</string>
+    <string name="pluskey_off">Off</string>
+    <string name="pluskey_options">Options</string>
+    <string name="pluskey_action_none">Nothing</string>
+    <string name="pluskey_action_sound">Sound mode</string>
+    <string name="pluskey_action_silent">Silent</string>
+    <string name="pluskey_action_vibrate">Vibrate</string>
+    <string name="pluskey_action_dnd">Do Not Disturb</string>
+    <string name="pluskey_action_flashlight">Flashlight</string>
+    <string name="pluskey_action_camera">Camera</string>
+    <string name="pluskey_action_screenshot">Screenshot</string>
+    <string name="pluskey_action_qr">QR scanner</string>
+    <string name="pluskey_action_assistant">Assistant</string>
+    <string name="pluskey_action_search">Circle to Search</string>
+    <string name="pluskey_action_play_pause">Play / pause</string>
+    <string name="pluskey_action_next_track">Next track</string>
+    <string name="pluskey_action_gamebar">GameBar</string>
+    <string name="pluskey_action_bypass">Bypass charging</string>
+    <string name="pluskey_action_hbm">HBM</string>
+    <string name="pluskey_action_peak">165 Hz boost</string>
+    <string name="pluskey_action_rotate">Auto-rotate</string>
+    <string name="pluskey_action_apps">Open app</string>
+    <string name="pluskey_note_none">This gesture does nothing.</string>
+    <string name="pluskey_note_sound">Steps Ring › Vibrate › Silent. The popup shows where you landed.</string>
+    <string name="pluskey_note_silent">Silent on, press again to go back to the last sound mode.</string>
+    <string name="pluskey_note_vibrate">Vibrate on, press again for ring.</string>
+    <string name="pluskey_note_dnd">Turns Do Not Disturb on or off with your usual rules.</string>
+    <string name="pluskey_note_flashlight">Works with the screen off, the screen stays dark.</string>
+    <string name="pluskey_note_camera">Wakes the phone and opens the camera over the lock screen.</string>
+    <string name="pluskey_note_screenshot">Same capture as power + volume down.</string>
+    <string name="pluskey_note_qr">Opens the QR scanner.</string>
+    <string name="pluskey_note_assistant">Gemini or whichever assistant is the default.</string>
+    <string name="pluskey_note_search">Searches what is on screen. Needs the Google app.</string>
+    <string name="pluskey_note_play_pause">Controls the active player, screen on or off.</string>
+    <string name="pluskey_note_next_track">Skips in the active player, screen on or off.</string>
+    <string name="pluskey_note_gamebar">Shows or hides the GameBar overlay (FPS, temp, load).</string>
+    <string name="pluskey_note_bypass">Toggles bypass charging while plugged in.</string>
+    <string name="pluskey_note_hbm">Peak brightness on or off. Off while One-Pulse PWM is on.</string>
+    <string name="pluskey_note_peak">Pins 165 Hz. Press again to go back to LTPO.</string>
+    <string name="pluskey_note_rotate">Locks or unlocks rotation.</string>
+    <string name="pluskey_note_apps">Pick any app. It opens after you unlock.</string>
+    <string name="pluskey_note_double_wait">Double press is on, so a single press waits 300 ms.</string>
+    <string name="pluskey_camera_mode">Camera mode</string>
+    <string name="pluskey_camera_photo">Photo</string>
+    <string name="pluskey_camera_video">Video</string>
+    <string name="pluskey_camera_selfie">Selfie</string>
+    <string name="pluskey_app">App</string>
+    <string name="pluskey_shutter_title">Shutter in camera apps</string>
+    <string name="pluskey_shutter_summary">In a camera app, a press takes the photo</string>
+    <string name="pluskey_dnd_off">Do Not Disturb off</string>
+    <string name="pluskey_gamebar_on">GameBar on</string>
+    <string name="pluskey_gamebar_off">GameBar off</string>
+    <string name="pluskey_bypass_on">Bypass charging on</string>
+    <string name="pluskey_bypass_off">Bypass charging off</string>
+    <string name="pluskey_hbm_on">HBM on</string>
+    <string name="pluskey_hbm_off">HBM off</string>
+    <string name="pluskey_peak_off">Auto refresh rate</string>
+
+    <!-- Sound & haptics -->
+    <string name="sound_haptics_category_title">Sound &amp; haptics</string>
+
+    <!-- Haptics -->
+    <string name="haptics_title">O-Haptics</string>
+    <string name="haptics_summary">Touch style, vibration strength, and haptic ringtones</string>
+    <string name="haptics_style_title">How touches feel</string>
+    <string name="haptics_crisp">Crisp</string>
+    <string name="haptics_crisp_summary">Stock def. The OnePlus 15 default.</string>
+    <string name="haptics_gentle">Gentle</string>
+    <string name="haptics_gentle_summary">Stock soft. Same effects, lighter hit.</string>
+    <string name="haptics_richtap_summary">AAC engine. Game and effect haptics.</string>
+    <string name="haptics_intensity_title">Vibration intensity</string>
+    <string name="haptics_touch_vibration">Touch vibration</string>
+    <string name="haptics_ring_vibration">Ring vibration</string>
+    <string name="haptics_notification_vibration">Notification vibration</string>
+    <string name="haptics_alarm_vibration">Alarm vibration</string>
+    <string name="haptics_media_vibration">Media vibration</string>
+    <string name="haptics_off">Off</string>
+    <string name="haptics_light">Light</string>
+    <string name="haptics_medium">Medium</string>
+    <string name="haptics_strong">Strong</string>
+    <string name="haptics_switches_title">Switches</string>
+    <string name="haptics_feedback_title">Haptic feedback</string>
+    <string name="haptics_feedback_summary">Taps and long presses</string>
+    <string name="haptics_system_title">System haptics</string>
+    <string name="haptics_system_summary">Navigation and system actions</string>
+    <string name="haptics_keyboard_title">Keyboard vibration</string>
+    <string name="haptics_keyboard_summary">Keys on the system keyboard and input methods</string>
+    <string name="haptics_gesture_title">Back gesture</string>
+    <string name="haptics_gesture_summary">Vibrate when the back gesture fires</string>
+    <string name="haptics_icon_title">Vibration icon</string>
+    <string name="haptics_icon_summary">Show the vibrate icon in the status bar</string>
+    <string name="haptics_fingerprint_title">Fingerprint vibration</string>
+    <string name="haptics_fingerprint_summary">Vibrate when a fingerprint is recognized or rejected</string>
+    <string name="haptics_op15_crisp">OP15 Crisp</string>
+    <string name="haptics_op15_gentle">OP15 Gentle</string>
+    <string name="haptics_richtap" translatable="false">Richtap</string>
+    <string name="haptics_tag_yaap" translatable="false">YAAP</string>
+    <string name="haptics_tag_qualcomm" translatable="false">Qualcomm</string>
+    <string name="haptics_click">Click</string>
+    <string name="haptics_tick">Tick</string>
+    <string name="haptics_heavy">Heavy</string>
+    <string name="haptics_heavy_click">Heavy click</string>
+    <string name="haptics_ms">%.1f ms</string>
+    <string name="haptics_stage_note">Tap to feel each one. The waves are the OnePlus 15\'s own vibration tables.</string>
+    <string name="haptics_sounds_title">Sounds with haptics</string>
+    <string name="haptics_sounds_summary">OnePlus ringtones and notification sounds vibrate with their melody, in the set tuned to this motor</string>
+    <string name="haptics_motor">%1$d Hz motor · %2$s Hz set</string>
+    <string name="haptics_motor_unknown">%s Hz set</string>
+    <string name="haptics_ringtone">Ringtone</string>
+    <string name="haptics_notification">Notification sound</string>
+    <string name="haptics_alarm">Alarm sound</string>
+    <string name="haptics_none">None</string>
+    <string name="haptics_seconds">%.1f s</string>
+    <string name="haptics_no_vibration">No vibration track</string>
+    <string name="haptics_play">Play</string>
+    <string name="haptics_pause">Pause</string>
+    <string name="haptics_vibration_settings">Vibration &amp; haptics</string>
+    <string name="haptics_vibration_settings_summary">Ring, notification and touch strength</string>
+
+    <!-- Sound effects -->
+    <string name="sound_effects_title">Sound effects</string>
+    <string name="sound_effects_summary">OnePlus AudioX</string>
+    <string name="sound_effects_switch">Use AudioX</string>
+    <string name="sound_effects_switch_summary">Off plays headphones without it. The speaker always keeps its own tuning.</string>
+    <string name="sound_effects_unavailable">AudioX isn\'t available</string>
+    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_speaker">Speaker</string>
+    <string name="sound_effects_headphones">Headphones</string>
+    <string name="sound_effects_off_headphones">Off for headphones</string>
+    <string name="sound_effects_blocked">Paused while %s plays</string>
+    <string name="sound_effects_off_dolby">Off while Dolby Atmos is on</string>
+    <string name="sound_effects_now">%1$s · %2$s</string>
+    <string name="sound_effects_mode_smart">Smart</string>
+    <string name="sound_effects_mode_smart_summary">Automatically selects sound effects</string>
+    <string name="sound_effects_mode_immersive">Immersive</string>
+    <string name="sound_effects_mode_immersive_summary">Wider 3D surround sound</string>
+    <string name="sound_effects_mode_fidelity">Fidelity</string>
+    <string name="sound_effects_mode_fidelity_summary">Clearer and more realistic sound</string>
+    <string name="sound_effects_mode_custom">Custom</string>
+    <string name="sound_effects_mode_custom_summary">Custom equalizer settings</string>
+    <string name="sound_effects_mode_game">Game</string>
+    <string name="sound_effects_mode_game_summary">Brings out detail in game sound, like you are at the arena</string>
+    <string name="sound_effects_scene_title">Sound profile</string>
+    <string name="sound_effects_scene_auto">Auto</string>
+    <string name="sound_effects_boost_title">Enhance speaker sound</string>
+    <string name="sound_effects_boost_summary">Raises the speaker level while AudioX is on</string>
+    <string name="sound_effects_off_spatial">Paused while spatial audio is on</string>
+    <string name="sound_effects_scene_standard">Standard</string>
+    <string name="sound_effects_scene_video">Video</string>
+    <string name="sound_effects_scene_music">Music</string>
+    <string name="sound_effects_scene_gaming">Gaming</string>
+    <string name="sound_effects_scene_voice">Spoken word</string>
+    <string name="sound_effects_scene_short_video">Short video</string>
+    <string name="sound_effects_eq_title">Equalizer</string>
+    <string name="sound_effects_eq_speaker">Speaker</string>
+    <string name="sound_effects_eq_headphones">Headphones</string>
+    <string name="sound_effects_eq_reset">Reset</string>
+    <string name="sound_effects_preset_pop">Pop</string>
+    <string name="sound_effects_preset_rock">Rock</string>
+    <string name="sound_effects_preset_electronic">Electronic</string>
+    <string name="sound_effects_preset_classical">Classical</string>
+    <string name="sound_effects_preset_vocal">Vocal boost</string>
+    <string name="sound_effects_preset_bass">Bass boost</string>
+    <string name="sound_effects_preset_treble">Treble boost</string>
+    <string name="sound_effects_preset_custom">Custom</string>
+    <string name="sound_effects_spatial_title">Spatial audio</string>
+    <string name="sound_effects_spatial_summary">Surround sound from the phone speaker</string>
+    <string name="aod_low_power_title">Low-power AOD</string>
+    <string name="aod_low_power_summary">Let the panel drop to its lowest-power state while Always On Display is showing</string>
+    <string name="speaker_cleaner_title">Speaker cleaner</string>
+    <string name="speaker_cleaner_summary">Shake dust and water out of the speakers</string>
+    <string name="speaker_cleaner_ready">Ready to clean</string>
+    <string name="speaker_cleaner_ready_summary">Plays a tone that shakes dust and water out of the speakers</string>
+    <string name="speaker_cleaner_running">Cleaning…</string>
+    <string name="speaker_cleaner_running_summary">Keep the speakers facing down</string>
+    <string name="speaker_cleaner_done">Cleaning completed</string>
+    <string name="speaker_cleaner_done_summary">Run it again if the sound is still muffled</string>
+    <string name="speaker_cleaner_done_short">Done</string>
+    <string name="speaker_cleaner_seconds">seconds</string>
+    <string name="speaker_cleaner_seconds_left">seconds left</string>
+    <string name="speaker_cleaner_volume">Volume</string>
+    <string name="speaker_cleaner_volume_summary">Of the alarm volume</string>
+    <string name="speaker_cleaner_volume_value">%1$d%%</string>
+    <string name="speaker_cleaner_volume_down">Lower volume</string>
+    <string name="speaker_cleaner_volume_up">Raise volume</string>
+    <string name="speaker_cleaner_rounds">Rounds</string>
+    <string name="speaker_cleaner_rounds_summary">%1$d seconds each</string>
+    <string name="speaker_cleaner_round_count">%1$d×</string>
+    <string name="speaker_cleaner_start">Start</string>
+    <string name="speaker_cleaner_stop">Stop</string>
+    <string name="speaker_cleaner_again">Clean again</string>
+    <string name="speaker_cleaner_tip_down">Hold the phone with the speakers facing down.</string>
+    <string name="speaker_cleaner_tip_loud">It is loud. It plays on the alarm volume, then puts your alarm volume back.</string>
+    <string name="speaker_cleaner_tip_call">A call stops it. So does leaving this page.</string>
+    <string name="speaker_cleaner_in_call">A call is in progress. End the call and try again.</string>
+    <string name="speaker_cleaner_interrupted">Cleaning was interrupted by a call</string>
+    <string name="speaker_cleaner_failed">Couldn’t play the cleaning tone</string>
+    <string name="speaker_cleaner_tile_title">Quick Settings tile</string>
+    <string name="speaker_cleaner_tile_summary">Opens this page; it never starts the sound by itself</string>
+    <string name="battery_health_title">Battery health</string>
+    <string name="battery_health_percent">%1$d%%</string>
+    <string name="battery_health_row_summary">%1$d%% · %2$s</string>
+    <plurals name="battery_health_cycles">
+        <item quantity="one">%d cycle</item>
+        <item quantity="other">%d cycles</item>
+    </plurals>
+    <string name="battery_health_unknown">Unknown</string>
+    <string name="battery_health_label">Health</string>
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_fair">Fair</string>
+    <string name="battery_health_poor">Poor</string>
+    <string name="battery_health_capacity">%1$s mAh at full charge.\nDesigned for %2$s mAh.</string>
+    <string name="battery_health_source">Read from the battery’s own gauge</string>
+    <string name="battery_health_cycles_title">Charge cycles</string>
+    <string name="battery_health_manufactured">Manufactured</string>
+    <string name="battery_health_first_used">First used</string>
+    <string name="battery_health_full_now">Full charge now</string>
+    <string name="battery_health_design">Design capacity</string>
+    <string name="battery_health_mah">%1$s mAh</string>
+    <string name="battery_health_cell">Cell type</string>
+    <string name="battery_health_cell_silicon">Silicon-carbon</string>
+    <string name="battery_health_temperature">Temperature</string>
+    <string name="battery_health_temperature_value">%1$.1f °C</string>
+    <string name="battery_health_serial">Serial number</string>
+    <string name="battery_health_serial_copy">Copy serial number</string>
+    <string name="battery_health_serial_copied">Serial number copied</string>
+    <string name="battery_health_info_title">Battery information</string>
+    <string name="battery_health_info_summary">Voltage and technology, in Settings</string>
+</resources>
