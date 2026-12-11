@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+     Copyright (C) 2021-2024 crDroid Android Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:settings="http://schemas.android.com/apk/res/org.lineageos.device.settings">
+
+    <PreferenceCategory
+        android:key="pluskey"
+        android:title="@string/pluskey_title">
+        <Preference
+            android:key="pluskey_press"
+            android:icon="@drawable/ic_pluskey_gesture_press"
+            android:title="@string/pluskey_gesture_press" />
+        <Preference
+            android:key="pluskey_double"
+            android:icon="@drawable/ic_pluskey_gesture_double"
+            android:title="@string/pluskey_gesture_double" />
+        <Preference
+            android:key="pluskey_hold"
+            android:icon="@drawable/ic_pluskey_gesture_hold"
+            android:title="@string/pluskey_gesture_hold" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="display_category"
+        android:title="@string/display_category_title">
+
+        <Preference
+            android:key="refresh_rate_ltpo"
+            android:icon="@drawable/ic_ltpo"
+            android:title="@string/refresh_rate_ltpo_title" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_pwm"
+            android:key="onepulse_pwm"
+            android:summary="@string/onepulse_pwm_mode_summary"
+            android:title="@string/onepulse_pwm_mode_title" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_hbm"
+            android:key="hbm_max"
+            android:title="@string/hbm_title"
+            android:summary="@string/hbm_summary" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_hbm"
+            android:key="sunlight_boost"
+            android:defaultValue="true"
+            android:title="@string/sunlight_boost_title"
+            android:summary="@string/sunlight_boost_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="aod_high_brightness"
+            android:icon="@drawable/ic_aod_brightness"
+            android:title="@string/aod_high_brightness_title"
+            android:summary="@string/aod_high_brightness_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="battery_category"
+        android:title="@string/battery_category_title">
+
+        <Preference
+            android:key="bypass_charging"
+            android:icon="@drawable/ic_bypass_charging"
+            android:title="@string/bypass_charging_title"
+            android:summary="@string/bypass_charging_summary"
+            android:fragment="org.lineageos.device.settings.bypasschrg.BypassChargingFragment" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_fast_charging"
+            android:key="fast_charging"
+            android:defaultValue="true"
+            android:disableDependentsState="true"
+            android:title="@string/fast_charging_title"
+            android:summary="@string/fast_charging_summary" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_night_charging"
+            android:key="night_charging"
+            android:defaultValue="false"
+            android:dependency="fast_charging"
+            android:title="@string/night_charging_title"
+            android:summary="@string/night_charging_summary" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="gaming"
+        android:title="@string/gaming_category_title">
+
+        <Preference
+            android:key="refresh_rate"
+            android:icon="@drawable/ic_refresh_rate"
+            android:title="@string/refresh_rate_app_title"
+            android:summary="@string/refresh_rate_app_summary"
+            android:fragment="org.lineageos.device.settings.refreshrate.RefreshRateFragment" />
+
+        <Preference
+            android:key="game_bar"
+            android:icon="@drawable/ic_game_bar"
+            android:title="@string/game_bar_title"
+            android:summary="@string/game_bar_summary"
+            android:fragment="org.lineageos.device.settings.gamebar.GameBarFragment" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2016-2023 crDroid Android Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="device_summary">Дополнительные настройки для OnePlus 15</string>
+
+    <!-- Notification slider -->
+
+
+
+
+
+
+    <!-- Gaming category -->
+
+    <!-- Bypass charging strings -->
+    <string name="bypass_charging_error">Coudn\'t enable Bypass Charging.</string>
+
+    <!-- GameBar Overlay -->
+
+    <string name="sound_haptics_category_title">Звук и виброотклик</string>
+    <string name="haptics_title">Виброотклик</string>
+    <string name="haptics_summary">Стиль вибрации и рингтоны с вибрацией</string>
+    <string name="haptics_style_title">Стиль вибрации</string>
+    <string name="haptics_crisp">Чёткий</string>
+    <string name="haptics_crisp_summary">По умолчанию на OnePlus 15</string>
+    <string name="haptics_gentle">Мягкий</string>
+    <string name="haptics_gentle_summary">Мягкий стиль OnePlus 15</string>
+    <string name="haptics_op15_crisp">OP15 Чёткий</string>
+    <string name="haptics_op15_gentle">OP15 Мягкий</string>
+    <string name="haptics_click">Щелчок</string>
+    <string name="haptics_tick">Тик</string>
+    <string name="haptics_heavy">Сильный</string>
+    <string name="haptics_heavy_click">Сильный щелчок</string>
+    <string name="haptics_ms">%.1f мс</string>
+    <string name="haptics_stage_note">Нажмите, чтобы почувствовать каждый эффект. Волны — это собственные таблицы вибрации OnePlus 15.</string>
+    <string name="haptics_sounds_title">Звуки с вибрацией</string>
+    <string name="haptics_sounds_summary">Рингтоны и звуки уведомлений OnePlus вибрируют в такт мелодии, используя набор, настроенный под этот мотор</string>
+    <string name="haptics_motor">Мотор %1$d Гц · набор %2$s Гц</string>
+    <string name="haptics_motor_unknown">Набор %s Гц</string>
+    <string name="haptics_ringtone">Рингтон</string>
+    <string name="haptics_notification">Звук уведомления</string>
+    <string name="haptics_alarm">Звук будильника</string>
+    <string name="haptics_none">Нет</string>
+    <string name="haptics_seconds">%.1f с</string>
+    <string name="haptics_no_vibration">Нет дорожки вибрации</string>
+    <string name="haptics_play">Воспроизвести</string>
+    <string name="haptics_pause">Пауза</string>
+    <string name="haptics_vibration_settings">Вибрация и виброотклик</string>
+    <string name="haptics_vibration_settings_summary">Сила вибрации для звонков, уведомлений и касаний</string>
+    <string name="sound_effects_title">Звуковые эффекты</string>
+    <string name="sound_effects_switch">Использовать AudioX</string>
+    <string name="sound_effects_switch_summary">Если выключено, наушники звучат без него. Динамик всегда сохраняет собственную настройку.</string>
+    <string name="sound_effects_unavailable">AudioX недоступен</string>
+    <string name="sound_effects_speaker">Динамик</string>
+    <string name="sound_effects_headphones">Наушники</string>
+    <string name="sound_effects_off_headphones">Выключено для наушников</string>
+    <string name="sound_effects_blocked">Приостановлено, пока %s воспроизводит звук</string>
+    <string name="sound_effects_mode_smart">Умный режим</string>
+    <string name="sound_effects_mode_smart_summary">Автоматический выбор звуковых эффектов</string>
+    <string name="sound_effects_mode_immersive">Режим погружения</string>
+    <string name="sound_effects_mode_immersive_summary">Более широкое 3D-объемное звучание</string>
+    <string name="sound_effects_mode_fidelity">Точность</string>
+    <string name="sound_effects_mode_fidelity_summary">Более четкий и реалистичный звук</string>
+    <string name="sound_effects_mode_custom">Персональные</string>
+    <string name="sound_effects_mode_custom_summary">Пользовательские настройки эквалайзера</string>
+    <string name="sound_effects_scene_standard">Стандартный</string>
+    <string name="sound_effects_scene_video">Видео</string>
+    <string name="sound_effects_scene_music">Музыка</string>
+    <string name="sound_effects_scene_gaming">Игры</string>
+    <string name="sound_effects_scene_voice">Речь</string>
+    <string name="sound_effects_scene_short_video">Короткие видео</string>
+    <string name="sound_effects_eq_title">Эквалайзер</string>
+    <string name="sound_effects_eq_speaker">Динамик</string>
+    <string name="sound_effects_eq_headphones">Наушники</string>
+    <string name="sound_effects_eq_reset">Сброс</string>
+    <string name="sound_effects_preset_pop">Поп</string>
+    <string name="sound_effects_preset_rock">Рок</string>
+    <string name="sound_effects_preset_electronic">Электронный</string>
+    <string name="sound_effects_preset_classical">Классический</string>
+    <string name="sound_effects_preset_vocal">Усиление вокала</string>
+    <string name="sound_effects_preset_bass">Усиление басов</string>
+    <string name="sound_effects_preset_treble">Усиление высоких частот</string>
+    <string name="sound_effects_preset_custom">Персональные</string>
+    <string name="sound_effects_spatial_title">Пространственное звучание</string>
+    <string name="sound_effects_spatial_summary">Объемный звук из динамика телефона</string>
+</resources>
