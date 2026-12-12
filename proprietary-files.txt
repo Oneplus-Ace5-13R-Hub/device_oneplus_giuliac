@@ -44,9 +44,16 @@ odm/vendor/firmware/antdtx.mdt
 
 # Audio
 odm/etc/init/init.audio.rc
+odm/lib64/liboplus_audiox.so
+odm/lib64/liboplus_spat_record.so
 odm/lib64/liboprec_audrec.so
 odm/lib64/liboprec_audrec_wrapper.so
 odm/lib64/libtfa98xx.so
+odm/lib64/soundfx/liboppo_audiox_sw_effects.so
+odm/lib64/soundfx/liboplus_spatializer.so
+odm/lib64/soundfx/liboplusspatialrecord.so
+odm/lib64/soundfx/liboplusupmixeffect.so
+odm/lib64/soundfx/liboplusMssEffects.so
 
 # Audio configs
 odm/etc/mixer_paths.xml
@@ -96,6 +103,75 @@ odm/etc/oprec_audrec_params/oprec_record_ID99_Bypass.bin
 odm/etc/oprec_audrec_params/oprec_record_ID99_Bypass.txt
 odm/etc/oprec_audrec_params/oprec_record_ID9_HE.bin
 odm/etc/oprec_audrec_params/oprec_record_ID9_HE.txt
+# AudioX params
+odm/etc/audio/audiox_param/HP_COMMON.bin
+odm/etc/audio/audiox_param/HP_GAME1.bin
+odm/etc/audio/audiox_param/HP_GAME2.bin
+odm/etc/audio/audiox_param/HP_MOVIE.bin
+odm/etc/audio/audiox_param/HP_MOVIE2.bin
+odm/etc/audio/audiox_param/HP_MUSIC.bin
+odm/etc/audio/audiox_param/HP_VOICE.bin
+odm/etc/audio/audiox_param/SPK_COMMON_lvl1.bin
+odm/etc/audio/audiox_param/SPK_COMMON_lvl2.bin
+odm/etc/audio/audiox_param/SPK_COMMON_lvl3.bin
+odm/etc/audio/audiox_param/SPK_COMMON_lvl4.bin
+odm/etc/audio/audiox_param/SPK_COMMON_lvl5.bin
+odm/etc/audio/audiox_param/SPK_GAME1_lvl1.bin
+odm/etc/audio/audiox_param/SPK_GAME1_lvl2.bin
+odm/etc/audio/audiox_param/SPK_GAME1_lvl3.bin
+odm/etc/audio/audiox_param/SPK_GAME1_lvl4.bin
+odm/etc/audio/audiox_param/SPK_GAME1_lvl5.bin
+odm/etc/audio/audiox_param/SPK_GAME2_lvl1.bin
+odm/etc/audio/audiox_param/SPK_GAME2_lvl2.bin
+odm/etc/audio/audiox_param/SPK_GAME2_lvl3.bin
+odm/etc/audio/audiox_param/SPK_GAME2_lvl4.bin
+odm/etc/audio/audiox_param/SPK_GAME2_lvl5.bin
+odm/etc/audio/audiox_param/SPK_MOVIE2_lvl1.bin
+odm/etc/audio/audiox_param/SPK_MOVIE2_lvl2.bin
+odm/etc/audio/audiox_param/SPK_MOVIE2_lvl3.bin
+odm/etc/audio/audiox_param/SPK_MOVIE2_lvl4.bin
+odm/etc/audio/audiox_param/SPK_MOVIE2_lvl5.bin
+odm/etc/audio/audiox_param/SPK_MOVIE3_lvl1.bin
+odm/etc/audio/audiox_param/SPK_MOVIE3_lvl2.bin
+odm/etc/audio/audiox_param/SPK_MOVIE3_lvl3.bin
+odm/etc/audio/audiox_param/SPK_MOVIE3_lvl4.bin
+odm/etc/audio/audiox_param/SPK_MOVIE3_lvl5.bin
+odm/etc/audio/audiox_param/SPK_MOVIE_lvl1.bin
+odm/etc/audio/audiox_param/SPK_MOVIE_lvl2.bin
+odm/etc/audio/audiox_param/SPK_MOVIE_lvl3.bin
+odm/etc/audio/audiox_param/SPK_MOVIE_lvl4.bin
+odm/etc/audio/audiox_param/SPK_MOVIE_lvl5.bin
+odm/etc/audio/audiox_param/SPK_MUSIC_lvl1.bin
+odm/etc/audio/audiox_param/SPK_MUSIC_lvl2.bin
+odm/etc/audio/audiox_param/SPK_MUSIC_lvl3.bin
+odm/etc/audio/audiox_param/SPK_MUSIC_lvl4.bin
+odm/etc/audio/audiox_param/SPK_MUSIC_lvl5.bin
+odm/etc/audio/audiox_param/SPK_VOICE_lvl1.bin
+odm/etc/audio/audiox_param/SPK_VOICE_lvl2.bin
+odm/etc/audio/audiox_param/SPK_VOICE_lvl3.bin
+odm/etc/audio/audiox_param/SPK_VOICE_lvl4.bin
+odm/etc/audio/audiox_param/SPK_VOICE_lvl5.bin
+# Spatializer params
+odm/etc/spatializer/HP_MOVIE_ANALOG.bin
+odm/etc/spatializer/HP_MOVIE_BLUETOOTH.bin
+odm/etc/spatializer/HP_MOVIE_DIGITAL.bin
+odm/etc/spatializer/HP_MOVIE_GALILEO.bin
+odm/etc/spatializer/HP_MUSIC_ANALOG.bin
+odm/etc/spatializer/HP_MUSIC_BLUETOOTH.bin
+odm/etc/spatializer/HP_MUSIC_DIGITAL.bin
+odm/etc/spatializer/HP_MUSIC_GALILEO.bin
+odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE.bin
+odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC.bin
+odm/etc/spatializer/SPK_MOVIE_lvl1.bin
+odm/etc/spatializer/SPK_MOVIE_lvl10.bin
+odm/etc/spatializer/SPK_MOVIE_lvl2.bin
+odm/etc/spatializer/SPK_MOVIE_lvl3.bin
+odm/etc/spatializer/SPK_MOVIE_lvl4.bin
+odm/etc/spatializer/SPK_MOVIE_lvl5.bin
+odm/etc/spatializer/SPK_MOVIE_lvl6.bin
+odm/etc/spatializer/SPK_MOVIE_lvl7.bin
+odm/etc/spatializer/SPK_MOVIE_lvl8.bin
+odm/etc/spatializer/SPK_MOVIE_lvl9.bin
 
 # Camera
 odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
