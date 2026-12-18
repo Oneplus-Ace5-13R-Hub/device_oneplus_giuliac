@@ -10,7 +10,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.SharedPreferences
-import android.database.ContentObserver
 import android.hardware.display.DisplayManager
 import android.media.AudioAttributes
 import android.media.AudioDeviceAttributes
@@ -20,8 +19,6 @@ import android.media.AudioPlaybackConfiguration
 import android.media.Spatializer
 import android.os.Handler
 import android.os.Looper
-import android.os.UserHandle
-import android.provider.Settings
 import android.util.Log
 import android.view.Display
 import android.view.Surface
@@ -33,6 +30,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import org.lineageos.device.settings.R
+import org.lineageos.device.settings.audio.DolbyEffect
 
 enum class AudioxMode(val category: Int, val title: Int, val summary: Int) {
     SMART(0, R.string.sound_effects_mode_smart, R.string.sound_effects_mode_smart_summary),
@@ -61,13 +59,13 @@ enum class AudioxScene(val id: Int, val title: Int) {
 }
 
 enum class AudioxPreset(val type: Int, val title: Int, val gains: IntArray) {
-    POP(1, R.string.sound_effects_preset_pop, intArrayOf(2, 3, 1, -1, 1, 2, 3, 2, 1, 1)),
-    ROCK(2, R.string.sound_effects_preset_rock, intArrayOf(3, 4, 2, -2, 0, 3, 4, 2, 1, 0)),
-    ELECTRONIC(3, R.string.sound_effects_preset_electronic, intArrayOf(5, 5, 3, 0, 1, 2, 3, 4, 3, 2)),
-    CLASSICAL(4, R.string.sound_effects_preset_classical, intArrayOf(1, 1, 0, -1, 0, 2, 3, 2, 0, 1)),
-    VOCAL(5, R.string.sound_effects_preset_vocal, intArrayOf(-3, -2, -1, 2, 3, 4, 5, 3, 2, 1)),
-    BASS(6, R.string.sound_effects_preset_bass, intArrayOf(6, 5, 5, 3, 1, 0, 0, 0, 0, 0)),
-    TREBLE(7, R.string.sound_effects_preset_treble, intArrayOf(0, 0, 0, 0, 1, 2, 4, 5, 6, 5)),
+    POP(1, R.string.sound_effects_preset_pop, intArrayOf(3, 4, 2, 0, 1, 1, 1, 0, 0, -1)),
+    ROCK(2, R.string.sound_effects_preset_rock, intArrayOf(4, 5, 3, -1, 0, 2, 2, 1, 0, -1)),
+    ELECTRONIC(3, R.string.sound_effects_preset_electronic, intArrayOf(5, 5, 4, 1, 0, 1, 1, 1, 0, -1)),
+    CLASSICAL(4, R.string.sound_effects_preset_classical, intArrayOf(1, 1, 0, -1, 0, 1, 1, 1, 0, 0)),
+    VOCAL(5, R.string.sound_effects_preset_vocal, intArrayOf(-2, -1, 0, 2, 3, 3, 2, 1, 0, -1)),
+    BASS(6, R.string.sound_effects_preset_bass, intArrayOf(10, 9, 7, 4, 1, 0, -1, -2, -2, -2)),
+    TREBLE(7, R.string.sound_effects_preset_treble, intArrayOf(0, 0, 0, 0, 1, 1, 2, 2, 2, 1)),
     CUSTOM(0, R.string.sound_effects_preset_custom, IntArray(10));
 
     companion object {
@@ -85,10 +83,10 @@ data class AudioxState(
     val profile: Int,
     val app: String?,
     val blockedBy: String?,
-    val dolby: Boolean,
     val scene: AudioxScene,
     val speakerBoost: Boolean,
     val spatial: Boolean,
+    val dolbyVolumeLeveler: Boolean,
 )
 
 class AudioxController private constructor(private val context: Context) {
@@ -107,6 +105,7 @@ class AudioxController private constructor(private val context: Context) {
     val available: Boolean = AudioxEffect.isAvailable()
 
     private var effect: AudioxEffect? = null
+    private var dolbyEffect: DolbyEffect? = null
     private var started = false
     private var playing: List<String> = emptyList()
     private var pending: List<String> = emptyList()
@@ -131,10 +130,10 @@ class AudioxController private constructor(private val context: Context) {
             profile = AudioxApps.PROFILE_COMMON,
             app = null,
             blockedBy = null,
-            dolby = dolbyOn(),
             scene = AudioxScene.of(prefs.getInt(KEY_SCENE, AudioxScene.AUTO.id)),
             speakerBoost = prefs.getBoolean(KEY_BOOST, false),
             spatial = isSpeakerSpatialEnabled(),
+            dolbyVolumeLeveler = prefs.getBoolean(KEY_DOLBY_VOLUME_LEVELER, false),
         )
     )
     val state: StateFlow<AudioxState> = _state.asStateFlow()
@@ -142,12 +141,6 @@ class AudioxController private constructor(private val context: Context) {
     fun start() {
         if (started || !available) return
         started = true
-        context.contentResolver.registerContentObserver(
-            Settings.Secure.getUriFor(DOLBY_ON),
-            false,
-            dolbyObserver,
-        )
-        _state.value = _state.value.copy(dolby = dolbyOn())
         rotation = currentRotation()
         updateOutput(null)
         recreate()
@@ -167,7 +160,7 @@ class AudioxController private constructor(private val context: Context) {
     fun refresh() {
         if (!started) return
         updateOutput(null)
-        _state.value = _state.value.copy(spatial = isSpeakerSpatialEnabled(), dolby = dolbyOn())
+        _state.value = _state.value.copy(spatial = isSpeakerSpatialEnabled())
         push()
     }
 
@@ -177,12 +170,6 @@ class AudioxController private constructor(private val context: Context) {
         }
         prefs.edit().putBoolean(KEY_ENABLED, enabled).apply()
         _state.value = _state.value.copy(enabled = enabled, spatial = isSpeakerSpatialEnabled())
-        if (enabled && _state.value.dolby) {
-            context.sendBroadcastAsUser(
-                Intent(ACTION_DOLBY_OFF).setPackage(DOLBY_PACKAGE),
-                UserHandle.SYSTEM,
-            )
-        }
         push()
     }
 
@@ -201,6 +188,19 @@ class AudioxController private constructor(private val context: Context) {
     fun setSpeakerBoost(enabled: Boolean) {
         prefs.edit().putBoolean(KEY_BOOST, enabled).apply()
         _state.value = _state.value.copy(speakerBoost = enabled)
+        push()
+    }
+
+    fun setDolbyVolumeLeveler(enabled: Boolean) {
+        prefs.edit().putBoolean(KEY_DOLBY_VOLUME_LEVELER, enabled).apply()
+        _state.value = _state.value.copy(dolbyVolumeLeveler = enabled)
+        // Aplicar inmediatamente al efecto Dolby si está disponible
+        if (dolbyEffect == null) {
+            dolbyEffect = DolbyEffect(100)
+        }
+        if (dolbyEffect != null && dolbyEffect!!.isAvailable()) {
+            dolbyEffect!!.setVolumeLeveler(enabled, 0 /* profile */)
+        }
         push()
     }
 
@@ -290,6 +290,8 @@ class AudioxController private constructor(private val context: Context) {
     private fun recreate() {
         effect?.release()
         effect = null
+        dolbyEffect?.release()
+        dolbyEffect = null
         reverseSent = false
         rotationSent = -1
         btTypeSent = -1
@@ -313,8 +315,6 @@ class AudioxController private constructor(private val context: Context) {
         recreate()
         return effect?.takeIf { hasControl(it) }
     }
-
-    private fun dolbyOn() = Settings.Secure.getInt(context.contentResolver, DOLBY_ON, 0) == 1
 
     private fun hasControl(effect: AudioxEffect) = try {
         effect.hasControl()
@@ -435,11 +435,14 @@ class AudioxController private constructor(private val context: Context) {
         val s = _state.value
         val e = effect() ?: return
         val spatialBlocks = s.spatial && !s.headphones
-        val on = !s.dolby && !spatialBlocks && s.blockedBy == null && (!s.headphones || s.enabled)
+        val on = !spatialBlocks && s.blockedBy == null && (!s.headphones || s.enabled)
         try {
             if (on && !s.headphones) e.setVolumeIndex(volumeIndex())
             e.setEnabled(on)
             e.setSoundXEnhance(on && !s.headphones && s.speakerBoost)
+            if (on && !s.headphones) {
+                dolbyEffect?.let { it.setVolumeLeveler(s.dolbyVolumeLeveler, 0) }
+            }
             if (on) {
                 e.setProfile(internalProfile(s.profile))
                 sendEq(e, s)
@@ -635,15 +638,6 @@ class AudioxController private constructor(private val context: Context) {
         }
     }
 
-    private val dolbyObserver = object : ContentObserver(handler) {
-        override fun onChange(selfChange: Boolean) {
-            val dolby = dolbyOn()
-            if (dolby == _state.value.dolby) return
-            _state.value = _state.value.copy(dolby = dolby)
-            push()
-        }
-    }
-
     private val volumeReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             if (intent.getIntExtra(AudioManager.EXTRA_VOLUME_STREAM_TYPE, -1) !=
@@ -667,7 +661,7 @@ class AudioxController private constructor(private val context: Context) {
     companion object {
         private const val TAG = "AudioxController"
 
-        const val EQ_RANGE_DB = 6
+        const val EQ_RANGE_DB = 12
         const val BANDS = 10
 
         private const val PRIORITY = 100
@@ -676,11 +670,6 @@ class AudioxController private constructor(private val context: Context) {
         private const val CURVE_STEPS = 16
         private const val Q22 = 4194304
         private const val BUDS_PRO = "OnePlus Buds Pro"
-
-        // Dolby Atmos (LunarisDolby) mirrors its switch here; AudioX stays off while it's on.
-        private const val DOLBY_ON = "rr_dolby_on"
-        private const val DOLBY_PACKAGE = "org.lunaris.dolby"
-        private const val ACTION_DOLBY_OFF = "org.lunaris.dolby.action.TURN_OFF"
 
         private val HINT_ORDER = listOf(
             AudioxApps.PROFILE_MUSIC,
@@ -697,6 +686,7 @@ class AudioxController private constructor(private val context: Context) {
         private const val KEY_EQ_SPK = "audiox_eq_spk"
         private const val KEY_SCENE = "audiox_scene"
         private const val KEY_BOOST = "audiox_speaker_boost"
+        private const val KEY_DOLBY_VOLUME_LEVELER = "audiox_dolby_volume_leveler"
 
         private const val KEY_PROFILE = 268501179
         private const val KEY_VOLUME_INDEX = 268501182
