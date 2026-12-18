@@ -16,7 +16,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
-    <string name="device_summary">Дополнительные настройки для OnePlus 15</string>
+    <string name="device_summary">Дополнительные настройки для OnePlus Ace 5</string>
 
     <!-- Notification slider -->
 
@@ -37,17 +37,17 @@
     <string name="haptics_summary">Стиль вибрации и рингтоны с вибрацией</string>
     <string name="haptics_style_title">Стиль вибрации</string>
     <string name="haptics_crisp">Чёткий</string>
-    <string name="haptics_crisp_summary">По умолчанию на OnePlus 15</string>
+    <string name="haptics_crisp_summary">По умолчанию на OnePlus Ace 5</string>
     <string name="haptics_gentle">Мягкий</string>
-    <string name="haptics_gentle_summary">Мягкий стиль OnePlus 15</string>
-    <string name="haptics_op15_crisp">OP15 Чёткий</string>
-    <string name="haptics_op15_gentle">OP15 Мягкий</string>
+    <string name="haptics_gentle_summary">Мягкий стиль OnePlus Ace 5</string>
+    <string name="haptics_op15_crisp">Ace 5 Чёткий</string>
+    <string name="haptics_op15_gentle">Ace 5 Мягкий</string>
     <string name="haptics_click">Щелчок</string>
     <string name="haptics_tick">Тик</string>
     <string name="haptics_heavy">Сильный</string>
     <string name="haptics_heavy_click">Сильный щелчок</string>
     <string name="haptics_ms">%.1f мс</string>
-    <string name="haptics_stage_note">Нажмите, чтобы почувствовать каждый эффект. Волны — это собственные таблицы вибрации OnePlus 15.</string>
+    <string name="haptics_stage_note">Нажмите, чтобы почувствовать каждый эффект. Волны — это собственные таблицы вибрации OnePlus Ace 5.</string>
     <string name="haptics_sounds_title">Звуки с вибрацией</string>
     <string name="haptics_sounds_summary">Рингтоны и звуки уведомлений OnePlus вибрируют в такт мелодии, используя набор, настроенный под этот мотор</string>
     <string name="haptics_motor">Мотор %1$d Гц · набор %2$s Гц</string>

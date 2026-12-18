@@ -100,6 +100,20 @@
                 android:value="grey" />
         </activity>
 
+        <!-- Launcher entry so the extra settings are reachable as an app. -->
+        <activity-alias
+            android:name=".LauncherActivity"
+            android:targetActivity=".DeviceSettingsActivity"
+            android:label="@string/device_title"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
         <receiver android:name=".Startup"
             android:exported="false">
             <intent-filter>
