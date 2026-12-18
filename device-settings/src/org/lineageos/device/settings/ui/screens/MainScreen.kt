@@ -250,13 +250,7 @@ fun MainScreen(
                 item {
                     ClickablePreference(
                         title = stringResource(R.string.sound_effects_title),
-                        summary = stringResource(
-                            if (audioxState.dolby) {
-                                R.string.sound_effects_off_dolby
-                            } else {
-                                audioxState.mode.title
-                            }
-                        ),
+                        summary = stringResource(audioxState.mode.title),
                         customIcon = { PrefIcon(R.drawable.ic_sound_effects) },
                         onClick = onOpenSoundEffects,
                     )
@@ -307,6 +301,10 @@ fun MainScreen(
                     enabled = fastSupported,
                     customIcon = { PrefIcon(R.drawable.ic_fast_charging) },
                     onCheckedChange = { enable ->
+                        if (enable) {
+                            fastCharge.setNightModeEnabled(false)
+                            nightOn = false
+                        }
                         fastCharge.setFastChargingEnabled(enable)
                         fastOn = enable
                         Log.i(
@@ -321,9 +319,13 @@ fun MainScreen(
                     title = stringResource(R.string.night_charging_title),
                     summary = stringResource(R.string.night_charging_summary),
                     checked = nightOn,
-                    enabled = fastSupported && !fastOn,
+                    enabled = fastSupported,
                     customIcon = { PrefIcon(R.drawable.ic_night_charging) },
                     onCheckedChange = { enable ->
+                        if (enable) {
+                            fastCharge.setFastChargingEnabled(false)
+                            fastOn = false
+                        }
                         fastCharge.setNightModeEnabled(enable)
                         nightOn = enable
                         Log.i(
