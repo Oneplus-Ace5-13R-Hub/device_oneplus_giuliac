@@ -22,8 +22,8 @@ object HapticProfile {
     const val STYLE_SOFT = "soft_style"
 
     val STYLES = listOf(
-        HapticStyle(STYLE_CRISP, R.string.haptics_crisp, R.string.haptics_crisp_summary, 0, HapticWaves.OP15_CRISP),
-        HapticStyle(STYLE_SOFT, R.string.haptics_gentle, R.string.haptics_gentle_summary, 1, HapticWaves.OP15_GENTLE),
+        HapticStyle(STYLE_CRISP, R.string.haptics_crisp, R.string.haptics_crisp_summary, 0, HapticWaves.ACE5_CRISP),
+        HapticStyle(STYLE_SOFT, R.string.haptics_gentle, R.string.haptics_gentle_summary, 1, HapticWaves.ACE5_GENTLE),
     )
 
     fun get(): String {

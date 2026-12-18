@@ -10,3 +10,12 @@ on boot
     chmod 0664 /sys/kernel/oplus_display/test_te
     chown system system /sys/kernel/oplus_display/min_fps
     chmod 0664 /sys/kernel/oplus_display/min_fps
+
+on property:sys.boot_completed=1
+    # Charging
+    # The fast charging toggle caps the VOOC/UFCS/PPS current through cool_down.
+    # The charger driver exports it root:root 0644 and creates it only after the
+    # charger kernel modules have probed, so hand it to the system app once boot
+    # has completed. init.te grants init setattr on vendor_sysfs_usb_supply.
+    chown system system /sys/class/oplus_chg/battery/cool_down
+    chmod 0664 /sys/class/oplus_chg/battery/cool_down

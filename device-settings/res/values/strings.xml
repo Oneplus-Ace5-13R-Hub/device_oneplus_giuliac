@@ -16,7 +16,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_title">OnePlus Settings</string>
-    <string name="device_summary">Extra settings for OnePlus 15</string>
+    <string name="device_summary">Extra settings for OnePlus Ace 5</string>
 
     <!-- App picker -->
     <string name="notification_slider_app_none">No app selected</string>
@@ -250,8 +250,6 @@
     <string name="refresh_rate_60hz" translatable="false"> 60 Hz</string>
     <string name="refresh_rate_90hz" translatable="false"> 90 Hz</string>
     <string name="refresh_rate_120hz" translatable="false">120 Hz</string>
-    <string name="refresh_rate_144hz" translatable="false">144 Hz</string>
-    <string name="refresh_rate_165hz" translatable="false">165 Hz</string>
     <string name="refresh_rate_ltpo_title">Refresh rate · LTPO</string>
     <string name="ltpo_panel_now">Panel now</string>
     <string name="ltpo_mode_tag">%1$d Hz mode</string>
@@ -359,7 +357,7 @@
     <string name="haptics_summary">Touch style, vibration strength, and haptic ringtones</string>
     <string name="haptics_style_title">How touches feel</string>
     <string name="haptics_crisp">Crisp</string>
-    <string name="haptics_crisp_summary">Stock def. The OnePlus 15 default.</string>
+    <string name="haptics_crisp_summary">Stock def. The OnePlus Ace 5 default.</string>
     <string name="haptics_gentle">Gentle</string>
     <string name="haptics_gentle_summary">Stock soft. Same effects, lighter hit.</string>
     <string name="haptics_richtap_summary">AAC engine. Game and effect haptics.</string>
@@ -386,8 +384,8 @@
     <string name="haptics_icon_summary">Show the vibrate icon in the status bar</string>
     <string name="haptics_fingerprint_title">Fingerprint vibration</string>
     <string name="haptics_fingerprint_summary">Vibrate when a fingerprint is recognized or rejected</string>
-    <string name="haptics_op15_crisp">OP15 Crisp</string>
-    <string name="haptics_op15_gentle">OP15 Gentle</string>
+    <string name="haptics_op15_crisp">Ace 5 Crisp</string>
+    <string name="haptics_op15_gentle">Ace 5 Gentle</string>
     <string name="haptics_richtap" translatable="false">Richtap</string>
     <string name="haptics_tag_yaap" translatable="false">YAAP</string>
     <string name="haptics_tag_qualcomm" translatable="false">Qualcomm</string>
@@ -396,7 +394,7 @@
     <string name="haptics_heavy">Heavy</string>
     <string name="haptics_heavy_click">Heavy click</string>
     <string name="haptics_ms">%.1f ms</string>
-    <string name="haptics_stage_note">Tap to feel each one. The waves are the OnePlus 15\'s own vibration tables.</string>
+    <string name="haptics_stage_note">Tap to feel each one. The waves are the OnePlus Ace 5\'s own vibration tables.</string>
     <string name="haptics_sounds_title">Sounds with haptics</string>
     <string name="haptics_sounds_summary">OnePlus ringtones and notification sounds vibrate with their melody, in the set tuned to this motor</string>
     <string name="haptics_motor">%1$d Hz motor · %2$s Hz set</string>
@@ -423,7 +421,6 @@
     <string name="sound_effects_headphones">Headphones</string>
     <string name="sound_effects_off_headphones">Off for headphones</string>
     <string name="sound_effects_blocked">Paused while %s plays</string>
-    <string name="sound_effects_off_dolby">Off while Dolby Atmos is on</string>
     <string name="sound_effects_now">%1$s · %2$s</string>
     <string name="sound_effects_mode_smart">Smart</string>
     <string name="sound_effects_mode_smart_summary">Automatically selects sound effects</string>
@@ -460,6 +457,8 @@
     <string name="sound_effects_preset_custom">Custom</string>
     <string name="sound_effects_spatial_title">Spatial audio</string>
     <string name="sound_effects_spatial_summary">Surround sound from the phone speaker</string>
+    <string name="sound_effects_dolby_volume_title">Dolby Volume Leveler</string>
+    <string name="sound_effects_dolby_volume_summary">Keeps volume consistent across content</string>
     <string name="aod_low_power_title">Low-power AOD</string>
     <string name="aod_low_power_summary">Let the panel drop to its lowest-power state while Always On Display is showing</string>
     <string name="speaker_cleaner_title">Speaker cleaner</string>
