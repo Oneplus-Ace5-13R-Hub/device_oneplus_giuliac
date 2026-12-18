@@ -1,0 +1,2 @@
+# The vibrator HAL exposes the LRA frequency, used for haptic ringtone tuning.
+genfscon sysfs /class/qcom-haptics/lra_frequency_hz u:object_r:vendor_sysfs_haptics:s0
