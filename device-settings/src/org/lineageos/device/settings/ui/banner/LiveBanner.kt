@@ -63,7 +63,7 @@ import java.util.Locale
 /** Layout is in units of a 358-wide banner. */
 private const val DESIGN_W = 358f
 
-private const val PANEL_MAX_HZ = 165f
+private const val PANEL_MAX_HZ = 120f
 private const val PANEL_MIN_ARC = 0.03f
 
 private const val RR_MARK_W = 716f
