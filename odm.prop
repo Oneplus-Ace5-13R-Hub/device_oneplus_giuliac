@@ -1,8 +1,23 @@
 # Radio
 ro.vendor.oplus.regionmark=CN
 
+# Display
+# Disable local tone mapping while the user is adjusting brightness manually,
+# matching the stock ROM behavior.
+vendor.manualbrightness_ltm_disable=1
+
 # Sensors
 ro.vendor.oplus.sensor.brl_receive=true
 ro.vendor.oplus.sensor.high_pwm_rgb=true
 ro.vendor.oplus.sensor.lb_algo=true
 ro.vendor.oplus.sensor.use_black_mode=true
+
+# Fusion light / under-display light sensor support (stock props)
+ro.oplus.fusionlight=true
+ro.display.underscreen.lightsensor.support=1
+
+# Auto-brightness: drop under-display fusion ALS hard-zero samples (<=0.5 lux)
+# emitted by over-subtraction on content transitions, so auto-brightness does not
+# collapse to minimum brightness in dark rooms. Stock leaves a residual of a few
+# lux even in a dark room; true lights-off arrives as a progressive drop.
+persist.alpha.drop_fusion_hard_zero=true
