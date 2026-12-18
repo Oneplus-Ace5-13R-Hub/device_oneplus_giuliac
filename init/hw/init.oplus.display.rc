@@ -1,0 +1,10 @@
+#
+# init.oplus.display.rc for OnePlus Ace 5 (giuliac)
+# Sets ownership/permissions on /sys/kernel/oplus_display sysfs nodes so the
+# framework (DisplayService/RefreshRateController) can write min_fps and
+# related LTPO/AOD controls at runtime.
+#
+
+on boot
+    chown system system /sys/kernel/oplus_display/min_fps
+    chmod 0666 /sys/kernel/oplus_display/min_fps

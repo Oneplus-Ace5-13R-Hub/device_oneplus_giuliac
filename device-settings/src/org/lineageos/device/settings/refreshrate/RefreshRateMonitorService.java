@@ -37,14 +37,14 @@ public class RefreshRateMonitorService extends Service {
     private ContentObserver mMinModeObserver;
     private boolean mAppMonitoringActive = false;
 
-    // "auto" = full dynamic range: let SurfaceFlinger range across 60 to 165 by
+    // "auto" = full dynamic range: let SurfaceFlinger range across 60 to 120 by
     // content while the panel's ADFR self-refresh drops the DDIC to 1 Hz beneath.
-    // All five rates are one mode group and switch with the seamless timing-switch
-    // command, the 1363 MHz ones (144/165) too. Defining auto explicitly (instead of
-    // restoring the user's Android "Smooth display" baseline, which is often 60) is
-    // what keeps auto from welding the ceiling to 60Hz.
+    // All rates are one mode group and switch with the seamless timing-switch
+    // command. Defining auto explicitly (instead of restoring the user's Android
+    // "Smooth display" baseline, which is often 60) is what keeps auto from
+    // welding the ceiling to 60Hz.
     private static final float AUTO_MIN_REFRESH_RATE = 60f;
-    private static final float AUTO_PEAK_REFRESH_RATE = 165f;
+    private static final float AUTO_PEAK_REFRESH_RATE = 120f;
 
     // ===== Lifecycle =====
 
@@ -218,7 +218,7 @@ public class RefreshRateMonitorService extends Service {
                 : mRefreshRateController.getLtpoFloor();
         RefreshRateController.applyLtpoFloor(ltpoFloor);
 
-        // fps == 0 (auto): open SF to the full 60..165 range so it can pick the mode
+        // fps == 0 (auto): open SF to the full 60..120 range so it can pick the mode
         // by content. fps > 0 (fixed): lock SF to that single mode (MIN == PEAK).
         final float minRate = (fps == 0) ? AUTO_MIN_REFRESH_RATE : (float) fps;
         final float peakRate = (fps == 0) ? AUTO_PEAK_REFRESH_RATE : (float) fps;
