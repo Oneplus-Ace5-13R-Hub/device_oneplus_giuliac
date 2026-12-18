@@ -36,6 +36,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_port_130.xml \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_port_131.xml
 
+# OPlus display sysfs permissions (LTPO min_fps / AOD).
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/init/hw/init.oplus.display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.display.rc
+
 # Dolby Vision
 $(call soong_config_set_bool,dolby_vision,target_supports_dolby_vision,true)
 

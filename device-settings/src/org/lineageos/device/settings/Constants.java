@@ -61,10 +61,12 @@ public class Constants {
     public static final String KEY_FAST_CHARGING = "fast_charging";
     public static final String KEY_NIGHT_CHARGING = "night_charging";
 
-    /** cool_down steps on svooc_2_0_curr_table (Ibus mA), DT vooc_curr_table_type=2.
-     *  0 unvotes USER_VOTER entirely: the 9.5 A / 100 W brick class. */
+    /** cool_down steps index oplus_spec,cool_down_vooc_curr_ma in the charging
+     *  DT (battery current mA, 1-based level):
+     *  1=1200, 2=1500, 3=2000, 4=2500, 5=3000, 6=3000.
+     *  0 unvotes USER_VOTER entirely: the 80 W (10 V / 8 A) brick class. */
     public static final String COOL_DOWN_UNLIMITED = "0";
-    public static final String COOL_DOWN_NIGHT = "1";      // 1500 mA
+    public static final String COOL_DOWN_NIGHT = "2";      // 1500 mA
     public static final String COOL_DOWN_STANDARD = "5";   // 3000 mA
 
     /** Mirrored to Settings.System for the SystemUI charging HUD, which must not

@@ -9,7 +9,7 @@ class HapticWave(val ms: Float, val samples: FloatArray)
 object HapticWaves {
     const val BIN_MS = 0.5f
 
-    val OP15_CRISP = mapOf(
+    val ACE5_CRISP = mapOf(
         "click" to HapticWave(
             16.3f,
             floatArrayOf(
@@ -47,7 +47,7 @@ object HapticWaves {
         ),
     )
 
-    val OP15_GENTLE = mapOf(
+    val ACE5_GENTLE = mapOf(
         "click" to HapticWave(
             1.5f,
             floatArrayOf(
