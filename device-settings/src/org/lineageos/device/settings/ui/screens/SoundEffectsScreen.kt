@@ -40,6 +40,7 @@ import androidx.compose.material.icons.rounded.SpeakerPhone
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.SurroundSound
 import androidx.compose.material.icons.rounded.Tune
+import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -106,7 +107,7 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
     val state by controller.state.collectAsState()
     val spatialAvailable = remember { controller.isSpeakerSpatialAvailable() }
     val spatialBlocks = state.spatial && !state.headphones
-    val adjustable = state.available && !state.dolby && !spatialBlocks
+    val adjustable = state.available && !spatialBlocks
 
     OnResume {
         controller.refresh()
@@ -126,7 +127,7 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
                             R.string.sound_effects_unavailable
                         }
                     ),
-                    checked = state.enabled && !state.dolby && !spatialBlocks,
+                    checked = state.enabled && !spatialBlocks,
                     enabled = state.available,
                     customIcon = { PrefIcon(R.drawable.ic_sound_effects) },
                     onCheckedChange = { controller.setEnabled(it) },
@@ -167,6 +168,16 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
                             onCheckedChange = { controller.setSpeakerSpatialEnabled(it) },
                         )
                     }
+                }
+                item {
+                    SwitchPreference(
+                        title = stringResource(R.string.sound_effects_dolby_volume_title),
+                        summary = stringResource(R.string.sound_effects_dolby_volume_summary),
+                        checked = state.dolbyVolumeLeveler,
+                        enabled = state.available && adjustable,
+                        customIcon = { PrefIcon(R.drawable.ic_sound_effects) },
+                        onCheckedChange = { controller.setDolbyVolumeLeveler(it) },
+                    )
                 }
             }
         }
@@ -224,11 +235,10 @@ private fun SoundStage(state: AudioxState) {
     val label = colorResource(android.R.color.system_accent1_200)
     val scheme = MaterialTheme.colorScheme
     val shape = RoundedCornerShape(20.dp)
-    val active = state.available && !state.dolby && state.blockedBy == null &&
+    val active = state.available && state.blockedBy == null &&
         (!state.headphones || state.enabled)
     val status = when {
         !state.available -> stringResource(R.string.sound_effects_unavailable)
-        state.dolby -> stringResource(R.string.sound_effects_off_dolby)
         state.spatial && !state.headphones -> stringResource(R.string.sound_effects_off_spatial)
         state.blockedBy != null -> stringResource(
             R.string.sound_effects_blocked,
