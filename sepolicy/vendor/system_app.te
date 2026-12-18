@@ -1,7 +1,17 @@
-allow system_app sysfs_display:dir search;
-allow system_app sysfs_display:file rw_file_perms;
-allow system_app sysfs_graphics:dir search;
-allow system_app sysfs_graphics:file rw_file_perms;
-allow system_app proc_vibrator:dir search;
-allow system_app proc_vibrator:file rw_file_perms;
+# The DeviceSettings app runs as system_app (android.uid.system) and drives a few
+# vendor nodes directly.
+
+# Bypass charging (mmi_charging_enable) and the fast charging current cap
+# (cool_down) live under /sys/class/oplus_chg.
+allow system_app vendor_sysfs_usb_supply:dir search;
+allow system_app vendor_sysfs_usb_supply:file rw_file_perms;
+
+# HBM, AOD brightness, LTPO floor, panel test-TE and OnePulse PWM all live
+# under /sys/kernel/oplus_display.
+rw_dir_file(system_app, vendor_sysfs_graphics);
+
+# PanelFeature HAL (OnePulse PWM).
 hal_client_domain(system_app, vendor_hal_oplus_displaypanelfeature)
+
+# Haptic ringtone tuning reads the LRA frequency reported by the vibrator.
+allow system_app vendor_sysfs_haptics:file r_file_perms;
