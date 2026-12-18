@@ -20,9 +20,7 @@ public class RefreshRateTile extends TileService {
             RefreshRateController.REFRESH_RATE_AUTO,
             RefreshRateController.REFRESH_RATE_60,
             RefreshRateController.REFRESH_RATE_90,
-            RefreshRateController.REFRESH_RATE_120,
-            RefreshRateController.REFRESH_RATE_144,
-            RefreshRateController.REFRESH_RATE_165
+            RefreshRateController.REFRESH_RATE_120
     };
 
     private RefreshRateController mController;
@@ -127,10 +125,6 @@ public class RefreshRateTile extends TileService {
                 return getString(R.string.refresh_rate_90hz);
             case RefreshRateController.REFRESH_RATE_120:
                 return getString(R.string.refresh_rate_120hz);
-            case RefreshRateController.REFRESH_RATE_144:
-                return getString(R.string.refresh_rate_144hz);
-            case RefreshRateController.REFRESH_RATE_165:
-                return getString(R.string.refresh_rate_165hz);
             default:
                 return getString(R.string.refresh_rate_auto);
         }

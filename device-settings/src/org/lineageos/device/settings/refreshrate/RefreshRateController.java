@@ -158,9 +158,13 @@ public class RefreshRateController {
     // ===== LTPO master switch =====
 
     public static void applyLtpoFloor(int fps) {
+        // AUTO (0) is not a valid panel floor: oplus_adfr_min_fps_check() clamps 0
+        // to the first (highest) entry of the active ADFR table, so the panel never
+        // idles below the current mode's ceiling. 1 Hz is the deepest ADFR step.
+        final int floor = fps <= 0 ? 1 : fps;
         try {
             java.io.FileWriter writer = new java.io.FileWriter(Constants.NODE_LTPO_MIN_FPS);
-            writer.write(String.valueOf(fps));
+            writer.write(String.valueOf(floor));
             writer.close();
         } catch (Exception e) {
             Log.e(TAG, "Failed to write min_fps", e);
