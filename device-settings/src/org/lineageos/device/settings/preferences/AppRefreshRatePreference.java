@@ -154,10 +154,6 @@ public class AppRefreshRatePreference extends Preference {
                 return context.getResources().getString(R.string.refresh_rate_90hz);
             case 120:
                 return context.getResources().getString(R.string.refresh_rate_120hz);
-            case 144:
-                return context.getResources().getString(R.string.refresh_rate_144hz);
-            case 165:
-                return context.getResources().getString(R.string.refresh_rate_165hz);
         }
         return "";
     }
