@@ -89,8 +89,6 @@ internal fun refreshRateLabel(context: Context, fps: Int): String = when (fps) {
     60 -> context.getString(R.string.refresh_rate_60hz)
     90 -> context.getString(R.string.refresh_rate_90hz)
     120 -> context.getString(R.string.refresh_rate_120hz)
-    144 -> context.getString(R.string.refresh_rate_144hz)
-    165 -> context.getString(R.string.refresh_rate_165hz)
     else -> ""
 }
 
@@ -101,12 +99,8 @@ internal fun ltpoFloorSummary(context: Context, floor: Int): String = when {
     else -> context.getString(R.string.ltpo_floor_auto_summary)
 }
 
-// 165 Hz idles through the stock reserve-mode table (33 Hz or 1 Hz by brightness).
-// 144 Hz has no table, but its panel init turns on frame skipping, and the panel
-// reports 30 Hz and then 1 Hz there.
+// The panel idles through the stock reserve-mode table (60 Hz down to 1 Hz).
 private fun adfrSteps(modeHz: Int): IntArray = when (modeHz) {
-    165 -> intArrayOf(165, 33, 1)
-    144 -> intArrayOf(144, 30, 1)
     120 -> intArrayOf(120, 60, 30, 20, 10, 1)
     90 -> intArrayOf(90, 45, 30, 15, 10, 1)
     60 -> intArrayOf(60, 40, 30, 20, 10, 1)
