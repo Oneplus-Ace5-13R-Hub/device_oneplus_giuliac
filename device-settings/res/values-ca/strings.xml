@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Reproduir / pausar</string>
     <string name="pluskey_action_next_track">"Pista següent"</string>
     <string name="pluskey_action_bypass">Càrrega en derivació</string>
-    <string name="pluskey_action_peak">Impuls a 165 Hz</string>
     <string name="pluskey_action_rotate">"Gir automàtic"</string>
     <string name="pluskey_action_apps">"Obre l\'aplicació"</string>
     <string name="pluskey_note_none">Aquest gest no fa res.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Mostra o amaga la superposició de GameBar (FPS, temperatura, càrrega).</string>
     <string name="pluskey_note_bypass">Activa o desactiva el pas de càrrega mentre està endollat.</string>
     <string name="pluskey_note_hbm">Brillantor màxima activada o desactivada. Desactivada mentre PWM d\'un sol impuls està activat.</string>
-    <string name="pluskey_note_peak">Fixa 165 Hz. Prem de nou per tornar a LTPO.</string>
     <string name="pluskey_note_rotate">Bloqueja o desbloqueja la rotació.</string>
     <string name="pluskey_note_apps">Tria qualsevol aplicació. S\'obre després de desbloquejar.</string>
     <string name="pluskey_note_double_wait">La doble premuda està activada, així que una sola premuda espera 300 ms.</string>

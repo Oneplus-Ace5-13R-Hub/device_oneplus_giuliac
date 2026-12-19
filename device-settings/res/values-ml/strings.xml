@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">പ്ലേ / താൽക്കാലികമായി നിർത്തുക</string>
     <string name="pluskey_action_next_track">"അടുത്ത ട്രാക്ക്"</string>
     <string name="pluskey_action_bypass">ബൈപാസ് ചാർജിംഗ്</string>
-    <string name="pluskey_action_peak">165 Hz ബൂസ്റ്റ്</string>
     <string name="pluskey_action_rotate">"സ്‌ക്രീൻ സ്വയമേവ തിരിയൽ"</string>
     <string name="pluskey_action_apps">"ആപ്പ് തുറക്കുക"</string>
     <string name="pluskey_note_none">ഈ ഗസ്റ്റർ ഒന്നും ചെയ്യില്ല.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ഓവർലേ (FPS, താപനില, ലോഡ്) കാണിക്കുകയോ മറയ്ക്കുകയോ ചെയ്യുന്നു.</string>
     <string name="pluskey_note_bypass">ചാർജറിൽ ഇട്ടിരിക്കുമ്പോൾ ബൈപാസ് ചാർജിംഗ് ഓൺ/ഓഫ് ചെയ്യുന്നു.</string>
     <string name="pluskey_note_hbm">പീക്ക് ബ്രൈറ്റ്നസ് ഓൺ/ഓഫ്. One-Pulse PWM ഓണാണെങ്കിൽ ഇത് ഓഫായിരിക്കും.</string>
-    <string name="pluskey_note_peak">165 Hz ഉറപ്പിക്കുന്നു. LTPO-യിലേക്ക് മടങ്ങാൻ വീണ്ടും അമർത്തുക.</string>
     <string name="pluskey_note_rotate">സ്ക്രീൻ റൊട്ടേഷൻ ലോക്ക് ചെയ്യുകയോ അൺലോക്ക് ചെയ്യുകയോ ചെയ്യുന്നു.</string>
     <string name="pluskey_note_apps">ഏതെങ്കിലും ആപ്പ് തിരഞ്ഞെടുക്കുക. അൺലോക്ക് ചെയ്ത ശേഷം അത് തുറക്കും.</string>
     <string name="pluskey_note_double_wait">ഇരട്ട അമർത്തൽ ഓണാണ്, അതിനാൽ ഒറ്റ അമർത്തലിന് 300 ms കാത്തിരിക്കും.</string>

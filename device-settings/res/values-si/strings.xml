@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">වාදනය / විරාම</string>
     <string name="pluskey_action_next_track">"ඊළඟ ගීතය"</string>
     <string name="pluskey_action_bypass">බයිපාස් ආරෝපණය</string>
-    <string name="pluskey_action_peak">165 Hz ඉහළ නැංවීම</string>
     <string name="pluskey_action_rotate">"ස්වයංක්‍රීය කරකැවීම"</string>
     <string name="pluskey_action_apps">"යෙදුම විවෘත කරන්න"</string>
     <string name="pluskey_note_none">මෙම ඉංගිතය කිසිවක් නොකරයි.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar උපරි-තිරය (FPS, උෂ්ණත්වය, බර) පෙන්වයි හෝ සඟවයි.</string>
     <string name="pluskey_note_bypass">ප්ලග් කර ඇතිකල බයිපාස් ආරෝපණය ක්‍රියාත්මක හෝ අක්‍රිය කරයි.</string>
     <string name="pluskey_note_hbm">උපරි දීප්තිය ක්‍රියාත්මක හෝ අක්‍රිය කරයි. One-Pulse PWM ක්‍රියාත්මක විට අක්‍රියයි.</string>
-    <string name="pluskey_note_peak">165 Hz ස්ථාවර කරයි. LTPO වෙත යාමට නැවත එබන්න.</string>
     <string name="pluskey_note_rotate">හැරීම අගුළු දමයි හෝ අගුළු හරියි.</string>
     <string name="pluskey_note_apps">ඕනෑම යෙදුමක් තෝරන්න. අගුළු හැරීමෙන් පසු එය විවෘත වේ.</string>
     <string name="pluskey_note_double_wait">දෙවරක් එබීම ක්‍රියාත්මකයි, ඉතින් තනි එබීම මිලිතත්පර 300 ක් බලා සිටී.</string>

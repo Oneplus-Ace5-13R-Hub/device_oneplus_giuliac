@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Luaj / pauzë</string>
     <string name="pluskey_action_next_track">"Kënga tjetër"</string>
     <string name="pluskey_action_bypass">Kalimi i ngarkimit</string>
-    <string name="pluskey_action_peak">Nxitje 165 Hz</string>
     <string name="pluskey_action_rotate">"Rrotullim automatik"</string>
     <string name="pluskey_action_apps">"Hap aplikacionin"</string>
     <string name="pluskey_note_none">Ky gjest nuk bën asgjë.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Shfaq ose fsheh mbivendosjen e GameBar (FPS, temperaturë, ngarkesë).</string>
     <string name="pluskey_note_bypass">Ndez ose fik kalimin e ngarkimit ndërsa është i lidhur.</string>
     <string name="pluskey_note_hbm">Ndriçimi maksimal ndezur ose fikur. Fikur kur One-Pulse PWM është aktiv.</string>
-    <string name="pluskey_note_peak">Fikson 165 Hz. Shtype përsëri për t\'u kthyer te LTPO.</string>
     <string name="pluskey_note_rotate">Kyç ose zhbllokon rrotullimin.</string>
     <string name="pluskey_note_apps">Zgjidh çdo aplikacion. Hapet pasi të zhbllokoni.</string>
     <string name="pluskey_note_double_wait">Shtypja e dyfishtë është aktive, ndaj një shtypje e vetme pret 300 ms.</string>

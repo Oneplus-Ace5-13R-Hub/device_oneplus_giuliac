@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ຫຼິ້ນ / ຢຸດຊົ່ວຄາວ</string>
     <string name="pluskey_action_next_track">"​ເພງ​ຕໍ່​ໄປ"</string>
     <string name="pluskey_action_bypass">ການຂ້າມການສາກໄຟ</string>
-    <string name="pluskey_action_peak">ເລັ່ງ 165 Hz</string>
     <string name="pluskey_action_rotate">"ໝຸນ​ອັດ​ຕະ​ໂນ​ມັດ"</string>
     <string name="pluskey_action_apps">"ເປີດແອັບ"</string>
     <string name="pluskey_note_none">ທ່າທາງນີ້ບໍ່ເຮັດວຽກ.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">ສະແດງ ຫຼື ເຊື່ອງ GameBar ທັບຊ້ອນ (FPS, ອຸນຫະພູມ, ໂຫຼດ).</string>
     <string name="pluskey_note_bypass">ສະຫຼັບການຂ້າມການສາກໄຟ ໃນຂະນະທີ່ສຽບຢູ່.</string>
     <string name="pluskey_note_hbm">ເປີດ ຫຼື ປິດຄວາມສະຫວ່າງສູງສຸດ. ປິດຢູ່ເມື່ອ One-Pulse PWM ເປີດ.</string>
-    <string name="pluskey_note_peak">ຄົງ 165 Hz. ກົດອີກຄັ້ງເພື່ອກັບໄປ LTPO.</string>
     <string name="pluskey_note_rotate">ລັອກ ຫຼື ປົດລັອກການໝຸນ.</string>
     <string name="pluskey_note_apps">ເລືອກແອັບໃດກໍໄດ້. ມັນຈະເປີດຫຼັງຈາກປົດລັອກ.</string>
     <string name="pluskey_note_double_wait">ການກົດສອງຄັ້ງເປີດຢູ່, ດັ່ງນັ້ນການກົດຄັ້ງດຽວຈະລໍຖ້າ 300 ms.</string>

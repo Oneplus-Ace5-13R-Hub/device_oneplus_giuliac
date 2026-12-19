@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ప్లే / పాజ్</string>
     <string name="pluskey_action_next_track">"తర్వాత ట్రాక్"</string>
     <string name="pluskey_action_bypass">బైపాస్ ఛార్జింగ్</string>
-    <string name="pluskey_action_peak">165 Hz బూస్ట్</string>
     <string name="pluskey_action_rotate">"ఆటో-రొటేట్‌"</string>
     <string name="pluskey_action_apps">"యాప్‌ని తెరవండి"</string>
     <string name="pluskey_note_none">ఈ సైగ ఏమీ చేయదు.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ఓవర్‌లేని (FPS, ఉష్ణోగ్రత, లోడ్) చూపుతుంది లేదా దాచుతుంది.</string>
     <string name="pluskey_note_bypass">ప్లగ్ చేసి ఉన్నప్పుడు బైపాస్ ఛార్జింగ్‌ను టోగుల్ చేస్తుంది.</string>
     <string name="pluskey_note_hbm">గరిష్ట ప్రకాశం ఆన్ లేదా ఆఫ్. One-Pulse PWM ఆన్‌లో ఉంటే ఆఫ్‌లో ఉంటుంది.</string>
-    <string name="pluskey_note_peak">165 Hz ను పిన్ చేస్తుంది. LTPO కి తిరిగి వెళ్లడానికి మళ్లీ నొక్కండి.</string>
     <string name="pluskey_note_rotate">రొటేషన్‌ను లాక్ లేదా అన్‌లాక్ చేస్తుంది.</string>
     <string name="pluskey_note_apps">ఏ యాప్‌నైనా ఎంచుకోండి. మీరు అన్‌లాక్ చేసిన తర్వాత అది తెరుచుకుంటుంది.</string>
     <string name="pluskey_note_double_wait">రెండుసార్లు నొక్కడం ఆన్‌లో ఉంది, కాబట్టి ఒక్కసారి నొక్కితే 300 ms వేచి ఉంటుంది.</string>

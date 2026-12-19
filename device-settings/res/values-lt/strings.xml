@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Groti / pristabdyti</string>
     <string name="pluskey_action_next_track">"Kitas takelis"</string>
     <string name="pluskey_action_bypass">Įkrovimo apėjimas</string>
-    <string name="pluskey_action_peak">165 Hz pagreitis</string>
     <string name="pluskey_action_rotate">"Automatinis pasukimas"</string>
     <string name="pluskey_action_apps">"Atidaryti programą"</string>
     <string name="pluskey_note_none">Šis gestas nieko nedaro.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Rodo arba slepia GameBar perdangą (FPS, temperatūra, apkrova).</string>
     <string name="pluskey_note_bypass">Perjungia apėjimą įkrovimui, kol prijungta prie maitinimo.</string>
     <string name="pluskey_note_hbm">Didžiausias ryškumas įjungtas arba išjungtas. Išjungtas, kai įjungtas One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Fiksuoja 165 Hz. Paspauskite dar kartą, kad grįžtumėte prie LTPO.</string>
     <string name="pluskey_note_rotate">Užrakina arba atrakina sukimąsi.</string>
     <string name="pluskey_note_apps">Pasirinkite bet kurią programą. Ji atsidarys po atrakinimo.</string>
     <string name="pluskey_note_double_wait">Dvigubas paspaudimas įjungtas, todėl vienas paspaudimas laukia 300 ms.</string>

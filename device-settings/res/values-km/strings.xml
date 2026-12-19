@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ចាក់ / ផ្អាក</string>
     <string name="pluskey_action_next_track">"បទ​បន្ទាប់"</string>
     <string name="pluskey_action_bypass">Bypass charging</string>
-    <string name="pluskey_action_peak">ការបង្កើន 165 Hz</string>
     <string name="pluskey_action_rotate">"បង្វិល​ស្វ័យ​ប្រវត្តិ"</string>
     <string name="pluskey_action_apps">"បើកកម្មវិធី"</string>
     <string name="pluskey_note_none">ចលនានេះមិនធ្វើអ្វីទេ។</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">បង្ហាញ ឬលាក់ថ្នាក់ GameBar (FPS, សីតុណ្ហភាព, ការផ្ទុក)។</string>
     <string name="pluskey_note_bypass">បិទ/បើកការសាកថ្មពេលកំពុងតភ្ជាប់ថាមពល។</string>
     <string name="pluskey_note_hbm">ពន្លឺកំពូលបើក ឬបិទ។ បិទនៅពេល One-Pulse PWM បើក។</string>
-    <string name="pluskey_note_peak">ចាក់ខ្ជាប់ 165 Hz។ ចុចម្តងទៀតដើម្បីត្រលប់ទៅ LTPO។</string>
     <string name="pluskey_note_rotate">ចាក់ជាប់ ឬដោះការចាក់ជាប់ការបង្វិល។</string>
     <string name="pluskey_note_apps">ជ្រើសរើសកម្មវិធីណាមួយ។ វាបើកបន្ទាប់ពីអ្នកដោះសោ។</string>
     <string name="pluskey_note_double_wait">ការចុចពីរដងត្រូវបានបើក ដូច្នេះការចុចមួយដងរង់ចាំ 300 ms។</string>

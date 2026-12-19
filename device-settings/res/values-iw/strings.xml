@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">הפעלה / השהיה</string>
     <string name="pluskey_action_next_track">"הטראק הבא"</string>
     <string name="pluskey_action_bypass">טעינה עוקפת</string>
-    <string name="pluskey_action_peak">הגברה ל-165 הרץ</string>
     <string name="pluskey_action_rotate">"סיבוב אוטומטי"</string>
     <string name="pluskey_action_apps">"פתיחת האפליקציה"</string>
     <string name="pluskey_note_none">המחווה הזו לא עושה כלום.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">מציג או מסתיר את שכבת GameBar (FPS, טמפרטורה, עומס).</string>
     <string name="pluskey_note_bypass">מפעיל או מכבה עקיפת טעינה בזמן חיבור לחשמל.</string>
     <string name="pluskey_note_hbm">בהירות שיא פעילה או כבויה. כבויה כשה-One-Pulse PWM פעיל.</string>
-    <string name="pluskey_note_peak">נועל על 165 הרץ. לחץ שוב כדי לחזור ל-LTPO.</string>
     <string name="pluskey_note_rotate">נועל או משחרר את הסיבוב.</string>
     <string name="pluskey_note_apps">בחר כל אפליקציה. היא נפתחת אחרי הפתיחה.</string>
     <string name="pluskey_note_double_wait">לחיצה כפולה פעילה, לכן לחיצה בודדת ממתינה 300 מ״ש.</string>

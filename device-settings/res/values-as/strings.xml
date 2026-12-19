@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">চলাওক / থমকাওক</string>
     <string name="pluskey_action_next_track">"পৰৱৰ্তী ট্ৰেক"</string>
     <string name="pluskey_action_bypass">বাইপাছ চাৰ্জিং</string>
-    <string name="pluskey_action_peak">165 Hz বুষ্ট</string>
     <string name="pluskey_action_rotate">"স্বয়ং-ঘূৰ্ণন"</string>
     <string name="pluskey_action_apps">"এপ্‌টো খোলক"</string>
     <string name="pluskey_note_none">এই ভঙ্গিমাই একো নকৰে।</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ওভাৰলে দেখুৱায় বা লুকুৱায় (FPS, তাপমাত্ৰা, লোড)।</string>
     <string name="pluskey_note_bypass">প্লাগ লগাই থাকোঁতে বাইপাছ চাৰ্জিং অন বা অফ কৰে।</string>
     <string name="pluskey_note_hbm">পিক ব্ৰাইটনেছ অন বা অফ। One-Pulse PWM অন থাকিলে অফ থাকে।</string>
-    <string name="pluskey_note_peak">165 Hz স্থিৰ কৰে। পুনৰ টিপিলে LTPO-লৈ ঘূৰি যায়।</string>
     <string name="pluskey_note_rotate">ঘূৰ্ণন লক বা আনলক কৰে।</string>
     <string name="pluskey_note_apps">যিকোনো এপ বাছক। আনলক কৰাৰ পাছত ই খোলে।</string>
     <string name="pluskey_note_double_wait">দুবাৰ টিপা অন আছে, সেয়েহে এবাৰ টিপিলে 300 ms অপেক্ষা কৰে।</string>

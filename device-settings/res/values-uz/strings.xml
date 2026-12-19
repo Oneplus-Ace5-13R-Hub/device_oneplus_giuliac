@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Ijro / pauza</string>
     <string name="pluskey_action_next_track">"Keyingi musiqa"</string>
     <string name="pluskey_action_bypass">Zaryadlashni chetlab o‘tish</string>
-    <string name="pluskey_action_peak">165 Hz kuchaytirish</string>
     <string name="pluskey_action_rotate">"Avto-burilish"</string>
     <string name="pluskey_action_apps">"Ilovani ochish"</string>
     <string name="pluskey_note_none">Bu ishora hech narsa qilmaydi.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar oynasini ko‘rsatadi yoki yashiradi (FPS, harorat, yuklama)</string>
     <string name="pluskey_note_bypass">Ulanganda batareyani zaryadlashni chetlab o‘tishni yoqadi yoki o‘chiradi</string>
     <string name="pluskey_note_hbm">Eng yuqori yorqinlik yoqiladi yoki o‘chiriladi. One-Pulse PWM yoqilganda o‘chiq bo‘ladi</string>
-    <string name="pluskey_note_peak">165 Hz ni qat’iy qo‘yadi. LTPO ga qaytish uchun yana bosing</string>
     <string name="pluskey_note_rotate">Ekran aylanishini qulflaydi yoki ochadi</string>
     <string name="pluskey_note_apps">Istalgan ilovani tanlang. Qulfni ochgandan keyin ochiladi</string>
     <string name="pluskey_note_double_wait">Ikki marta bosish yoqilgan, shuning uchun bir marta bosish 300 ms kutadi</string>

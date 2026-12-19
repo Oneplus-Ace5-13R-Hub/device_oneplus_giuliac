@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Відтворити / пауза</string>
     <string name="pluskey_action_next_track">"Наступна композиція"</string>
     <string name="pluskey_action_bypass">Пряме живлення телефону</string>
-    <string name="pluskey_action_peak">Прискорення 165 Гц</string>
     <string name="pluskey_action_rotate">"Автообертання"</string>
     <string name="pluskey_action_apps">"Відкрити додаток"</string>
     <string name="pluskey_note_none">Цей жест нічого не робить.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Показує або приховує накладку GameBar (FPS, температура, навантаження).</string>
     <string name="pluskey_note_bypass">Перемикає обхід заряджання, коли пристрій підключено.</string>
     <string name="pluskey_note_hbm">Пікова яскравість увімкнена або вимкнена. Вимкнено, коли увімкнено One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Закріплює 165 Гц. Натисніть знову, щоб повернутися до LTPO.</string>
     <string name="pluskey_note_rotate">Блокує або розблокує поворот екрана.</string>
     <string name="pluskey_note_apps">Виберіть будь-який застосунок. Він відкриється після розблокування.</string>
     <string name="pluskey_note_double_wait">Подвійне натискання увімкнено, тому одиночне натискання чекає 300 мс.</string>

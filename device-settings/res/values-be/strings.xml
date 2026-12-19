@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Прайграць / паўза</string>
     <string name="pluskey_action_next_track">"Наступны трэк"</string>
     <string name="pluskey_action_bypass">Абыходная зарадка</string>
-    <string name="pluskey_action_peak">Прыскарэнне 165 Гц</string>
     <string name="pluskey_action_rotate">"Аўтапаварот"</string>
     <string name="pluskey_action_apps">"Адкрыць праграму"</string>
     <string name="pluskey_note_none">Гэты жэст нічога не робіць.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Паказвае або хавае накладку GameBar (FPS, тэмпература, загрузка).</string>
     <string name="pluskey_note_bypass">Перамыкае абыход зарадкі, пакуль тэлефон падключаны.</string>
     <string name="pluskey_note_hbm">Пікавая яркасць уключана або выключана. Выключана, калі ўключаны One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Замацоўвае 165 Гц. Націсніце яшчэ раз, каб вярнуцца да LTPO.</string>
     <string name="pluskey_note_rotate">Блакіруе або разблакіроўвае паварот экрана.</string>
     <string name="pluskey_note_apps">Выберыце любую праграму. Яна адкрыецца пасля разблакіроўкі.</string>
     <string name="pluskey_note_double_wait">Двайное націсканне ўключана, таму адзінкавае націсканне чакае 300 мс.</string>

@@ -13,11 +13,14 @@ import android.app.Service;
 import android.content.Context;
 import android.content.Intent;
 import android.database.ContentObserver;
+import android.hardware.display.DisplayManager;
 import android.os.Handler;
 import android.os.IBinder;
+import android.os.PowerManager;
 import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.Log;
+import android.view.Display;
 
 import org.lineageos.device.settings.Constants;
 import org.lineageos.device.settings.display.HbmController;
@@ -35,6 +38,9 @@ public class RefreshRateMonitorService extends Service {
     private Handler mHandler;
     private ForegroundAppDetector mForegroundDetector;
     private ContentObserver mMinModeObserver;
+    private DisplayManager mDisplayManager;
+    private DisplayManager.DisplayListener mDisplayListener;
+    private Runnable mReapplyLtpoFloor;
     private boolean mAppMonitoringActive = false;
 
     // "auto" = full dynamic range: let SurfaceFlinger range across 60 to 120 by
@@ -55,6 +61,7 @@ public class RefreshRateMonitorService extends Service {
         mRefreshRateController = RefreshRateController.getInstance(this);
         mHandler = new Handler();
         mForegroundDetector = ForegroundAppDetector.getInstance(this);
+        mReapplyLtpoFloor = this::applyLtpoFloorIfNeeded;
         mMinModeObserver = new ContentObserver(mHandler) {
             @Override
             public void onChange(boolean selfChange) {
@@ -66,12 +73,40 @@ public class RefreshRateMonitorService extends Service {
                 false,
                 mMinModeObserver
         );
+
+        // A panel mode switch invokes oplus_adfr_status_reset() in the kernel, which
+        // restores sa_min_fps to the new mode's ceiling and drops our LTPO floor.
+        // Re-apply the floor whenever the framework reports a refresh-rate change.
+        mDisplayManager = (DisplayManager) getSystemService(DISPLAY_SERVICE);
+        mDisplayListener = new DisplayManager.DisplayListener() {
+            @Override
+            public void onDisplayAdded(int displayId) {}
+
+            @Override
+            public void onDisplayRemoved(int displayId) {}
+
+            @Override
+            public void onDisplayChanged(int displayId) {
+                if (displayId == Display.DEFAULT_DISPLAY) {
+                    applyLtpoFloorIfNeeded();
+                }
+            }
+        };
+        if (mDisplayManager != null) {
+            mDisplayManager.registerDisplayListener(mDisplayListener, mHandler);
+        }
         if (Constants.DEBUG) Log.i(TAG, "Service created");
     }
 
     @Override
     public void onDestroy() {
         super.onDestroy();
+        if (mDisplayManager != null && mDisplayListener != null) {
+            mDisplayManager.unregisterDisplayListener(mDisplayListener);
+        }
+        if (mHandler != null && mReapplyLtpoFloor != null) {
+            mHandler.removeCallbacks(mReapplyLtpoFloor);
+        }
         if (mMinModeObserver != null) {
             getContentResolver().unregisterContentObserver(mMinModeObserver);
             mMinModeObserver = null;
@@ -205,6 +240,32 @@ public class RefreshRateMonitorService extends Service {
 
     // ===== Refresh rate application via Settings =====
 
+    private void applyLtpoFloorIfNeeded() {
+        if (HbmController.getInstance(this).isHbmEnabled()) {
+            return;
+        }
+        PowerManager powerManager = (PowerManager) getSystemService(POWER_SERVICE);
+        if (powerManager != null && !powerManager.isInteractive()) {
+            return;
+        }
+
+        final int ltpoFloor = isMinModeActive()
+                ? RefreshRateController.REFRESH_RATE_AUTO
+                : mRefreshRateController.getLtpoFloor();
+        final int desired = ltpoFloor <= 0 ? 1 : ltpoFloor;
+        final String current = FileUtils.readLineTrimmed(Constants.NODE_LTPO_MIN_FPS);
+        if (current != null) {
+            try {
+                if (Integer.parseInt(current) == desired) {
+                    return;
+                }
+            } catch (NumberFormatException ignored) {
+                // Fall through and rewrite the node.
+            }
+        }
+        RefreshRateController.applyLtpoFloor(ltpoFloor);
+    }
+
     private void applyRefreshRate(int fps) {
         // HBM pins the refresh rate to 120Hz to avoid timing-switch flashes; don't
         // fight that pin - overrides re-apply on the next app change after HBM ends
@@ -212,11 +273,6 @@ public class RefreshRateMonitorService extends Service {
             if (Constants.DEBUG) Log.i(TAG, "HBM active, skipping refresh rate change");
             return;
         }
-
-        int ltpoFloor = isMinModeActive()
-                ? RefreshRateController.REFRESH_RATE_AUTO
-                : mRefreshRateController.getLtpoFloor();
-        RefreshRateController.applyLtpoFloor(ltpoFloor);
 
         // fps == 0 (auto): open SF to the full 60..120 range so it can pick the mode
         // by content. fps > 0 (fixed): lock SF to that single mode (MIN == PEAK).
@@ -239,5 +295,12 @@ public class RefreshRateMonitorService extends Service {
                 peakRate,
                 UserHandle.USER_CURRENT
         );
+
+        // Write the ADFR floor only after MIN/PEAK: if the framework switches modes,
+        // oplus_adfr_status_reset() overwrites min_fps with the new mode rate. Also
+        // schedule a follow-up in case the mode switch completes asynchronously.
+        applyLtpoFloorIfNeeded();
+        mHandler.removeCallbacks(mReapplyLtpoFloor);
+        mHandler.postDelayed(mReapplyLtpoFloor, 500);
     }
 }

@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Тоглуулах / зогсоох</string>
     <string name="pluskey_action_next_track">"Дараагийн трек"</string>
     <string name="pluskey_action_bypass">Bypass цэнэглэлт</string>
-    <string name="pluskey_action_peak">165 Hz нэмэгдүүлэлт</string>
     <string name="pluskey_action_rotate">"Автоматаар эргэх"</string>
     <string name="pluskey_action_apps">"Апп нээх"</string>
     <string name="pluskey_note_none">Энэ зангаа ямар ч үйлдэл хийхгүй.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar давхаргыг харуулах эсвэл нуух (FPS, температур, ачаалал).</string>
     <string name="pluskey_note_bypass">Цахилгаанд холбогдсон үед шууд цэнэглэлтийг асаах/унтраана.</string>
     <string name="pluskey_note_hbm">Дээд гэрэлтүүлэг асаах/унтраах. One-Pulse PWM асаалттай үед унтарна.</string>
-    <string name="pluskey_note_peak">165 Hz-г бэхэлнэ. Дахин дарвал LTPO руу буцна.</string>
     <string name="pluskey_note_rotate">Эргэлтийг түгжих эсвэл тайлна.</string>
     <string name="pluskey_note_apps">Дурын аппликейшн сонгоно уу. Түгжээг тайлсны дараа нээгдэнэ.</string>
     <string name="pluskey_note_double_wait">Хоёр дарах асаалттай тул нэг дарахад 300 мс хүлээнэ.</string>

@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Dlala / misa</string>
     <string name="pluskey_action_next_track">"Ithrekhi elandelayo"</string>
     <string name="pluskey_action_bypass">Dlula ukushaja</string>
-    <string name="pluskey_action_peak">Ukukhuphula kwe-165 Hz</string>
     <string name="pluskey_action_rotate">"Ukuphenduka okuzenzakalelayo"</string>
     <string name="pluskey_action_apps">"Vula uhlelo lokusebenza"</string>
     <string name="pluskey_note_none">Lo mkhuba awenzi lutho.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Ivula noma ivala ukumboza kwe-GameBar (i-FPS, izinga lokushisa, umthwalo).</string>
     <string name="pluskey_note_bypass">Ishintsha ukugcina ukushaja kuvuliwe uma kuxhunyiwe.</string>
     <string name="pluskey_note_hbm">I-peak brightness ivuliwe noma ivaliwe. Ivalekile uma i-One-Pulse PWM ivuliwe.</string>
-    <string name="pluskey_note_peak">Ibopha i-165 Hz. Cindezela futhi ukubuyela ku-LTPO.</string>
     <string name="pluskey_note_rotate">Ikhiya noma ivula ukujikeleza.</string>
     <string name="pluskey_note_apps">Khetha noma iyiphi i-app. Ivulwa ngemva kokuvula.</string>
     <string name="pluskey_note_double_wait">Ukucindezela kabili kuvuliwe, ngakho ukucindezela kanye kulinde i-300 ms.</string>

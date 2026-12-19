@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Phát / tạm dừng</string>
     <string name="pluskey_action_next_track">"Bản nhạc tiếp theo"</string>
     <string name="pluskey_action_bypass">Bỏ qua sạc</string>
-    <string name="pluskey_action_peak">Tăng tốc 165 Hz</string>
     <string name="pluskey_action_rotate">"Tự động xoay"</string>
     <string name="pluskey_action_apps">"Mở ứng dụng"</string>
     <string name="pluskey_note_none">Cử chỉ này không có tác dụng.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Hiện hoặc ẩn lớp phủ GameBar (FPS, nhiệt độ, tải).</string>
     <string name="pluskey_note_bypass">Bật hoặc tắt sạc bỏ qua khi đang cắm sạc.</string>
     <string name="pluskey_note_hbm">Bật hoặc tắt độ sáng đỉnh. Tắt khi One-Pulse PWM đang bật.</string>
-    <string name="pluskey_note_peak">Ghim 165 Hz. Nhấn lại để quay về LTPO.</string>
     <string name="pluskey_note_rotate">Khóa hoặc mở khóa xoay màn hình.</string>
     <string name="pluskey_note_apps">Chọn bất kỳ ứng dụng nào. Ứng dụng sẽ mở sau khi bạn mở khóa.</string>
     <string name="pluskey_note_double_wait">Đang bật nhấn đúp, nên một lần nhấn sẽ chờ 300 ms.</string>

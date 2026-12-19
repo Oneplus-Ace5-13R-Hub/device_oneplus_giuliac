@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Reproduzir / pausar</string>
     <string name="pluskey_action_next_track">"Próxima faixa"</string>
     <string name="pluskey_action_bypass">Carregamento direto</string>
-    <string name="pluskey_action_peak">Aumento para 165 Hz</string>
     <string name="pluskey_action_rotate">"Giro automático"</string>
     <string name="pluskey_action_apps">"Abrir app"</string>
     <string name="pluskey_note_none">Este gesto não faz nada.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Mostra ou oculta a sobreposição do GameBar (FPS, temperatura, carga).</string>
     <string name="pluskey_note_bypass">Ativa ou desativa o bypass de carregamento enquanto conectado.</string>
     <string name="pluskey_note_hbm">Brilho máximo ativado ou desativado. Desativado enquanto o One-Pulse PWM estiver ativo.</string>
-    <string name="pluskey_note_peak">Fixa em 165 Hz. Pressione de novo para voltar ao LTPO.</string>
     <string name="pluskey_note_rotate">Bloqueia ou desbloqueia a rotação.</string>
     <string name="pluskey_note_apps">Escolha qualquer app. Ele abre após você desbloquear.</string>
     <string name="pluskey_note_double_wait">O clique duplo está ativo, então um toque único aguarda 300 ms.</string>

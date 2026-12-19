@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Reproducir / pausar</string>
     <string name="pluskey_action_next_track">"Seguinte pista"</string>
     <string name="pluskey_action_bypass">Carga de derivación</string>
-    <string name="pluskey_action_peak">Impulso a 165 Hz</string>
     <string name="pluskey_action_rotate">"Xirar automaticamente"</string>
     <string name="pluskey_action_apps">"Abrir aplicación"</string>
     <string name="pluskey_note_none">Este xesto non fai nada.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Mostra ou oculta a superposición de GameBar (FPS, temperatura, carga).</string>
     <string name="pluskey_note_bypass">Activa ou desactiva o carga con bypass mentres está conectado.</string>
     <string name="pluskey_note_hbm">Brillo máximo activado ou desactivado. Desactivado mentres One-Pulse PWM está activo.</string>
-    <string name="pluskey_note_peak">Fixa 165 Hz. Preme de novo para volver a LTPO.</string>
     <string name="pluskey_note_rotate">Bloquea ou desbloquea a rotación.</string>
     <string name="pluskey_note_apps">Escolle calquera aplicación. Ábrese despois de desbloquear.</string>
     <string name="pluskey_note_double_wait">O dobre premer está activo, así que un premer simple espera 300 ms.</string>

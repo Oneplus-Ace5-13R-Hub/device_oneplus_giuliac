@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">چلائیں / روکیں</string>
     <string name="pluskey_action_next_track">"اگلا ٹریک"</string>
     <string name="pluskey_action_bypass">بائی پاس چارجنگ</string>
-    <string name="pluskey_action_peak">165 Hz بوسٹ</string>
     <string name="pluskey_action_rotate">"خود کار طور پر گھمائیں"</string>
     <string name="pluskey_action_apps">"ایپ کھولیں"</string>
     <string name="pluskey_note_none">یہ اشارہ کچھ نہیں کرتا۔</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar اوورلے (FPS، درجہ حرارت، لوڈ) دکھاتا یا چھپاتا ہے۔</string>
     <string name="pluskey_note_bypass">پلگ ان ہونے کے دوران بائی پاس چارجنگ ٹوگل کرتا ہے۔</string>
     <string name="pluskey_note_hbm">پیک برائٹنس آن یا آف۔ One-Pulse PWM آن ہونے پر آف رہتا ہے۔</string>
-    <string name="pluskey_note_peak">165 Hz پن کرتا ہے۔ LTPO پر واپس جانے کے لیے دوبارہ دبائیں۔</string>
     <string name="pluskey_note_rotate">گردش کو لاک یا ان لاک کرتا ہے۔</string>
     <string name="pluskey_note_apps">کوئی بھی ایپ چنیں۔ ان لاک کرنے کے بعد کھلتی ہے۔</string>
     <string name="pluskey_note_double_wait">ڈبل پریس آن ہے، اس لیے سنگل پریس 300 ms انتظار کرے گا۔</string>

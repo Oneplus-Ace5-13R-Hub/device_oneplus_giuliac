@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Esita / peata</string>
     <string name="pluskey_action_next_track">"Järgmine lugu"</string>
     <string name="pluskey_action_bypass">Möödalaadimine</string>
-    <string name="pluskey_action_peak">165 Hz hoog</string>
     <string name="pluskey_action_rotate">"Autom. pööramine"</string>
     <string name="pluskey_action_apps">"Ava rakendus"</string>
     <string name="pluskey_note_none">See žest ei tee midagi.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Näitab või peidab GameBari kattekihi (FPS, temperatuur, koormus).</string>
     <string name="pluskey_note_bypass">Lülitab laadimisel mööduslaadimise sisse või välja.</string>
     <string name="pluskey_note_hbm">Tipp-heledus sisse või välja. On väljas, kui One-Pulse PWM on sees.</string>
-    <string name="pluskey_note_peak">Kinnitab 165 Hz. Vajuta uuesti, et naasta LTPO juurde.</string>
     <string name="pluskey_note_rotate">Lukustab või vabastab pöörde.</string>
     <string name="pluskey_note_apps">Vali mis tahes rakendus. Avaneb pärast lukustuse avamist.</string>
     <string name="pluskey_note_double_wait">Topeltvajutus on sisse lülitatud, seega ootab üks vajutus 300 ms.</string>

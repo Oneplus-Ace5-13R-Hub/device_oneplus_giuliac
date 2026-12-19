@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Toista / tauko</string>
     <string name="pluskey_action_next_track">"Seuraava raita"</string>
     <string name="pluskey_action_bypass">Ohituslataus</string>
-    <string name="pluskey_action_peak">165 Hz tehostus</string>
     <string name="pluskey_action_rotate">"Automaattinen kääntö"</string>
     <string name="pluskey_action_apps">"Avaa sovellus"</string>
     <string name="pluskey_note_none">Tämä ele ei tee mitään.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Näyttää tai piilottaa GameBar-peiton (FPS, lämpötila, kuorma).</string>
     <string name="pluskey_note_bypass">Kytkee ohitavan latauksen päälle tai pois kytkettynä laturiin.</string>
     <string name="pluskey_note_hbm">Huippukirkkaus päälle tai pois. Pois, kun One-Pulse PWM on päällä.</string>
-    <string name="pluskey_note_peak">Lukitsee 165 Hz. Paina uudelleen palataksesi LTPO-tilaan.</string>
     <string name="pluskey_note_rotate">Lukitsee tai vapauttaa näytön kierron.</string>
     <string name="pluskey_note_apps">Valitse mikä tahansa sovellus. Se avautuu lukituksen poiston jälkeen.</string>
     <string name="pluskey_note_double_wait">Kaksoispainallus on päällä, joten yksittäinen painallus odottaa 300 ms.</string>

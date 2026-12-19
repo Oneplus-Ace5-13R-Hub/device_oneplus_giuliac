@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">پخش / توقف</string>
     <string name="pluskey_action_next_track">"آهنگ بعدی"</string>
     <string name="pluskey_action_bypass">شارژ مستقیم</string>
-    <string name="pluskey_action_peak">افزایش ۱۶۵ Hz</string>
     <string name="pluskey_action_rotate">"چرخش خودکار"</string>
     <string name="pluskey_action_apps">"باز کردن برنامه"</string>
     <string name="pluskey_note_none">این حرکت کاری انجام نمی‌دهد.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">نمایش یا پنهان کردن همپوشانی GameBar (FPS، دما، بار).</string>
     <string name="pluskey_note_bypass">شارژ بای‌پس را هنگام وصل بودن به برق تغییر می‌دهد.</string>
     <string name="pluskey_note_hbm">روشنایی اوج روشن یا خاموش. وقتی PWM یک‌پالسی روشن است خاموش است.</string>
-    <string name="pluskey_note_peak">۱۶۵ Hz را ثابت می‌کند. دوباره فشار دهید تا به LTPO برگردید.</string>
     <string name="pluskey_note_rotate">چرخش را قفل یا باز می‌کند.</string>
     <string name="pluskey_note_apps">هر برنامه‌ای را انتخاب کنید. پس از باز کردن قفل باز می‌شود.</string>
     <string name="pluskey_note_double_wait">دوبار فشردن فعال است، بنابراین یک فشار ۳۰۰ میلی‌ثانیه صبر می‌کند.</string>

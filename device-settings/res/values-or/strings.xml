@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ଚଲାନ୍ତୁ / ବିରାମ ଦିଅନ୍ତୁ</string>
     <string name="pluskey_action_next_track">"ପରବର୍ତ୍ତୀ ଟ୍ରାକ୍‌"</string>
     <string name="pluskey_action_bypass">ବାଇପାସ ଚାର୍ଜିଂ</string>
-    <string name="pluskey_action_peak">165 Hz ବୁଷ୍ଟ</string>
     <string name="pluskey_action_rotate">"ଅଟୋ-ରୋଟେଟ"</string>
     <string name="pluskey_action_apps">"ଆପ ଖୋଲନ୍ତୁ"</string>
     <string name="pluskey_note_none">ଏହି ଅଙ୍ଗଭଙ୍ଗୀ କିଛି କରେ ନାହିଁ।</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ଓଭରଲେ (FPS, ତାପମାତ୍ରା, ଲୋଡ୍) ଦେଖାଏ ବା ଲୁଚାଏ।</string>
     <string name="pluskey_note_bypass">ପ୍ଲଗ୍ ଇନ୍ ଥିବାବେଳେ ବାଇପାସ୍ ଚାର୍ଜିଂ ଅନ୍ ବା ଅଫ୍ କରେ।</string>
     <string name="pluskey_note_hbm">ପିକ୍ ବ୍ରାଇଟନେସ୍ ଅନ୍ ବା ଅଫ୍। One-Pulse PWM ଅନ୍ ଥିଲେ ଅଫ୍ ରହେ।</string>
-    <string name="pluskey_note_peak">165 Hz ପିନ୍ କରେ। LTPO କୁ ଫେରିବା ପାଇଁ ପୁଣି ଦବାନ୍ତୁ।</string>
     <string name="pluskey_note_rotate">ରୋଟେସନ୍ ଲକ୍ ବା ଅନଲକ୍ କରେ।</string>
     <string name="pluskey_note_apps">ଯେକୌଣସି ଆପ୍ ବାଛନ୍ତୁ। ଅନଲକ୍ କଲା ପରେ ଏହା ଖୋଲେ।</string>
     <string name="pluskey_note_double_wait">ଦୁଇଥର ଦବାଇବା ଅନ୍ ଅଛି, ତେଣୁ ଗୋଟିଏ ଦବାଇବା ପାଇଁ 300 ms ଅପେକ୍ଷା କରେ।</string>

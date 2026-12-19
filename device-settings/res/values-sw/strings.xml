@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Cheza / sitisha</string>
     <string name="pluskey_action_next_track">"Wimbo unaofuata"</string>
     <string name="pluskey_action_bypass">Kuchaji kwa kupita betri</string>
-    <string name="pluskey_action_peak">Nyongeza ya 165 Hz</string>
     <string name="pluskey_action_rotate">"Zungusha kiotomatiki"</string>
     <string name="pluskey_action_apps">"Fungua programu"</string>
     <string name="pluskey_note_none">Mwendo huu hauna kazi.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Huonyesha au kuficha kiwekeleo cha GameBar (FPS, joto, mzigo).</string>
     <string name="pluskey_note_bypass">Hugeuza kuchaji kwa kupita wakati umechomekwa.</string>
     <string name="pluskey_note_hbm">Mwangaza wa kilele umewashwa au umezimwa. Umezimwa wakati One-Pulse PWM imewashwa.</string>
-    <string name="pluskey_note_peak">Hubandika 165 Hz. Bonyeza tena ili urudi kwenye LTPO.</string>
     <string name="pluskey_note_rotate">Hufunga au kufungua mzunguko.</string>
     <string name="pluskey_note_apps">Chagua programu yoyote. Hufunguka baada ya kufungua kifaa.</string>
     <string name="pluskey_note_double_wait">Bonyeza mara mbili imewashwa, kwa hiyo bonyezo moja husubiri 300 ms.</string>

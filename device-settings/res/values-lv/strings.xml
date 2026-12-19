@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Atskaņot / pauzēt</string>
     <string name="pluskey_action_next_track">"Nākamais ieraksts"</string>
     <string name="pluskey_action_bypass">Apiet uzlādi</string>
-    <string name="pluskey_action_peak">165 Hz paātrinājums</string>
     <string name="pluskey_action_rotate">"Automātiska pagriešana"</string>
     <string name="pluskey_action_apps">"Atvērt lietotni"</string>
     <string name="pluskey_note_none">Šis žests nedara neko.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Rāda vai slēpj GameBar pārklājumu (FPS, temperatūra, slodze).</string>
     <string name="pluskey_note_bypass">Ieslēdz vai izslēdz obit uzlādi, kamēr ierīce ir pievienota.</string>
     <string name="pluskey_note_hbm">Maksimālais spilgtums ieslēgts vai izslēgts. Izslēgts, kamēr ir ieslēgts One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Piespraud 165 Hz. Nospiediet vēlreiz, lai atgrieztos pie LTPO.</string>
     <string name="pluskey_note_rotate">Bloķē vai atbloķē ekrāna pagriešanu.</string>
     <string name="pluskey_note_apps">Izvēlieties jebkuru lietotni. Tā atveras pēc atbloķēšanas.</string>
     <string name="pluskey_note_double_wait">Divkāršā nospiešana ir ieslēgta, tāpēc vienreizēja nospiešana gaida 300 ms.</string>

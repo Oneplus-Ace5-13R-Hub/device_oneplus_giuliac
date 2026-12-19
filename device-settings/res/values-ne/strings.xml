@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">चलाउनुहोस् / रोक्नुहोस्</string>
     <string name="pluskey_action_next_track">"अर्को ट्रयाक"</string>
     <string name="pluskey_action_bypass">Bypass charging</string>
-    <string name="pluskey_action_peak">165 Hz बूस्ट</string>
     <string name="pluskey_action_rotate">"अटो रोटेट"</string>
     <string name="pluskey_action_apps">"एप खोल्नुहोस्"</string>
     <string name="pluskey_note_none">यो जेस्चरले कुनै काम गर्दैन।</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ओभरलेलाई देखाउँछ वा लुकाउँछ (FPS, तापक्रम, लोड)।</string>
     <string name="pluskey_note_bypass">प्लग इन हुँदा बाइपास चार्जिङ अन वा अफ गर्छ।</string>
     <string name="pluskey_note_hbm">पिक ब्राइटनेस अन वा अफ गर्छ। One-Pulse PWM अन हुँदा अफ रहन्छ।</string>
-    <string name="pluskey_note_peak">165 Hz पिन गर्छ। LTPO मा फर्कन फेरि थिच्नुहोस्।</string>
     <string name="pluskey_note_rotate">रोटेसन लक वा अनलक गर्छ।</string>
     <string name="pluskey_note_apps">जुनसुकै एप छान्नुहोस्। अनलक गरेपछि खुल्छ।</string>
     <string name="pluskey_note_double_wait">डबल प्रेस सक्रिय छ, त्यसैले एक पटक थिच्दा 300 ms पर्खिन्छ।</string>

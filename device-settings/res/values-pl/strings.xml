@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Odtwarzanie / pauza</string>
     <string name="pluskey_action_next_track">"Następny utwór"</string>
     <string name="pluskey_action_bypass">Pomijaj ładowanie</string>
-    <string name="pluskey_action_peak">Przyspieszenie 165 Hz</string>
     <string name="pluskey_action_rotate">"Autoobracanie"</string>
     <string name="pluskey_action_apps">"Otwórz aplikację"</string>
     <string name="pluskey_note_none">Ten gest nic nie robi.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Pokazuje lub ukrywa nakładkę GameBar (FPS, temperatura, obciążenie).</string>
     <string name="pluskey_note_bypass">Przełącza omijanie ładowania podczas podłączenia do zasilania.</string>
     <string name="pluskey_note_hbm">Jasność szczytowa włączona lub wyłączona. Wyłączona, gdy włączone jest One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Przypina 165 Hz. Naciśnij ponownie, aby wrócić do LTPO.</string>
     <string name="pluskey_note_rotate">Blokuje lub odblokowuje obrót ekranu.</string>
     <string name="pluskey_note_apps">Wybierz dowolną aplikację. Otworzy się po odblokowaniu.</string>
     <string name="pluskey_note_double_wait">Podwójne naciśnięcie jest włączone, więc pojedyncze naciśnięcie czeka 300 ms.</string>

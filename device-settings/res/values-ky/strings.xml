@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Ойнотуу / пауза</string>
     <string name="pluskey_action_next_track">"Кийинки трек"</string>
     <string name="pluskey_action_bypass">Кубаттоону айланып өтүү</string>
-    <string name="pluskey_action_peak">165 Hz күчөтүү</string>
     <string name="pluskey_action_rotate">"Авто буруу"</string>
     <string name="pluskey_action_apps">"Колдонмону ачуу"</string>
     <string name="pluskey_note_none">Бул жаңсоо эч нерсе кылбайт.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar оверлейин көрсөтөт же жашырат (FPS, температура, жүктөө).</string>
     <string name="pluskey_note_bypass">Заряддалып турганда батареяны айланып өтүүнү күйгүзөт же өчүрөт.</string>
     <string name="pluskey_note_hbm">Чоку жарыктыкты күйгүзөт же өчүрөт. One-Pulse PWM күйгүзүлгөндө өчүк.</string>
-    <string name="pluskey_note_peak">165 Hz бекитет. Кайра басканда LTPO га кайтат.</string>
     <string name="pluskey_note_rotate">Экрандын бурулушун кулпулайт же ачат.</string>
     <string name="pluskey_note_apps">Каалаган колдонмону тандаңыз. Кулпусун ачканда ачылат.</string>
     <string name="pluskey_note_double_wait">Эки жолу басуу күйүк, ошондуктан бир басуу 300 мс күтөт.</string>

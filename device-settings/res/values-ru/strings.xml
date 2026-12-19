@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Воспроизведение / пауза</string>
     <string name="pluskey_action_next_track">"Следующий трек"</string>
     <string name="pluskey_action_bypass">Обходная зарядка</string>
-    <string name="pluskey_action_peak">Разгон до 165 Гц</string>
     <string name="pluskey_action_rotate">"Автоповорот"</string>
     <string name="pluskey_action_apps">"Открыть приложение"</string>
     <string name="pluskey_note_none">Этот жест ничего не делает.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Показывает или скрывает оверлей GameBar (FPS, температура, нагрузка).</string>
     <string name="pluskey_note_bypass">Включает или выключает обход зарядки при подключении к сети.</string>
     <string name="pluskey_note_hbm">Пиковая яркость вкл. или выкл. Выключена, пока включён One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Закрепляет 165 Гц. Нажмите ещё раз, чтобы вернуться к LTPO.</string>
     <string name="pluskey_note_rotate">Блокирует или разблокирует поворот экрана.</string>
     <string name="pluskey_note_apps">Выберите любое приложение. Оно откроется после разблокировки.</string>
     <string name="pluskey_note_double_wait">Двойное нажатие включено, поэтому одиночное нажатие ждёт 300 мс.</string>

@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ያጫውቱ / ለአፍታ አቁም</string>
     <string name="pluskey_action_next_track">"ቀጣይ ትራክ"</string>
     <string name="pluskey_action_bypass">ባይፓስ ቻርጅ</string>
-    <string name="pluskey_action_peak">165 Hz ማበልጸጊያ</string>
     <string name="pluskey_action_rotate">"በራስ ሰር አሽከርክር"</string>
     <string name="pluskey_action_apps">"መተግበሪያን ክፈት"</string>
     <string name="pluskey_note_none">ይህ የእጅ ምልክት ምንም አያደርግም።</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">የGameBar ተደራቢውን (FPS፣ ሙቀት፣ ጭነት) ያሳያል ወይም ይደብቃል።</string>
     <string name="pluskey_note_bypass">በሚሰካበት ጊዜ የባይፓስ ኃይል መሙላትን ያበራል ወይም ያጠፋል።</string>
     <string name="pluskey_note_hbm">ከፍተኛ ብሩህነትን ያበራል ወይም ያጠፋል። One-Pulse PWM በርቶ ከሆነ ጠፍቷል።</string>
-    <string name="pluskey_note_peak">165 Hz ን ይሰካል። ወደ LTPO ለመመለስ እንደገና ይጫኑ።</string>
     <string name="pluskey_note_rotate">የማሽከርከርን መቆለፍ ወይም መክፈት።</string>
     <string name="pluskey_note_apps">ማንኛውንም መተግበሪያ ይምረጡ። ከከፈቱ በኋላ ይከፈታል።</string>
     <string name="pluskey_note_double_wait">ሁለቴ ይጫኑ በርቷል፣ ስለዚህ አንድ ጊዜ መጫን 300 ms ይጠብቃል።</string>

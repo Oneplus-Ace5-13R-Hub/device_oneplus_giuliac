@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Erreproduzitu / pausatu</string>
     <string name="pluskey_action_next_track">"Hurrengo pista"</string>
     <string name="pluskey_action_bypass">Karga-bypass</string>
-    <string name="pluskey_action_peak">165 Hz bultzada</string>
     <string name="pluskey_action_rotate">"Biratze automatikoa"</string>
     <string name="pluskey_action_apps">"Ireki aplikazioa"</string>
     <string name="pluskey_note_none">Keinu honek ez du ezer egiten.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar gainjartzea erakusten edo ezkutatzen du (FPS, tenperatura, karga).</string>
     <string name="pluskey_note_bypass">Kargatzean karga-bypassa aktibatu edo desaktibatzen du.</string>
     <string name="pluskey_note_hbm">Gehienezko distira aktibatu edo desaktibatu. One-Pulse PWM aktibo dagoenean itzalita.</string>
-    <string name="pluskey_note_peak">165 Hz finkatzen du. Berriz sakatu LTPO-ra itzultzeko.</string>
     <string name="pluskey_note_rotate">Biraketa blokeatu edo desblokeatzen du.</string>
     <string name="pluskey_note_apps">Aukeratu edozein aplikazio. Desblokeatu ondoren irekiko da.</string>
     <string name="pluskey_note_double_wait">Bi aldiz sakatzea aktibo dago, beraz sakatu bakar batek 300 ms itxaroten du.</string>

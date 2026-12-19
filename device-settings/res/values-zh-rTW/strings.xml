@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">播放 / 暫停</string>
     <string name="pluskey_action_next_track">"下一首曲目"</string>
     <string name="pluskey_action_bypass">旁路充電</string>
-    <string name="pluskey_action_peak">165 Hz 加速</string>
     <string name="pluskey_action_rotate">"自動旋轉"</string>
     <string name="pluskey_action_apps">"開啟應用程式"</string>
     <string name="pluskey_note_none">此手勢無任何作用。</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">顯示或隱藏 GameBar 懸浮窗(幀率、溫度、負載)。</string>
     <string name="pluskey_note_bypass">插電時切換旁路充電。</string>
     <string name="pluskey_note_hbm">開啟或關閉峰值亮度。開啟單脈衝 PWM 時此項不可用。</string>
-    <string name="pluskey_note_peak">鎖定 165 Hz。再按一次恢復 LTPO。</string>
     <string name="pluskey_note_rotate">鎖定或解鎖螢幕旋轉。</string>
     <string name="pluskey_note_apps">選擇任意應用程式,解鎖後將開啟該應用程式。</string>
     <string name="pluskey_note_double_wait">已開啟雙擊,因此單擊需等待 300 毫秒。</string>

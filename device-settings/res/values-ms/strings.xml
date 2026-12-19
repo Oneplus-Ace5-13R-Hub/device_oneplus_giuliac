@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Main / jeda</string>
     <string name="pluskey_action_next_track">"Lagu seterusnya"</string>
     <string name="pluskey_action_bypass">Pintasan pengecasan</string>
-    <string name="pluskey_action_peak">Rangsangan 165 Hz</string>
     <string name="pluskey_action_rotate">"Autoputar"</string>
     <string name="pluskey_action_apps">"Buka apl"</string>
     <string name="pluskey_note_none">Gerak isyarat ini tidak melakukan apa-apa.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Menunjukkan atau menyembunyikan overlay GameBar (FPS, suhu, beban).</string>
     <string name="pluskey_note_bypass">Menghidupkan atau mematikan pengecasan pintas semasa dipalamkan.</string>
     <string name="pluskey_note_hbm">Kecerahan puncak dihidupkan atau dimatikan. Dimatikan semasa One-Pulse PWM aktif.</string>
-    <string name="pluskey_note_peak">Memasang 165 Hz. Tekan sekali lagi untuk kembali ke LTPO.</string>
     <string name="pluskey_note_rotate">Mengunci atau membuka kunci putaran.</string>
     <string name="pluskey_note_apps">Pilih mana-mana aplikasi. Ia dibuka selepas anda membuka kunci.</string>
     <string name="pluskey_note_double_wait">Tekan dua kali diaktifkan, jadi tekanan tunggal menunggu 300 ms.</string>

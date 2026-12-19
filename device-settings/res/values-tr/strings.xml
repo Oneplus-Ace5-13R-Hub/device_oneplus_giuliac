@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Oynat / duraklat</string>
     <string name="pluskey_action_next_track">"Sonraki parça"</string>
     <string name="pluskey_action_bypass">Baypas şarj</string>
-    <string name="pluskey_action_peak">165 Hz artırma</string>
     <string name="pluskey_action_rotate">"Otomatik döndür"</string>
     <string name="pluskey_action_apps">"Uygulamayı aç"</string>
     <string name="pluskey_note_none">Bu hareket hiçbir şey yapmaz.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar katmanını gösterir veya gizler (FPS, sıcaklık, yük).</string>
     <string name="pluskey_note_bypass">Takılıyken şarjı atlatmayı açar veya kapatır.</string>
     <string name="pluskey_note_hbm">Tepe parlaklığı açık veya kapalı. One-Pulse PWM açıkken kapalıdır.</string>
-    <string name="pluskey_note_peak">165 Hz\'i sabitler. LTPO\'ya dönmek için tekrar basın.</string>
     <string name="pluskey_note_rotate">Ekran döndürmeyi kilitler veya açar.</string>
     <string name="pluskey_note_apps">Bir uygulama seçin. Kilidi açtıktan sonra açılır.</string>
     <string name="pluskey_note_double_wait">Çift basma açık olduğu için tek basış 300 ms bekler.</string>

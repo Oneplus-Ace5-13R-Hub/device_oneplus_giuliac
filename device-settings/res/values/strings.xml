@@ -310,7 +310,6 @@
     <string name="pluskey_action_gamebar">GameBar</string>
     <string name="pluskey_action_bypass">Bypass charging</string>
     <string name="pluskey_action_hbm">HBM</string>
-    <string name="pluskey_action_peak">165 Hz boost</string>
     <string name="pluskey_action_rotate">Auto-rotate</string>
     <string name="pluskey_action_apps">Open app</string>
     <string name="pluskey_note_none">This gesture does nothing.</string>
@@ -329,7 +328,6 @@
     <string name="pluskey_note_gamebar">Shows or hides the GameBar overlay (FPS, temp, load).</string>
     <string name="pluskey_note_bypass">Toggles bypass charging while plugged in.</string>
     <string name="pluskey_note_hbm">Peak brightness on or off. Off while One-Pulse PWM is on.</string>
-    <string name="pluskey_note_peak">Pins 165 Hz. Press again to go back to LTPO.</string>
     <string name="pluskey_note_rotate">Locks or unlocks rotation.</string>
     <string name="pluskey_note_apps">Pick any app. It opens after you unlock.</string>
     <string name="pluskey_note_double_wait">Double press is on, so a single press waits 300 ms.</string>

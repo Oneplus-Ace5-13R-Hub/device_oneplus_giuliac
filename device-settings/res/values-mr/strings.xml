@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">प्ले / पॉज</string>
     <string name="pluskey_action_next_track">"पुढील ट्रॅक"</string>
     <string name="pluskey_action_bypass">बायपास चार्जिंग</string>
-    <string name="pluskey_action_peak">165 Hz बूस्ट</string>
     <string name="pluskey_action_rotate">"ऑटोमॅटिक रोटेट"</string>
     <string name="pluskey_action_apps">"अ‍ॅप उघडा"</string>
     <string name="pluskey_note_none">हे जेश्चर काहीही करत नाही.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ओव्हरले दाखवते किंवा लपवते (FPS, तापमान, लोड).</string>
     <string name="pluskey_note_bypass">प्लग इन असताना बायपास चार्जिंग चालू किंवा बंद करते.</string>
     <string name="pluskey_note_hbm">पीक ब्राइटनेस चालू किंवा बंद. One-Pulse PWM चालू असताना बंद.</string>
-    <string name="pluskey_note_peak">165 Hz पिन करते. LTPO वर परत जाण्यासाठी पुन्हा दाबा.</string>
     <string name="pluskey_note_rotate">रोटेशन लॉक किंवा अनलॉक करते.</string>
     <string name="pluskey_note_apps">कोणतेही ॲप निवडा. अनलॉक केल्यानंतर ते उघडते.</string>
     <string name="pluskey_note_double_wait">दोनदा दाबा चालू असल्याने, एक दाबा 300 ms थांबते.</string>

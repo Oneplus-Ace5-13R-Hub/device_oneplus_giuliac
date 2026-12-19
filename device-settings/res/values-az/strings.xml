@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Oynat / durdur</string>
     <string name="pluskey_action_next_track">"Növbəti trek"</string>
     <string name="pluskey_action_bypass">Şarj keçidi</string>
-    <string name="pluskey_action_peak">165 Hz gücləndirmə</string>
     <string name="pluskey_action_rotate">"Avtodönüş"</string>
     <string name="pluskey_action_apps">"Tətbiqi açın"</string>
     <string name="pluskey_note_none">Bu jest heç nə etmir.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar örtüyünü göstərir və ya gizlədir (FPS, temperatur, yük).</string>
     <string name="pluskey_note_bypass">Qoşulu olduqda batareyanın doldurulmasını dəyişir.</string>
     <string name="pluskey_note_hbm">Pik parlaqlıq açılır və ya bağlanır. One-Pulse PWM açıq olduqda bağlıdır.</string>
-    <string name="pluskey_note_peak">165 Hz-i sabitləyir. LTPO-ya qayıtmaq üçün yenidən basın.</string>
     <string name="pluskey_note_rotate">Ekran fırlanmasını kiliddən çıxarır və ya kilidləyir.</string>
     <string name="pluskey_note_apps">İstənilən tətbiqi seçin. Kilidi açdıqdan sonra açılacaq.</string>
     <string name="pluskey_note_double_wait">İki dəfə basma aktivdir, ona görə tək basış 300 ms gözləyir.</string>

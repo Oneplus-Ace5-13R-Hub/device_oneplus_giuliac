@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Spill av / pause</string>
     <string name="pluskey_action_next_track">"Neste spor"</string>
     <string name="pluskey_action_bypass">Omgå lading</string>
-    <string name="pluskey_action_peak">165 Hz-boost</string>
     <string name="pluskey_action_rotate">"Rotér automatisk"</string>
     <string name="pluskey_action_apps">"Åpne appen"</string>
     <string name="pluskey_note_none">Denne bevegelsen gjør ingenting.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Viser eller skjuler GameBar-overlegget (FPS, temp, belastning).</string>
     <string name="pluskey_note_bypass">Slår bypass-lading av eller på mens telefonen er koblet til.</string>
     <string name="pluskey_note_hbm">Topplys på eller av. Av mens One-Pulse PWM er på.</string>
-    <string name="pluskey_note_peak">Låser 165 Hz. Trykk igjen for å gå tilbake til LTPO.</string>
     <string name="pluskey_note_rotate">Låser eller låser opp rotasjonen.</string>
     <string name="pluskey_note_apps">Velg en hvilken som helst app. Den åpnes etter at du har låst opp.</string>
     <string name="pluskey_note_double_wait">Dobbelttrykk er på, så et enkelt trykk venter i 300 ms.</string>

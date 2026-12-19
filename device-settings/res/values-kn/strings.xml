@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ಪ್ಲೇ / ವಿರಾಮ</string>
     <string name="pluskey_action_next_track">"ಮುಂದಿನ ಟ್ರ್ಯಾಕ್"</string>
     <string name="pluskey_action_bypass">ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್</string>
-    <string name="pluskey_action_peak">165 Hz ಬೂಸ್ಟ್</string>
     <string name="pluskey_action_rotate">"ಸ್ವಯಂ-ತಿರುಗುವಿಕೆ"</string>
     <string name="pluskey_action_apps">"ಆ್ಯಪ್ ತೆರೆಯಿರಿ"</string>
     <string name="pluskey_note_none">ಈ ಸನ್ನೆ ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ಓವರ್‌ಲೇ (FPS, ತಾಪಮಾನ, ಲೋಡ್) ತೋರಿಸುತ್ತದೆ ಅಥವಾ ಮರೆಮಾಡುತ್ತದೆ.</string>
     <string name="pluskey_note_bypass">ಪ್ಲಗ್ ಇನ್ ಆಗಿರುವಾಗ ಬೈಪಾಸ್ ಚಾರ್ಜಿಂಗ್ ಅನ್ನು ಟಾಗಲ್ ಮಾಡುತ್ತದೆ.</string>
     <string name="pluskey_note_hbm">ಪೀಕ್ ಬ್ರೈಟ್‌ನೆಸ್ ಆನ್ ಅಥವಾ ಆಫ್. One-Pulse PWM ಆನ್ ಇದ್ದಾಗ ಆಫ್ ಇರುತ್ತದೆ.</string>
-    <string name="pluskey_note_peak">165 Hz ಅನ್ನು ಪಿನ್ ಮಾಡುತ್ತದೆ. LTPO ಗೆ ಹಿಂತಿರುಗಲು ಮತ್ತೊಮ್ಮೆ ಒತ್ತಿ.</string>
     <string name="pluskey_note_rotate">ರೊಟೇಶನ್ ಲಾಕ್ ಅಥವಾ ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತದೆ.</string>
     <string name="pluskey_note_apps">ಯಾವುದೇ ಆ್ಯಪ್ ಆಯ್ಕೆಮಾಡಿ. ನೀವು ಅನ್‌ಲಾಕ್ ಮಾಡಿದ ನಂತರ ಅದು ತೆರೆಯುತ್ತದೆ.</string>
     <string name="pluskey_note_double_wait">ಡಬಲ್ ಪ್ರೆಸ್ ಆನ್ ಆಗಿರುವುದರಿಂದ, ಒಂದೇ ಪ್ರೆಸ್ 300 ms ಕಾಯುತ್ತದೆ.</string>

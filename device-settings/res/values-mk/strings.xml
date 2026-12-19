@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Пушти / паузирај</string>
     <string name="pluskey_action_next_track">"Следна песна"</string>
     <string name="pluskey_action_bypass">Заобиколно полнење</string>
-    <string name="pluskey_action_peak">Засилување на 165 Hz</string>
     <string name="pluskey_action_rotate">"Автоматско ротирање"</string>
     <string name="pluskey_action_apps">"Отвори ја апликацијата"</string>
     <string name="pluskey_note_none">Ова движење не прави ништо.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Го прикажува или скрива прекривката GameBar (FPS, температура, оптоварување).</string>
     <string name="pluskey_note_bypass">Го вклучува или исклучува заобиколувањето на полнењето додека е приклучен.</string>
     <string name="pluskey_note_hbm">Врвната осветленост е вклучена или исклучена. Исклучена е додека е вклучен One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Закачува 165 Hz. Притиснете повторно за враќање на LTPO.</string>
     <string name="pluskey_note_rotate">Заклучува или отклучува ротацијата.</string>
     <string name="pluskey_note_apps">Изберете која било апликација. Се отвора откако ќе отклучите.</string>
     <string name="pluskey_note_double_wait">Двоен притисок е вклучен, па поединечниот притисок чека 300 ms.</string>

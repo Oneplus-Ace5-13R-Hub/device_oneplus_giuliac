@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Afspelen / pauzeren</string>
     <string name="pluskey_action_next_track">"Volgend nummer"</string>
     <string name="pluskey_action_bypass">Bypass-opladen</string>
-    <string name="pluskey_action_peak">165 Hz-boost</string>
     <string name="pluskey_action_rotate">"Automatisch draaien"</string>
     <string name="pluskey_action_apps">"App openen"</string>
     <string name="pluskey_note_none">Dit gebaar doet niets.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Toont of verbergt de GameBar-overlay (FPS, temperatuur, belasting).</string>
     <string name="pluskey_note_bypass">Schakelt bypass-opladen aan of uit terwijl je oplaadt.</string>
     <string name="pluskey_note_hbm">Piekhelderheid aan of uit. Uit terwijl One-Pulse PWM aan staat.</string>
-    <string name="pluskey_note_peak">Vastgezet op 165 Hz. Druk opnieuw om terug te gaan naar LTPO.</string>
     <string name="pluskey_note_rotate">Vergrendelt of ontgrendelt de schermrotatie.</string>
     <string name="pluskey_note_apps">Kies een willekeurige app. Die opent na het ontgrendelen.</string>
     <string name="pluskey_note_double_wait">Dubbel indrukken staat aan, dus een enkele druk wacht 300 ms.</string>
