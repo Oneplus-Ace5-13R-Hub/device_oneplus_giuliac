@@ -16,7 +16,6 @@ import android.database.ContentObserver;
 import android.hardware.display.DisplayManager;
 import android.os.Handler;
 import android.os.IBinder;
-import android.os.PowerManager;
 import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.Log;
@@ -244,12 +243,13 @@ public class RefreshRateMonitorService extends Service {
         if (HbmController.getInstance(this).isHbmEnabled()) {
             return;
         }
-        PowerManager powerManager = (PowerManager) getSystemService(POWER_SERVICE);
-        if (powerManager != null && !powerManager.isInteractive()) {
-            return;
-        }
 
-        final int ltpoFloor = isMinModeActive()
+        // Screen-off/AOD (non-interactive) must also receive the floor: the kernel
+        // only permits sub-idle_off_min_fps (1 Hz) while the panel is OFF/LP1/LP2,
+        // and oplus_adfr_status_reset() can happen during the screen-off transition.
+        // Toggle OFF always forces 120 Hz so 1 Hz can never be requested.
+        final boolean ltpoEnabled = mRefreshRateController.isLtpoEnabled();
+        final int ltpoFloor = (ltpoEnabled && isMinModeActive())
                 ? RefreshRateController.REFRESH_RATE_AUTO
                 : mRefreshRateController.getLtpoFloor();
         final int desired = ltpoFloor <= 0 ? 1 : ltpoFloor;

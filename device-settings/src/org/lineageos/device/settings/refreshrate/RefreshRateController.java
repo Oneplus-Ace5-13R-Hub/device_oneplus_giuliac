@@ -211,6 +211,12 @@ public class RefreshRateController {
                 .apply();
         if (Constants.DEBUG) Log.i(TAG, "LTPO " + (enabled ? "enabled" : "disabled"));
 
+        // Toggle OFF must pin the panel floor at 120 Hz so it can never enter idle
+        // mode / drop to 1 Hz, regardless of service state or MinMode.
+        if (!enabled) {
+            applyLtpoFloor(REFRESH_RATE_120);
+        }
+
         // Keep the QS tile (and any other UI) in sync with this change
         Intent intent = new Intent(Constants.ACTION_LTPO_STATE_CHANGED);
         intent.setPackage(mContext.getPackageName());

@@ -267,6 +267,15 @@ public class DeviceSettingsService extends Service {
     private void handleScreenOff() {
         if (Constants.DEBUG) Log.i(TAG, "Screen OFF");
 
+        // Re-assert the LTPO floor after the screen-off/AOD transition: the
+        // panel/power path can call oplus_adfr_status_reset(), so reapply before
+        // and let the kernel preserve the requested floor.
+        try {
+            RefreshRateMonitorService.notifyStateChanged(this);
+        } catch (Exception e) {
+            Log.e(TAG, "Failed to re-apply refresh rate on screen off", e);
+        }
+
         // Re-assert before LP1 so lux_aod cannot win the race.
         try {
             AodBrightnessController.getInstance(this).restoreAodBrightness();
