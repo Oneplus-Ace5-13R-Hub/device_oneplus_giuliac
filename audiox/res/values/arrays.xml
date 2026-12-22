@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="modes">
+        <item>@string/mode_smart</item>
+        <item>@string/mode_immersive</item>
+        <item>@string/mode_fidelity</item>
+        <item>@string/mode_game</item>
+    </string-array>
+</resources>
