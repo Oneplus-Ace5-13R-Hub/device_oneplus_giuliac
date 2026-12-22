@@ -1,0 +1,4 @@
+# Stock /my_product display configuration files are installed at the same path
+# in the system image root on Lineage. Label them as vendor config files so
+# both framework (system_server) and vendor display components can read them.
+/my_product/vendor/etc(/.*)?    u:object_r:vendor_configs_file:s0
