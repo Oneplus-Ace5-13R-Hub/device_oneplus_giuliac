@@ -10,11 +10,66 @@ ro.audio.monitorRotation=1
 bluetooth.device.default_name=OnePlus Ace 5
 
 # Graphics
-debug.sf.auto_latch_unsignaled=0
+debug.sf.auto_latch_unsignaled=1
 debug.sf.latch_unsignaled=1
+debug.sf.hw=0
 ro.surface_flinger.set_display_power_timer_ms=1000
 ro.surface_flinger.set_idle_timer_ms=80
 ro.surface_flinger.set_touch_timer_ms=200
+
+# Display (stock vendor and my_product properties)
+vendor.display.enable_fb_scaling=1
+vendor.display.enable_rc_support=1
+vendor.display.aspect_ratio_threshold=20
+vendor.display.enable_dcc=1000000000000
+vendor.display.svi.config=1
+vendor.display.svi.config_path=/vendor/etc/SVIConfig_4095_22667.xml
+ro.oplus.vpplisttype=new
+ro.oplus.wcg1.customized_hdr=true
+ro.vendor.display.svi=1
+ro.oplus.display.wm_size_resolution_switch.support=1
+ro.oplus.resolution.low=1080,2376
+ro.oplus.resolution.high=1264,2780
+ro.oplus.colorx.newvkfw_support=1
+ro.oplus.density.fhd_default=480
+ro.oplus.density.qhd_default=560
+ro.density.screenzoom.fdh=380,408,480,540,540
+ro.density.screenzoom.qdh=500,476,560,600,620
+ro.oplus.display.density.screenzoom.fdh=380,420,440,480,540
+ro.oplus.display.density.screenzoom.qdh=476,560,588,612,666
+ro.oplus.display.screen.heteromorphism=0,0:220,124
+ro.oplus.display.screenhole.positon=596,40:668,112
+ro.display.underscreen.lightsensor.screenshot.period=50
+ro.lcd.display.screen.underlightsensor.region=752,74,799,113
+ro.oplus.lcd.display.screen.underlightsensor.region=752,74,799,113
+ro.oplus.display.colormode.vivid=102
+ro.oplus.display.colormode.soft=101
+ro.oplus.display.colormode.cinema=101
+ro.oplus.display.colormode.colorful=100
+ro.oplus.display.rgb_ball_min_value=900
+ro.oplus.display.rgb_ball_max_value=1000
+persist.sys.feature.hdr_vision_app=1
+persist.sys.feature.colormanager.v1.plus=1
+persist.sys.feature.localhdr_version=1
+persist.sys.feature.support.edrlistener=true
+persist.sys.feature.uhdr.support=true
+persist.sys.feature.dolby_vision=1
+persist.sys.feature.dolby_vision_app=1
+persist.oplus.display.vrr=1
+persist.oplus.display.vrr.adfr=2
+persist.oplus.display.vrr.adfr.scale=129
+persist.oplus.display.pw_fully_sr=true
+persist.oplus.display.pw_fully_imv=true
+persist.brightness.apollo.usehwc=1
+ro.display.brightness.brightness.mode=1
+ro.display.brightness.curve.name=expressiveness
+ro.display.brightness.new.animation=1
+ro.display.brightness.dobly.enter.rate=3750
+ro.display.brightness.dobly.exit.rate=700
+
+# Gralloc
+vendor.gralloc.disable_ubwc=0
+vendor.gralloc.enable_logs=0
 
 # OPlus Camera
 ro.vendor.oplus.market.enname=OnePlus Ace 5
