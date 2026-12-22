@@ -40,6 +40,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init/hw/init.oplus.display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.display.rc
 
+# LTM platform license referenced by init.oplus.display.rc for the SM8635/SM8650
+# panel tuning. The oem_51 and 2024-01-12 licenses come from the vendor tree.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/display/2025-03-17_platform_RSA_SM8635_license_a6f644da-0221-4cb4-ab44-a7d8397b3d13.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/2025-03-17_platform_RSA_SM8635_license_a6f644da-0221-4cb4-ab44-a7d8397b3d13.pfm
+
 # Dolby Vision
 $(call soong_config_set_bool,dolby_vision,target_supports_dolby_vision,true)
 
