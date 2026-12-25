@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AudioX</string>
+    <string name="not_available">No se pudo abrir la pantalla de AudioX.</string>
+</resources>
