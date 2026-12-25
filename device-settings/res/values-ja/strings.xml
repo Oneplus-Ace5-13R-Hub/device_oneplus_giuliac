@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">再生 / 一時停止</string>
     <string name="pluskey_action_next_track">"次のトラック"</string>
     <string name="pluskey_action_bypass">バイパス充電</string>
-    <string name="pluskey_action_peak">165 Hz ブースト</string>
     <string name="pluskey_action_rotate">"自動回転"</string>
     <string name="pluskey_action_apps">"アプリを開く"</string>
     <string name="pluskey_note_none">このジェスチャーは何もしません。</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar オーバーレイの表示・非表示を切り替えます（FPS、温度、負荷）。</string>
     <string name="pluskey_note_bypass">充電中にバイパス充電を切り替えます。</string>
     <string name="pluskey_note_hbm">ピーク輝度のオン・オフ。One-Pulse PWM がオンの間はオフになります。</string>
-    <string name="pluskey_note_peak">165 Hz に固定します。もう一度押すと LTPO に戻ります。</string>
     <string name="pluskey_note_rotate">画面の回転をロック・解除します。</string>
     <string name="pluskey_note_apps">任意のアプリを選択します。ロック解除後に開きます。</string>
     <string name="pluskey_note_double_wait">ダブルプレスが有効なため、1 回押しは 300 ms 待ちます。</string>

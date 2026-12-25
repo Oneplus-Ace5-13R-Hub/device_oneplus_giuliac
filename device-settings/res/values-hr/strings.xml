@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Reproduciraj / pauziraj</string>
     <string name="pluskey_action_next_track">"Sljedeća pjesma"</string>
     <string name="pluskey_action_bypass">Punjenje zaobilaznicom</string>
-    <string name="pluskey_action_peak">Pojačanje na 165 Hz</string>
     <string name="pluskey_action_rotate">"Automatsko zakretanje"</string>
     <string name="pluskey_action_apps">"Otvori aplikaciju"</string>
     <string name="pluskey_note_none">Ova gesta ne radi ništa.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Prikazuje ili skriva GameBar prekrivač (FPS, temp., opterećenje).</string>
     <string name="pluskey_note_bypass">Uključuje ili isključuje zaobilazno punjenje dok je uređaj priključen.</string>
     <string name="pluskey_note_hbm">Vršna svjetlina uključena ili isključena. Isključena dok je One-Pulse PWM uključen.</string>
-    <string name="pluskey_note_peak">Zaključava 165 Hz. Pritisni ponovno za povratak na LTPO.</string>
     <string name="pluskey_note_rotate">Zaključava ili otključava rotaciju.</string>
     <string name="pluskey_note_apps">Odaberi bilo koju aplikaciju. Otvara se nakon otključavanja.</string>
     <string name="pluskey_note_double_wait">Dvostruki pritisak je uključen, pa jedan pritisak čeka 300 ms.</string>

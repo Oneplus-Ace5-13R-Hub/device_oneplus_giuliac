@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">დაკვრა / პაუზა</string>
     <string name="pluskey_action_next_track">"შემდეგი ჩანაწერი"</string>
     <string name="pluskey_action_bypass">დატენვის გვერდის ავლა</string>
-    <string name="pluskey_action_peak">165 Hz გაძლიერება</string>
     <string name="pluskey_action_rotate">"ავტოროტაცია"</string>
     <string name="pluskey_action_apps">"აპის გახსნა"</string>
     <string name="pluskey_note_none">ეს ჟესტი არაფერს არ აკეთებს.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">აჩვენებს ან მალავს GameBar-ის გადაფარვას (FPS, ტემპერატურა, დატვირთვა).</string>
     <string name="pluskey_note_bypass">ირთავს ან თიშავს ბატარეის გვერდის ავლით დამუხტვას დენზე ყოფნისას.</string>
     <string name="pluskey_note_hbm">პიკური სიკაშკაშე ირთვება ან თიშება. გამორთულია, სანამ One-Pulse PWM ჩართულია.</string>
-    <string name="pluskey_note_peak">ამაგრებს 165 Hz-ს. კიდევ ერთხელ დააჭირე LTPO-ზე დასაბრუნებლად.</string>
     <string name="pluskey_note_rotate">ჩაკეტავს ან ხსნის ეკრანის ბრუნვას.</string>
     <string name="pluskey_note_apps">აირჩიე ნებისმიერი აპი. გაიხსნება განბლოკვის შემდეგ.</string>
     <string name="pluskey_note_double_wait">ორმაგი დაჭერა ჩართულია, ამიტომ ერთი დაჭერა 300 ms-ს ელოდება.</string>

@@ -18,23 +18,6 @@
 	xmlns:settings="http://schemas.android.com/apk/res/org.lineageos.device.settings">
 
     <PreferenceCategory
-        android:key="pluskey"
-        android:title="@string/pluskey_title">
-        <Preference
-            android:key="pluskey_press"
-            android:icon="@drawable/ic_pluskey_gesture_press"
-            android:title="@string/pluskey_gesture_press" />
-        <Preference
-            android:key="pluskey_double"
-            android:icon="@drawable/ic_pluskey_gesture_double"
-            android:title="@string/pluskey_gesture_double" />
-        <Preference
-            android:key="pluskey_hold"
-            android:icon="@drawable/ic_pluskey_gesture_hold"
-            android:title="@string/pluskey_gesture_hold" />
-    </PreferenceCategory>
-
-    <PreferenceCategory
         android:key="display_category"
         android:title="@string/display_category_title">
 

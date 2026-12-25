@@ -7,6 +7,12 @@
     <!-- Whether or not wcg mode should be enabled on this device -->
     <bool name="config_enableWcgMode">true</bool>
 
+    <!-- Enable doze after screen off so the panel can enter LP1/LP2 (AOD) and
+         the LTPO floor can drop to 1 Hz when the screen is off / dozing.
+         Without this, mDozeAfterScreenOff stays false and the panel never
+         leaves DPMS_ON, so 1 Hz is never reached. -->
+    <bool name="config_dozeAfterScreenOffByDefault">true</bool>
+
     <!-- Flag indicating whether we should enable the automatic brightness.
          Software implementation will be used if config_hardware_auto_brightness_available is not set -->
     <bool name="config_automatic_brightness_available">true</bool>

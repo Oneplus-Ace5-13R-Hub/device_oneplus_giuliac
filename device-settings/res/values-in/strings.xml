@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Putar / jeda</string>
     <string name="pluskey_action_next_track">"Lagu berikutnya"</string>
     <string name="pluskey_action_bypass">Pengisian Bypass</string>
-    <string name="pluskey_action_peak">Peningkatan 165 Hz</string>
     <string name="pluskey_action_rotate">"Putar otomatis"</string>
     <string name="pluskey_action_apps">"Buka aplikasi"</string>
     <string name="pluskey_note_none">Gerakan ini tidak melakukan apa-apa.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Menampilkan atau menyembunyikan overlay GameBar (FPS, suhu, beban).</string>
     <string name="pluskey_note_bypass">Mengaktifkan atau menonaktifkan bypass charging saat terhubung.</string>
     <string name="pluskey_note_hbm">Kecerahan puncak aktif atau nonaktif. Nonaktif saat One-Pulse PWM aktif.</string>
-    <string name="pluskey_note_peak">Mengunci 165 Hz. Tekan lagi untuk kembali ke LTPO.</string>
     <string name="pluskey_note_rotate">Mengunci atau membuka rotasi.</string>
     <string name="pluskey_note_apps">Pilih aplikasi apa pun. Aplikasi akan terbuka setelah Anda membuka kunci.</string>
     <string name="pluskey_note_double_wait">Tekan dua kali aktif, jadi satu tekan menunggu 300 ms.</string>

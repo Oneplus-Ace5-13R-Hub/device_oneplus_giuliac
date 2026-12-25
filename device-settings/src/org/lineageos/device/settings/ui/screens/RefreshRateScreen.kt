@@ -103,7 +103,7 @@ internal fun ltpoFloorSummary(context: Context, floor: Int): String = when {
 private fun adfrSteps(modeHz: Int): IntArray = when (modeHz) {
     120 -> intArrayOf(120, 60, 30, 20, 10, 1)
     90 -> intArrayOf(90, 45, 30, 15, 10, 1)
-    60 -> intArrayOf(60, 40, 30, 20, 10, 1)
+    60 -> intArrayOf(60, 30, 20, 10, 1)
     0 -> intArrayOf()
     else -> intArrayOf(modeHz)
 }

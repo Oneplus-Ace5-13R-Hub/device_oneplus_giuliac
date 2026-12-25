@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ဖွင့်ရန် / ခဏရပ်ရန်</string>
     <string name="pluskey_action_next_track">"နောက် တစ်ပုဒ်"</string>
     <string name="pluskey_action_bypass">အားသွင်းကျော်ရန်</string>
-    <string name="pluskey_action_peak">165 Hz အရှိန်မြှင့်</string>
     <string name="pluskey_action_rotate">"အော်တိုလှည့်"</string>
     <string name="pluskey_action_apps">"အက်ပ်ဖွင့်ရန်"</string>
     <string name="pluskey_note_none">ဤလက်ဟန်က ဘာမှမလုပ်ပါ။</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ဖုံးထည်ကို ပြသသည် သို့မဟုတ် ဖျောက်သည် (FPS၊ အပူချိန်၊ load)။</string>
     <string name="pluskey_note_bypass">ဖုန်းအားသွင်းနေစဉ် bypass charging ကို ပြောင်းသည်။</string>
     <string name="pluskey_note_hbm">အမြင့်ဆုံးအလင်းရောင် ဖွင့်/ပိတ်။ One-Pulse PWM ဖွင့်ထားစဉ် ပိတ်ထားသည်။</string>
-    <string name="pluskey_note_peak">165 Hz ကို ပင်ထိုးသည်။ LTPO သို့ ပြန်ရန် တစ်ကြိမ်ထပ်နှိပ်ပါ။</string>
     <string name="pluskey_note_rotate">လှည့်ခြင်းကို လော့ခ်ချ သို့မဟုတ် ဖွင့်သည်။</string>
     <string name="pluskey_note_apps">အက်ပ်မည်သည့်အရာကိုမဆို ရွေးပါ။ သင်လော့ခ်ဖွင့်ပြီးနောက် ဖွင့်မည်။</string>
     <string name="pluskey_note_double_wait">နှစ်ကြိမ်နှိပ်ခြင်း ဖွင့်ထားသဖြင့် တစ်ကြိမ်နှိပ်ရင် 300 ms စောင့်သည်။</string>

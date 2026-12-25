@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ચલાવો / થોભાવો</string>
     <string name="pluskey_action_next_track">"આગલો ટ્રૅક"</string>
     <string name="pluskey_action_bypass">બાયપાસ ચાર્જિંગ</string>
-    <string name="pluskey_action_peak">165 Hz બૂસ્ટ</string>
     <string name="pluskey_action_rotate">"ઑટો રોટેટ"</string>
     <string name="pluskey_action_apps">"ઍપ ખોલો"</string>
     <string name="pluskey_note_none">આ જેસ્ચર કંઈ કરતો નથી.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ઓવરલે (FPS, તાપમાન, લોડ) બતાવે કે છુપાવે છે.</string>
     <string name="pluskey_note_bypass">પ્લગ ઇન હોય ત્યારે બાયપાસ ચાર્જિંગ ટૉગલ કરે છે.</string>
     <string name="pluskey_note_hbm">પીક બ્રાઇટનેસ ચાલુ કે બંધ. One-Pulse PWM ચાલુ હોય ત્યારે બંધ રહે છે.</string>
-    <string name="pluskey_note_peak">165 Hz પિન કરે છે. LTPO પર પાછા જવા ફરી દબાવો.</string>
     <string name="pluskey_note_rotate">રોટેશન લૉક કે અનલૉક કરે છે.</string>
     <string name="pluskey_note_apps">કોઈ પણ ઍપ પસંદ કરો. અનલૉક કર્યા પછી તે ખૂલે છે.</string>
     <string name="pluskey_note_double_wait">ડબલ પ્રેસ ચાલુ છે, તેથી એક પ્રેસ 300 ms રાહ જુએ છે.</string>

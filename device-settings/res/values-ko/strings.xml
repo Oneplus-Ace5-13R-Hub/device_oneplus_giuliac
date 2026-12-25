@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">재생 / 일시정지</string>
     <string name="pluskey_action_next_track">"다음 트랙"</string>
     <string name="pluskey_action_bypass">바이패스 충전</string>
-    <string name="pluskey_action_peak">165 Hz 부스트</string>
     <string name="pluskey_action_rotate">"자동 회전"</string>
     <string name="pluskey_action_apps">"앱 열기"</string>
     <string name="pluskey_note_none">이 제스처는 아무 동작도 하지 않습니다.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar 오버레이(FPS, 온도, 부하)를 표시하거나 숨깁니다.</string>
     <string name="pluskey_note_bypass">충전 중에 배터리 우회 충전을 켜거나 끕니다.</string>
     <string name="pluskey_note_hbm">최대 밝기를 켜거나 끕니다. One-Pulse PWM이 켜져 있으면 꺼집니다.</string>
-    <string name="pluskey_note_peak">165 Hz를 고정합니다. 한 번 더 누르면 LTPO로 돌아갑니다.</string>
     <string name="pluskey_note_rotate">화면 회전을 잠그거나 잠금을 해제합니다.</string>
     <string name="pluskey_note_apps">앱을 하나 선택하세요. 잠금 해제 후 실행됩니다.</string>
     <string name="pluskey_note_double_wait">두 번 누르기가 켜져 있어서 한 번 누르면 300ms 기다립니다.</string>

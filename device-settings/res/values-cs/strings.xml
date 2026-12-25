@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Přehrát / pozastavit</string>
     <string name="pluskey_action_next_track">"Další skladba"</string>
     <string name="pluskey_action_bypass">Nabíjení obejítím</string>
-    <string name="pluskey_action_peak">Zrychlení na 165 Hz</string>
     <string name="pluskey_action_rotate">"Automatické otáčení"</string>
     <string name="pluskey_action_apps">"Otevřít aplikaci"</string>
     <string name="pluskey_note_none">Toto gesto nic nedělá.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Zobrazí nebo skryje překryv GameBar (FPS, teplota, zátěž).</string>
     <string name="pluskey_note_bypass">Přepíná obcházení nabíjení při připojení do sítě.</string>
     <string name="pluskey_note_hbm">Špičkový jas zapnut nebo vypnut. Vypnuto, když je zapnuté One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Připne 165 Hz. Dalším stiskem se vrátíte k LTPO.</string>
     <string name="pluskey_note_rotate">Zamkne nebo odemkne otáčení.</string>
     <string name="pluskey_note_apps">Vyberte libovolnou aplikaci. Otevře se po odemknutí.</string>
     <string name="pluskey_note_double_wait">Dvojitý stisk je zapnutý, takže jednoduchý stisk čeká 300 ms.</string>

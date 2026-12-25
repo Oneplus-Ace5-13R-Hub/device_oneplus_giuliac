@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">প্লে / পজ</string>
     <string name="pluskey_action_next_track">"পরবর্তী ট্র্যাক"</string>
     <string name="pluskey_action_bypass">বাইপাস চার্জিং</string>
-    <string name="pluskey_action_peak">165 Hz বুস্ট</string>
     <string name="pluskey_action_rotate">"নিজে থেকে ঘুরবে"</string>
     <string name="pluskey_action_apps">"অ্যাপ খুলুন"</string>
     <string name="pluskey_note_none">এই আকৃতিটির কোনো কাজ নেই।</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ওভারলে (FPS, তাপমাত্রা, লোড) দেখায় বা লুকায়।</string>
     <string name="pluskey_note_bypass">প্লাগ থাকা অবস্থায় বাইপাস চার্জিং চালু বা বন্ধ করে।</string>
     <string name="pluskey_note_hbm">পিক ব্রাইটনেস চালু বা বন্ধ করে। One-Pulse PWM চালু থাকলে বন্ধ থাকে।</string>
-    <string name="pluskey_note_peak">165 Hz পিন করে। LTPO-তে ফিরতে আবার চাপুন।</string>
     <string name="pluskey_note_rotate">ঘূর্ণন লক বা আনলক করে।</string>
     <string name="pluskey_note_apps">যেকোনো অ্যাপ বেছে নিন। আনলক করার পরে খুলবে।</string>
     <string name="pluskey_note_double_wait">ডাবল চাপ চালু আছে, তাই একবার চাপলে 300 ms অপেক্ষা করে।</string>

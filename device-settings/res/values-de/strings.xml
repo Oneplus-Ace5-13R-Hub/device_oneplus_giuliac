@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Wiedergabe / Pause</string>
     <string name="pluskey_action_next_track">"Nächster Titel"</string>
     <string name="pluskey_action_bypass">Bypass-Laden</string>
-    <string name="pluskey_action_peak">165-Hz-Boost</string>
     <string name="pluskey_action_rotate">"Autom. drehen"</string>
     <string name="pluskey_action_apps">"App öffnen"</string>
     <string name="pluskey_note_none">Diese Geste bewirkt nichts.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Blendet das GameBar-Overlay ein oder aus (FPS, Temperatur, Last).</string>
     <string name="pluskey_note_bypass">Schaltet Bypass-Laden beim Anschluss ans Netz um.</string>
     <string name="pluskey_note_hbm">Spitzenhelligkeit ein oder aus. Aus, solange One-Pulse PWM aktiv ist.</string>
-    <string name="pluskey_note_peak">Fixiert 165 Hz. Erneut drücken, um zu LTPO zurückzukehren.</string>
     <string name="pluskey_note_rotate">Sperrt oder entsperrt die Drehung.</string>
     <string name="pluskey_note_apps">Wähle eine beliebige App. Sie öffnet sich nach dem Entsperren.</string>
     <string name="pluskey_note_double_wait">Doppeltippen ist aktiv, daher wartet ein einzelner Tipp 300 ms.</string>

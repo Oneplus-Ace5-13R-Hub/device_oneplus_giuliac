@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Play / pause</string>
     <string name="pluskey_action_next_track">"Susunod na track"</string>
     <string name="pluskey_action_bypass">Bypass charging</string>
-    <string name="pluskey_action_peak">165 Hz boost</string>
     <string name="pluskey_action_rotate">"I-auto rotate"</string>
     <string name="pluskey_action_apps">"Buksan ang app"</string>
     <string name="pluskey_note_none">Walang ginagawa ang galaw na ito.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Ipinapakita o itinatago ang GameBar overlay (FPS, temp, load).</string>
     <string name="pluskey_note_bypass">Ina-on o ina-off ang bypass charging habang nakasaksak.</string>
     <string name="pluskey_note_hbm">Naka-on o naka-off ang peak brightness. Naka-off kapag naka-on ang One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Ikinakabit sa 165 Hz. Pindutin ulit para bumalik sa LTPO.</string>
     <string name="pluskey_note_rotate">Ni-lolock o ina-unlock ang rotation.</string>
     <string name="pluskey_note_apps">Pumili ng kahit anong app. Magbubukas ito pagkatapos mong i-unlock.</string>
     <string name="pluskey_note_double_wait">Naka-on ang double press, kaya maghihintay ng 300 ms ang single press.</string>

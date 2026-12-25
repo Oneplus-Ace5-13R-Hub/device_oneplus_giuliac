@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Lejátszás / szünet</string>
     <string name="pluskey_action_next_track">"Következő szám"</string>
     <string name="pluskey_action_bypass">Töltés megkerülése</string>
-    <string name="pluskey_action_peak">165 Hz gyorsítás</string>
     <string name="pluskey_action_rotate">"Automatikus elforgatás"</string>
     <string name="pluskey_action_apps">"Alkalmazás indítása"</string>
     <string name="pluskey_note_none">Ez a mozdulat nincs hatással.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Be- vagy kikapcsolja a GameBar átfedést (FPS, hőmérséklet, terhelés).</string>
     <string name="pluskey_note_bypass">Csatlakoztatott állapotban be- vagy kikapcsolja a töltés megkerülését.</string>
     <string name="pluskey_note_hbm">Csúcsfényerő be vagy ki. Ki, ha a One-Pulse PWM be van kapcsolva.</string>
-    <string name="pluskey_note_peak">165 Hz-re rögzít. Újabb nyomásra visszatér az LTPO-hoz.</string>
     <string name="pluskey_note_rotate">Zárja vagy oldja a képernyő forgatását.</string>
     <string name="pluskey_note_apps">Válassz bármilyen alkalmazást. Feloldás után nyílik meg.</string>
     <string name="pluskey_note_double_wait">A dupla nyomás be van kapcsolva, ezért egyetlen nyomás 300 ms-ot vár.</string>

@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Lecture / pause</string>
     <string name="pluskey_action_next_track">"Piste suivante"</string>
     <string name="pluskey_action_bypass">Charge en dérivation</string>
-    <string name="pluskey_action_peak">Boost 165 Hz</string>
     <string name="pluskey_action_rotate">"Rotation auto"</string>
     <string name="pluskey_action_apps">"Ouvrir l\'appli"</string>
     <string name="pluskey_note_none">Ce geste ne fait rien.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Affiche ou masque la superposition GameBar (FPS, température, charge).</string>
     <string name="pluskey_note_bypass">Active ou désactive la charge bypass lorsque l\'appareil est branché.</string>
     <string name="pluskey_note_hbm">Luminosité maximale activée ou désactivée. Désactivée quand One-Pulse PWM est actif.</string>
-    <string name="pluskey_note_peak">Verrouille 165 Hz. Appuyez à nouveau pour revenir au LTPO.</string>
     <string name="pluskey_note_rotate">Verrouille ou déverrouille la rotation.</string>
     <string name="pluskey_note_apps">Choisissez une application. Elle s\'ouvre après le déverrouillage.</string>
     <string name="pluskey_note_double_wait">Le double appui est activé, un appui simple attend donc 300 ms.</string>

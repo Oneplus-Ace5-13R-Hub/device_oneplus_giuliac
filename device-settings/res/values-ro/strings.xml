@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Redare / pauză</string>
     <string name="pluskey_action_next_track">"Melodia următoare"</string>
     <string name="pluskey_action_bypass">Încărcare prin ocolire</string>
-    <string name="pluskey_action_peak">Accelerare la 165 Hz</string>
     <string name="pluskey_action_rotate">"Rotire automată"</string>
     <string name="pluskey_action_apps">"Deschide aplicația"</string>
     <string name="pluskey_note_none">Acest gest nu face nimic.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Afișează sau ascunde overlay-ul GameBar (FPS, temperatură, încărcare).</string>
     <string name="pluskey_note_bypass">Comută încărcarea de bypass cât timp este conectat la priză.</string>
     <string name="pluskey_note_hbm">Luminozitate de vârf activată sau dezactivată. Dezactivată cât timp One-Pulse PWM este activ.</string>
-    <string name="pluskey_note_peak">Fixează 165 Hz. Apasă din nou pentru a reveni la LTPO.</string>
     <string name="pluskey_note_rotate">Blochează sau deblochează rotația.</string>
     <string name="pluskey_note_apps">Alege orice aplicație. Se deschide după deblocare.</string>
     <string name="pluskey_note_double_wait">Apăsarea dublă este activă, deci o apăsare simplă așteaptă 300 ms.</string>

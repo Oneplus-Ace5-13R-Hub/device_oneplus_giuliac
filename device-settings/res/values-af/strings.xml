@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Speel / pouseer</string>
     <string name="pluskey_action_next_track">"Volgende snit"</string>
     <string name="pluskey_action_bypass">Omseil laai</string>
-    <string name="pluskey_action_peak">165 Hz-versterking</string>
     <string name="pluskey_action_rotate">"Outodraai"</string>
     <string name="pluskey_action_apps">"Maak app oop"</string>
     <string name="pluskey_note_none">Hierdie gebaar doen niks nie.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Wys of verberg die GameBar-oorlegsel (FPS, temp, lading).</string>
     <string name="pluskey_note_bypass">Wissel omseilladdings terwyl ingeprop.</string>
     <string name="pluskey_note_hbm">Piekhelderheid aan of af. Af terwyl One-Pulse PWM aan is.</string>
-    <string name="pluskey_note_peak">Speld 165 Hz vas. Druk weer om terug te gaan na LTPO.</string>
     <string name="pluskey_note_rotate">Sluit of ontsluit rotasie.</string>
     <string name="pluskey_note_apps">Kies enige app. Dit maak oop nadat jy ontsluit.</string>
     <string name="pluskey_note_double_wait">Dubbeldruk is aan, so ʼn enkele druk wag 300 ms.</string>

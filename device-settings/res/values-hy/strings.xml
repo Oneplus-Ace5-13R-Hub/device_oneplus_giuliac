@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Նվագել / դադարեցնել</string>
     <string name="pluskey_action_next_track">"Հաջորդ կատարումը"</string>
     <string name="pluskey_action_bypass">Շրջանցել լիցքավորումը</string>
-    <string name="pluskey_action_peak">165 Հց արագացում</string>
     <string name="pluskey_action_rotate">"Ինքնապտտում"</string>
     <string name="pluskey_action_apps">"Բացել հավելվածը"</string>
     <string name="pluskey_note_none">Այս ժեստը ոչինչ չի անում։</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Ցուցադրում կամ թաքցնում է GameBar ծածկույթը (FPS, ջերմաստիճան, բեռ)։</string>
     <string name="pluskey_note_bypass">Փոխում է անցումային լիցքավորումը, երբ միացված է լարին։</string>
     <string name="pluskey_note_hbm">Գագաթային պայծառությունը միացված կամ անջատված։ Անջատված է, երբ One-Pulse PWM-ը միացված է։</string>
-    <string name="pluskey_note_peak">Ամրացնում է 165 Հց։ Սեղմեք կրկին՝ վերադառնալու LTPO։</string>
     <string name="pluskey_note_rotate">Կողպում կամ ապակողպում է պտույտը։</string>
     <string name="pluskey_note_apps">Ընտրեք ցանկացած հավելված։ Այն բացվում է ապակողպելուց հետո։</string>
     <string name="pluskey_note_double_wait">Կրկնակի սեղմումը միացված է, ուստի մեկ սեղմումը սպասում է 300 ms։</string>

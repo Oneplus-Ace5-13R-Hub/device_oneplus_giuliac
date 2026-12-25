@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Пусни / пауза</string>
     <string name="pluskey_action_next_track">"Следващ запис"</string>
     <string name="pluskey_action_bypass">Байпас на зареждането</string>
-    <string name="pluskey_action_peak">Ускорение до 165 Hz</string>
     <string name="pluskey_action_rotate">"Авт. ориентация"</string>
     <string name="pluskey_action_apps">"Към приложението"</string>
     <string name="pluskey_note_none">Този жест не прави нищо.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Показва или скрива наслагването на GameBar (FPS, температура, натоварване).</string>
     <string name="pluskey_note_bypass">Превключва заобикаляне на зареждането, докато е включен към захранване.</string>
     <string name="pluskey_note_hbm">Пиковата яркост е включена или изключена. Изключена, когато One-Pulse PWM е включен.</string>
-    <string name="pluskey_note_peak">Фиксира 165 Hz. Натисни отново, за да се върнеш към LTPO.</string>
     <string name="pluskey_note_rotate">Заключва или отключва въртенето.</string>
     <string name="pluskey_note_apps">Избери всяко приложение. Отваря се след отключване.</string>
     <string name="pluskey_note_double_wait">Двойното натискане е включено, затова единичното натискане изчаква 300 ms.</string>

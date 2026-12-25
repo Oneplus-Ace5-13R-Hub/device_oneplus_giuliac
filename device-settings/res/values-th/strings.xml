@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">เล่น / หยุดชั่วคราว</string>
     <string name="pluskey_action_next_track">"แทร็กถัดไป"</string>
     <string name="pluskey_action_bypass">การชาร์จแบบบายพาส</string>
-    <string name="pluskey_action_peak">เพิ่มเป็น 165 Hz</string>
     <string name="pluskey_action_rotate">"หมุนอัตโนมัติ"</string>
     <string name="pluskey_action_apps">"เปิดแอป"</string>
     <string name="pluskey_note_none">ท่าทางนี้ไม่ทำอะไร</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">แสดงหรือซ่อนโอเวอร์เลย์ GameBar (FPS อุณหภูมิ โหลด)</string>
     <string name="pluskey_note_bypass">สลับการชาร์จแบบบายพาสขณะเสียบสาย</string>
     <string name="pluskey_note_hbm">เปิดหรือปิดความสว่างสูงสุด ปิดอยู่เมื่อเปิด One-Pulse PWM</string>
-    <string name="pluskey_note_peak">ตรึงที่ 165 Hz กดอีกครั้งเพื่อกลับไปยัง LTPO</string>
     <string name="pluskey_note_rotate">ล็อกหรือปลดล็อกการหมุนหน้าจอ</string>
     <string name="pluskey_note_apps">เลือกแอปใดก็ได้ จะเปิดหลังปลดล็อก</string>
     <string name="pluskey_note_double_wait">เปิดการกดสองครั้งอยู่ จึงต้องรอ 300 ms เมื่อกดครั้งเดียว</string>

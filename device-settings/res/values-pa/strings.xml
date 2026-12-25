@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">ਚਲਾਓ / ਰੋਕੋ</string>
     <string name="pluskey_action_next_track">"ਅਗਲਾ ਟਰੈਕ"</string>
     <string name="pluskey_action_bypass">ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ</string>
-    <string name="pluskey_action_peak">165 Hz ਬੂਸਟ</string>
     <string name="pluskey_action_rotate">"ਸਵੈ-ਘੁਮਾਓ"</string>
     <string name="pluskey_action_apps">"ਐਪ ਖੋਲ੍ਹੋ"</string>
     <string name="pluskey_note_none">ਇਹ ਇਸ਼ਾਰਾ ਕੁਝ ਨਹੀਂ ਕਰਦਾ।</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ਓਵਰਲੇ (FPS, ਤਾਪਮਾਨ, ਲੋਡ) ਦਿਖਾਉਂਦਾ ਜਾਂ ਲੁਕਾਉਂਦਾ ਹੈ।</string>
     <string name="pluskey_note_bypass">ਪਲੱਗ ਲੱਗਾ ਹੋਣ \'ਤੇ ਬਾਈਪਾਸ ਚਾਰਜਿੰਗ ਨੂੰ ਟੌਗਲ ਕਰਦਾ ਹੈ।</string>
     <string name="pluskey_note_hbm">ਪੀਕ ਬ੍ਰਾਈਟਨੈੱਸ ਚਾਲੂ ਜਾਂ ਬੰਦ। One-Pulse PWM ਚਾਲੂ ਹੋਣ \'ਤੇ ਬੰਦ ਰਹਿੰਦੀ ਹੈ।</string>
-    <string name="pluskey_note_peak">165 Hz ਪਿੰਨ ਕਰਦਾ ਹੈ। LTPO ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਦੁਬਾਰਾ ਦਬਾਓ।</string>
     <string name="pluskey_note_rotate">ਰੋਟੇਸ਼ਨ ਲਾਕ ਜਾਂ ਅਨਲਾਕ ਕਰਦਾ ਹੈ।</string>
     <string name="pluskey_note_apps">ਕੋਈ ਵੀ ਐਪ ਚੁਣੋ। ਅਨਲਾਕ ਕਰਨ ਤੋਂ ਬਾਅਦ ਇਹ ਖੁੱਲ੍ਹਦੀ ਹੈ।</string>
     <string name="pluskey_note_double_wait">ਡਬਲ ਦਬਾਓ ਚਾਲੂ ਹੈ, ਇਸ ਲਈ ਇੱਕ ਵਾਰ ਦਬਾਉਣ \'ਤੇ 300 ms ਉਡੀਕ ਹੁੰਦੀ ਹੈ।</string>

@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Αναπαραγωγή / παύση</string>
     <string name="pluskey_action_next_track">"Επόμενο κομμάτι"</string>
     <string name="pluskey_action_bypass">Φόρτιση με παράκαμψη</string>
-    <string name="pluskey_action_peak">Ενίσχυση 165 Hz</string>
     <string name="pluskey_action_rotate">"Αυτόματη περιστροφή"</string>
     <string name="pluskey_action_apps">"Άνοιγμα εφαρμογής"</string>
     <string name="pluskey_note_none">Αυτή η χειρονομία δεν κάνει τίποτα.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Εμφανίζει ή αποκρύπτει την επικάλυψη GameBar (FPS, θερμοκρασία, φορτίο).</string>
     <string name="pluskey_note_bypass">Ενεργοποιεί ή απενεργοποιεί την παράκαμψη φόρτισης όσο είναι συνδεδεμένο.</string>
     <string name="pluskey_note_hbm">Ενεργοποιεί ή απενεργοποιεί την αιχμή φωτεινότητας. Απενεργοποιημένη όταν είναι ενεργό το One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Καρφιτσώνει τα 165 Hz. Πατήστε ξανά για επιστροφή στο LTPO.</string>
     <string name="pluskey_note_rotate">Κλειδώνει ή ξεκλειδώνει την περιστροφή.</string>
     <string name="pluskey_note_apps">Επιλέξτε οποιαδήποτε εφαρμογή. Ανοίγει αφού ξεκλειδώσετε.</string>
     <string name="pluskey_note_double_wait">Το διπλό πάτημα είναι ενεργό, οπότε ένα απλό πάτημα περιμένει 300 ms.</string>

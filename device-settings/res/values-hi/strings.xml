@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">चलाएं / रोकें</string>
     <string name="pluskey_action_next_track">"अगला ट्रैक"</string>
     <string name="pluskey_action_bypass">बाइपास चार्जिंग</string>
-    <string name="pluskey_action_peak">165 Hz बूस्ट</string>
     <string name="pluskey_action_rotate">"ऑटो-रोटेट"</string>
     <string name="pluskey_action_apps">"ऐप्लिकेशन खोलें"</string>
     <string name="pluskey_note_none">यह जेस्चर कुछ नहीं करता।</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar ओवरले (FPS, तापमान, लोड) दिखाता या छिपाता है।</string>
     <string name="pluskey_note_bypass">प्लग लगे होने पर बाइपास चार्जिंग चालू या बंद करता है।</string>
     <string name="pluskey_note_hbm">पीक ब्राइटनेस चालू या बंद। One-Pulse PWM चालू होने पर बंद रहता है।</string>
-    <string name="pluskey_note_peak">165 Hz तय करता है। फिर दबाने पर LTPO पर लौटता है।</string>
     <string name="pluskey_note_rotate">रोटेशन लॉक या अनलॉक करता है।</string>
     <string name="pluskey_note_apps">कोई भी ऐप चुनें। अनलॉक करने के बाद वह खुलता है।</string>
     <string name="pluskey_note_double_wait">डबल प्रेस चालू है, इसलिए एक प्रेस 300 ms इंतज़ार करता है।</string>

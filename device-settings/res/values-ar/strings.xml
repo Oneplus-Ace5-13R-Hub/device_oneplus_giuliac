@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">تشغيل / إيقاف مؤقت</string>
     <string name="pluskey_action_next_track">"المقطع الصوتي التالي"</string>
     <string name="pluskey_action_bypass">تجاوز الشحن</string>
-    <string name="pluskey_action_peak">تعزيز 165 Hz</string>
     <string name="pluskey_action_rotate">"التدوير التلقائي"</string>
     <string name="pluskey_action_apps">"فتح التطبيق"</string>
     <string name="pluskey_note_none">هذه الإيماءة لا تفعل شيئاً.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">يُظهر أو يُخفي طبقة GameBar (FPS، الحرارة، الحمل).</string>
     <string name="pluskey_note_bypass">يُبدّل الشحن المباشر أثناء التوصيل بالشاحن.</string>
     <string name="pluskey_note_hbm">السطوع الأقصى مفعّل أو متوقف. متوقف عند تفعيل One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">يثبّت 165 Hz. اضغط مرة أخرى للعودة إلى LTPO.</string>
     <string name="pluskey_note_rotate">يقفل الدوران أو يفكّه.</string>
     <string name="pluskey_note_apps">اختر أي تطبيق. يُفتح بعد فك القفل.</string>
     <string name="pluskey_note_double_wait">الضغط المزدوج مفعّل، لذا ينتظر الضغط المفرد 300 ms.</string>

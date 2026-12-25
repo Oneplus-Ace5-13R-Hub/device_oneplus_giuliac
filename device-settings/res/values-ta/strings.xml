@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">இயக்கு / இடைநிறுத்து</string>
     <string name="pluskey_action_next_track">"அடுத்த டிராக்"</string>
     <string name="pluskey_action_bypass">Bypass charging</string>
-    <string name="pluskey_action_peak">165 Hz பூஸ்ட்</string>
     <string name="pluskey_action_rotate">"தானாகச் சுழற்று"</string>
     <string name="pluskey_action_apps">"பயன்பாட்டைத் திற"</string>
     <string name="pluskey_note_none">இந்தச் சைகை எதையும் செய்யாது.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">GameBar மேலடுக்கை (FPS, வெப்பநிலை, சுமை) காட்டும் அல்லது மறைக்கும்.</string>
     <string name="pluskey_note_bypass">செருகப்பட்டிருக்கும்போது பைபாஸ் சார்ஜிங்கை மாற்றும்.</string>
     <string name="pluskey_note_hbm">உச்ச பிரகாசத்தை இயக்கும் அல்லது அணைக்கும். One-Pulse PWM இயக்கத்தில் இருந்தால் அணைந்திருக்கும்.</string>
-    <string name="pluskey_note_peak">165 Hz-ஐ நிலைநிறுத்தும். மீண்டும் அழுத்தினால் LTPO-க்குத் திரும்பும்.</string>
     <string name="pluskey_note_rotate">சுழற்சியைப் பூட்டும் அல்லது திறக்கும்.</string>
     <string name="pluskey_note_apps">எந்த ஆப்பையும் தேர்ந்தெடுக்கவும். திறந்த பிறகு அது திறக்கும்.</string>
     <string name="pluskey_note_double_wait">இருமுறை அழுத்தல் இயக்கத்தில் உள்ளதால், ஒருமுறை அழுத்தினால் 300 ms காத்திருக்கும்.</string>

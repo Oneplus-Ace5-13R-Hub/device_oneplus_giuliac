@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Riproduci / pausa</string>
     <string name="pluskey_action_next_track">"Traccia successiva"</string>
     <string name="pluskey_action_bypass">Ricarica bypass</string>
-    <string name="pluskey_action_peak">Boost 165 Hz</string>
     <string name="pluskey_action_rotate">"Rotazione automatica"</string>
     <string name="pluskey_action_apps">"Apri app"</string>
     <string name="pluskey_note_none">Questo gesto non fa nulla.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Mostra o nasconde l\'overlay GameBar (FPS, temperatura, carico).</string>
     <string name="pluskey_note_bypass">Attiva o disattiva il bypass della ricarica mentre è collegato.</string>
     <string name="pluskey_note_hbm">Luminosità di picco attiva o disattivata. Disattivata mentre One-Pulse PWM è attivo.</string>
-    <string name="pluskey_note_peak">Blocca 165 Hz. Premi di nuovo per tornare a LTPO.</string>
     <string name="pluskey_note_rotate">Blocca o sblocca la rotazione.</string>
     <string name="pluskey_note_apps">Scegli una qualsiasi app. Si apre dopo lo sblocco.</string>
     <string name="pluskey_note_double_wait">La doppia pressione è attiva, quindi una pressione singola attende 300 ms.</string>

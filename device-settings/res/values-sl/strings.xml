@@ -232,7 +232,6 @@
     <string name="pluskey_action_play_pause">Predvajaj / pavza</string>
     <string name="pluskey_action_next_track">"Naslednja skladba"</string>
     <string name="pluskey_action_bypass">Polnjenje z obvodom</string>
-    <string name="pluskey_action_peak">Pospešitev na 165 Hz</string>
     <string name="pluskey_action_rotate">"Samodejno sukanje"</string>
     <string name="pluskey_action_apps">"Odpri aplikacijo"</string>
     <string name="pluskey_note_none">Ta poteza nima učinka.</string>
@@ -251,7 +250,6 @@
     <string name="pluskey_note_gamebar">Prikaže ali skrije prekrivni prikaz GameBar (FPS, temperatura, obremenitev).</string>
     <string name="pluskey_note_bypass">Preklaplja obvoz polnjenja, ko je naprava priključena.</string>
     <string name="pluskey_note_hbm">Vrhunska svetlost vklopljena ali izklopljena. Izklopljena, ko je vklopljen One-Pulse PWM.</string>
-    <string name="pluskey_note_peak">Pripne 165 Hz. Ob ponovnem pritisku se vrnete na LTPO.</string>
     <string name="pluskey_note_rotate">Zaklene ali odklene vrtenje zaslona.</string>
     <string name="pluskey_note_apps">Izberite katero koli aplikacijo. Odpre se po odklepanju.</string>
     <string name="pluskey_note_double_wait">Dvojni pritisk je vklopljen, zato enojni pritisk počaka 300 ms.</string>
