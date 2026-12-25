@@ -19,6 +19,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import org.lineageos.device.settings.ui.screens.BatteryHealthScreen
 import org.lineageos.device.settings.ui.screens.BypassChargingScreen
@@ -50,6 +51,9 @@ fun DeviceSettingsApp(
 ) {
     val navController = rememberNavController()
     val panelRate = rememberPanelRate()
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    val currentRoute = backStackEntry?.destination?.route ?: start.route
+    val isAudioX = currentRoute == DeviceSettingsDest.SoundEffects.route
     BackHandler {
         if (!navController.popBackStack()) onFinish()
     }
@@ -58,6 +62,7 @@ fun DeviceSettingsApp(
             onBack = {
                 if (!navController.popBackStack()) onFinish()
             },
+            audioX = isAudioX,
         ) { padding ->
             NavHost(
                 navController = navController,

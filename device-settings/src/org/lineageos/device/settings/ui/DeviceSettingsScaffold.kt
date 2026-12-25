@@ -47,11 +47,12 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
+import org.lineageos.device.settings.ui.banner.AUDIOX_BANNER_ASPECT
+import org.lineageos.device.settings.ui.banner.BANNER_ASPECT
 import org.lineageos.device.settings.ui.banner.CollapsedBanner
 import org.lineageos.device.settings.ui.banner.LiveBanner
 
-/** Expanded and collapsed banner heights per unit of width. */
-private const val BANNER_ASPECT = 662f / 1080f
+/** Collapsed banner height per unit of width. */
 private const val STRIP_ASPECT = 182f / 1080f
 
 /** 22 units on a 358-wide banner. */
@@ -72,6 +73,7 @@ private val BACK_TOP = 10.dp
 fun DeviceSettingsScaffold(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    audioX: Boolean = false,
     content: @Composable (PaddingValues) -> Unit,
 ) {
     // The default snap is a spring and it overshoots the expanded and collapsed heights.
@@ -83,8 +85,8 @@ fun DeviceSettingsScaffold(
 
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val artWidth = (maxWidth - 32.dp).coerceAtLeast(1.dp)
-        val artHeight = artWidth * BANNER_ASPECT
-        val stripHeight = artWidth * STRIP_ASPECT
+        val artHeight = artWidth * if (audioX) AUDIOX_BANNER_ASPECT else BANNER_ASPECT
+        val stripHeight = if (audioX) artHeight else artWidth * STRIP_ASPECT
         val shape = RoundedCornerShape(artWidth * CORNER)
         val statusPx = WindowInsets.statusBars.getTop(density).toFloat()
         val artHeightPx = with(density) { artHeight.toPx() }
@@ -100,10 +102,16 @@ fun DeviceSettingsScaffold(
         val barHeight = with(density) {
             (expandedPx + scrollBehavior.state.heightOffset).toDp()
         }
-        val expandedAlpha =
+        val expandedAlpha = if (audioX) {
+            1f
+        } else {
             (1f - scrollBehavior.state.collapsedFraction).coerceIn(0f, 1f)
-        val collapsedAlpha =
+        }
+        val collapsedAlpha = if (audioX) {
+            0f
+        } else {
             scrollBehavior.state.collapsedFraction.coerceIn(0f, 1f)
+        }
 
         Scaffold(
             modifier = Modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
@@ -129,22 +137,25 @@ fun DeviceSettingsScaffold(
                     ) {
                         LiveBanner(
                             active = expandedAlpha > 0.01f,
+                            audioX = audioX,
                             modifier = Modifier
                                 .fillMaxSize()
                                 .align(Alignment.TopCenter)
                                 .alpha(expandedAlpha)
                                 .border(1.dp, CARD_EDGE, shape),
                         )
-                        CollapsedBanner(
-                            active = collapsedAlpha > 0.01f,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(stripHeight)
-                                .align(Alignment.TopCenter)
-                                .alpha(collapsedAlpha)
-                                .clip(shape)
-                                .border(1.dp, CARD_EDGE, shape),
-                        )
+                        if (!audioX) {
+                            CollapsedBanner(
+                                active = collapsedAlpha > 0.01f,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(stripHeight)
+                                    .align(Alignment.TopCenter)
+                                    .alpha(collapsedAlpha)
+                                    .clip(shape)
+                                    .border(1.dp, CARD_EDGE, shape),
+                            )
+                        }
                         Surface(
                             onClick = onBack,
                             modifier = Modifier
