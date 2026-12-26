@@ -35,7 +35,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.weight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -314,7 +313,6 @@ private fun HeaderOrganic(state: AudioxState) {
                     .background(
                         Brush.radialGradient(
                             colors = listOf(AxPrimary.copy(alpha = 0.25f), Color.Transparent),
-                            center = Alignment.Center,
                             radius = 60f,
                         )
                     ),
@@ -448,7 +446,7 @@ private fun SoundStageCard(
 }
 
 // ========================================================================
-// Selector de modos
+// Selector de modos (sin .weight(), usa fillMaxWidth)
 // ========================================================================
 @Composable
 private fun ModeSelector(mode: AudioxMode, enabled: Boolean, onSelect: (AudioxMode) -> Unit) {
@@ -461,7 +459,7 @@ private fun ModeSelector(mode: AudioxMode, enabled: Boolean, onSelect: (AudioxMo
                 for (m in row) {
                     ModeCard(m, selected = m == mode, enabled = enabled, onSelect = onSelect)
                 }
-                if (row.size == 1) Spacer(Modifier.weight(1f))
+                if (row.size == 1) Spacer(Modifier.fillMaxWidth())
             }
         }
     }
@@ -477,7 +475,7 @@ private fun RowScope.ModeCard(
     val shape = RoundedCornerShape(26.dp)
     Column(
         modifier = Modifier
-            .weight(1f)
+            .fillMaxWidth()
             .clip(shape)
             .background(if (selected) AxSurfaceElevated else AxSurface)
             .border(
@@ -594,7 +592,7 @@ private fun CustomSection(
                 text = stringResource(R.string.sound_effects_eq_title),
                 style = MaterialTheme.typography.titleMedium,
                 color = AxText,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.fillMaxWidth(),
             )
             Text(
                 text = stringResource(
@@ -746,7 +744,7 @@ private fun IconButton(
 }
 
 // ========================================================================
-// Píldora de vista orgánica
+// Píldora de vista orgánica (sin .weight())
 // ========================================================================
 @Composable
 private fun ViewModePill(
@@ -758,7 +756,7 @@ private fun ViewModePill(
     Surface(
         onClick = onClick,
         modifier = Modifier
-            .weight(1f)
+            .fillMaxWidth()
             .height(52.dp)
             .clip(RoundedCornerShape(16.dp))
             .background(if (isSelected) AxPrimary else AxSurfaceElevated)
@@ -792,7 +790,7 @@ private fun ViewModePill(
 }
 
 // ========================================================================
-// Deslizadores orgánicos verticales
+// Deslizadores orgánicos verticales (sin .weight())
 // ========================================================================
 @Composable
 private fun OrganicSlidersEq(
@@ -811,7 +809,7 @@ private fun OrganicSlidersEq(
     ) {
         gains.forEachIndexed { band, db ->
             Column(
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.fillMaxWidth(),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
@@ -884,7 +882,7 @@ private fun OrganicSlidersEq(
 }
 
 // ========================================================================
-// Botón de ajuste fino orgánico
+// Botón de ajuste fino orgánico (sin .weight())
 // ========================================================================
 @Composable
 private fun FineTuneOrganic(
@@ -895,7 +893,7 @@ private fun FineTuneOrganic(
 ) {
     Box(
         modifier = Modifier
-            .weight(1f)
+            .fillMaxWidth()
             .height(30.dp)
             .clickable(enabled = enabled, onClick = onClick)
             .background(
@@ -963,7 +961,7 @@ private fun InteractiveWaveEq(
 
                             gains.forEachIndexed { index, _ ->
                                 val x = hPad + index * stepX
-                                val gain = dragPoints.value.getOrElse(index) { 0f }
+                                val gain = dragPoints.getOrElse(index) { 0f }
                                 val normalizedGain = (gain / range.toFloat()).coerceIn(-1f, 1f)
                                 val y = centerY - (normalizedGain * halfPlotH)
                                 val dx = offset.x - x
@@ -988,11 +986,11 @@ private fun InteractiveWaveEq(
                                 val y = change.position.y
                                 val normalizedGain = ((centerY - y) / halfPlotH).coerceIn(-1f, 1f)
                                 val snappedGain = (normalizedGain * range.toFloat()).roundToInt().coerceIn(-range, range)
-                                val currentPoints = dragPoints.value
+                                val currentPoints = dragPoints
                                 if (index < currentPoints.size && currentPoints[index] != snappedGain.toFloat()) {
                                     val newPoints = currentPoints.toMutableList()
                                     newPoints[index] = snappedGain.toFloat()
-                                    dragPoints.value = newPoints
+                                    dragPoints = newPoints
                                     onChange(index, snappedGain)
                                     haptic()
                                 }
@@ -1032,13 +1030,13 @@ private fun InteractiveWaveEq(
                 val path = Path()
                 gains.forEachIndexed { index, gain ->
                     val x = hPad + index * stepX
-                    val normalizedGain = (dragPoints.value.getOrElse(index) { gain.toFloat() } / range.toFloat()).coerceIn(-1f, 1f)
+                    val normalizedGain = (dragPoints.getOrElse(index) { gain.toFloat() } / range.toFloat()).coerceIn(-1f, 1f)
                     val y = centerY - (normalizedGain * halfPlotH)
                     if (index == 0) {
                         path.moveTo(x, y)
                     } else {
                         val prevX = hPad + (index - 1) * stepX
-                        val prevGain = dragPoints.value.getOrElse(index - 1) { gains[index - 1].toFloat() }
+                        val prevGain = dragPoints.getOrElse(index - 1) { gains[index - 1].toFloat() }
                         val prevNormalized = (prevGain / range.toFloat()).coerceIn(-1f, 1f)
                         val prevY = centerY - (prevNormalized * halfPlotH)
                         val cpX1 = prevX + stepX * 0.42f
@@ -1070,7 +1068,7 @@ private fun InteractiveWaveEq(
 
                 gains.forEachIndexed { index, gain ->
                     val x = hPad + index * stepX
-                    val currentGain = dragPoints.value.getOrElse(index) { gain.toFloat() }
+                    val currentGain = dragPoints.getOrElse(index) { gain.toFloat() }
                     val normalizedGain = (currentGain / range.toFloat()).coerceIn(-1f, 1f)
                     val y = centerY - (normalizedGain * halfPlotH)
                     val isBeingDragged = draggedIndex == index
@@ -1106,11 +1104,11 @@ private fun InteractiveWaveEq(
                             text = BAND_LABELS.getOrElse(index) { "" },
                             style = MaterialTheme.typography.labelSmall,
                             color = AxTextSecondary.copy(alpha = 0.8f),
-                            modifier = Modifier.weight(1f),
+                            modifier = Modifier.fillMaxWidth(),
                             textAlign = TextAlign.Center,
                         )
                     } else {
-                        Spacer(Modifier.weight(1f))
+                        Spacer(Modifier.fillMaxWidth())
                     }
                 }
             }
@@ -1121,7 +1119,7 @@ private fun InteractiveWaveEq(
             ) {
                 gains.forEachIndexed { band, db ->
                     Column(
-                        modifier = Modifier.weight(1f),
+                        modifier = Modifier.fillMaxWidth(),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(4.dp),
                     ) {
@@ -1149,7 +1147,7 @@ private fun InteractiveWaveEq(
 }
 
 // ========================================================================
-// Band Tuner orgánico
+// Band Tuner orgánico (sin .weight())
 // ========================================================================
 @Composable
 private fun BandTunerOrganic(
@@ -1195,7 +1193,7 @@ private fun BandTunerOrganic(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             BandStepOrganic(
-                icon = ChevronLeft,
+                icon = Icons.Rounded.ChevronLeft,
                 enabled = enabled && index > 0,
                 onClick = { haptic(); selectedIndex = index - 1 },
             )
@@ -1215,7 +1213,7 @@ private fun BandTunerOrganic(
             }
 
             BandStepOrganic(
-                icon = ChevronRight,
+                icon = Icons.Rounded.ChevronRight,
                 enabled = enabled && index < gains.lastIndex,
                 onClick = { haptic(); selectedIndex = index + 1 },
             )
@@ -1272,7 +1270,7 @@ private fun BandStepOrganic(
 }
 
 // ========================================================================
-// Ajuste de banda orgánico
+// Ajuste de banda orgánico (sin .weight())
 // ========================================================================
 @Composable
 private fun BandAdjustOrganic(
@@ -1282,7 +1280,7 @@ private fun BandAdjustOrganic(
 ) {
     Box(
         modifier = Modifier
-            .weight(1f)
+            .fillMaxWidth()
             .height(52.dp)
             .clickable(enabled = enabled, onClick = onClick)
             .background(if (enabled) AxSurfaceElevated else AxSurface.copy(alpha = 0.3f), RoundedCornerShape(16.dp)),
