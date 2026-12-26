@@ -35,11 +35,14 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.weight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.ChevronLeft
+import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.FileDownload
 import androidx.compose.material.icons.rounded.FileUpload
 import androidx.compose.material.icons.rounded.Headphones
@@ -56,7 +59,10 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -99,18 +105,17 @@ import java.io.File
 // ========================================================================
 // PALETA EXCLUSIVA AureON-X — Orgánica, premium, nada estándar
 // ========================================================================
-private val AxBackground = Color(0xFF020305)      // negro abismo
-private val AxSurface = Color(0xFF0A0C14)         // surface profundo
-private val AxSurfaceElevated = Color(0xFF121520) // elevado
-private val AxPrimary = Color(0xFF00F2FF)         // cian neón exclusivo
+private val AxBackground = Color(0xFF020305)
+private val AxSurface = Color(0xFF0A0C14)
+private val AxSurfaceElevated = Color(0xFF121520)
+private val AxPrimary = Color(0xFF00F2FF)
 private val AxPrimarySoft = Color(0xFF00F2FF).copy(alpha = 0.10f)
-private val AxAccent = Color(0xFFBC13FE)          // magenta eléctrico
+private val AxAccent = Color(0xFFBC13FE)
 private val AxAccentSoft = Color(0xFFBC13FE).copy(alpha = 0.10f)
 private val AxText = Color(0xFFFFFFFF)
 private val AxTextSecondary = Color(0xFF8E9AAF)
 private val AxOutline = Color(0xFF1C212C)
 private val AxGlow = Color(0xFF00F2FF).copy(alpha = 0.35f)
-private val AxBandColor = Color(0xFF7C3AED)       // violeta para bandas
 
 private val BAND_LABELS = listOf("31", "62", "125", "250", "500", "1K", "2K", "4K", "8K", "16K")
 
@@ -140,13 +145,9 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
     val spatialBlocks = state.spatial && !state.headphones
     val adjustable = state.available && !spatialBlocks
 
-    val vibrator = remember { context.getSystemService(Context.VIBRATOR_SERVICE) as Vibrator }
-    val haptic = rememberHaptic(vibrator)
+    val vibrator = context.getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
 
-    // Vista del ecualizador: onda orgánica o deslizadores
-    var eqViewMode by remember { mutableStateOf("wave") } // "wave" | "sliders"
-
-    // Diálogos
+    var eqViewMode by remember { mutableStateOf("wave") }
     var showResetBandDialog by remember { mutableStateOf(false) }
     var bandToReset by remember { mutableStateOf<Int?>(null) }
     var showExportDialog by remember { mutableStateOf(false) }
@@ -159,10 +160,8 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
     Column(modifier = Modifier.fillMaxSize().background(
         Brush.linearGradient(colors = listOf(AxBackground, AxSurface))
     )) {
-        // ---------- Header orgánico con banner ----------
         HeaderOrganic(state)
 
-        // ---------- Contenido scrollable ----------
         SettingsScroll(contentPadding) {
             SoundStageCard(state, adjustable, spatialAvailable, spatialBlocks)
 
@@ -197,7 +196,7 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
                     state = state,
                     controller = controller,
                     enabled = adjustable,
-                    haptic = haptic,
+                    vibrator = vibrator,
                     eqViewMode = eqViewMode,
                     onViewModeChange = { eqViewMode = it },
                     onExport = { showExportDialog = true },
@@ -241,22 +240,20 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
             }
         }
 
-        // Diálogo: resetear banda
-        if (showResetBandDialog && bandToReset != null) {
+        if (showResetBandDialog && bandToReset.value != null) {
             BandResetDialog(
-                band = bandToReset!!,
+                band = bandToReset.value!!,
                 gains = state.gains,
                 controller = controller,
-                onDismiss = { showResetBandDialog = false; bandToReset = null },
+                onDismiss = { showResetBandDialog = false; bandToReset.value = null },
                 onConfirm = {
-                    controller.setBand(bandToReset!!, 0)
+                    controller.setBand(bandToReset.value!!, 0)
                     showResetBandDialog = false
-                    bandToReset = null
+                    bandToReset.value = null
                 },
             )
         }
 
-        // Diálogo: exportar preset
         if (showExportDialog) {
             ExportPresetDialog(
                 gains = state.gains,
@@ -266,7 +263,6 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
             )
         }
 
-        // Diálogo: importar preset
         if (showImportDialog) {
             ImportPresetDialog(
                 onDismiss = { showImportDialog = false },
@@ -281,23 +277,16 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
 }
 
 // ========================================================================
-// Haptic feedback helper
+// Haptic feedback helper (no es @Composable, se llama desde @Composable)
 // ========================================================================
-private fun rememberHaptic(vibrator: Vibrator): (() -> Unit) {
-    var lastVibrate by remember { mutableStateOf(0L) }
-    return {
-        val now = System.currentTimeMillis()
-        if (now - lastVibrate > 30) {
-            lastVibrate = now
-            if (vibrator.hasVibrator()) {
-                vibrator.vibrate(15)
-            }
-        }
+private fun hapticFeedback(vibrator: Vibrator) {
+    if (vibrator.hasVibrator()) {
+        vibrator.vibrate(15)
     }
 }
 
 // ========================================================================
-// Header orgánico — banner circular con glow
+// Header orgánico
 // ========================================================================
 @Composable
 private fun HeaderOrganic(state: AudioxState) {
@@ -316,7 +305,6 @@ private fun HeaderOrganic(state: AudioxState) {
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            // Banner del usuario con glow orgánico
             Box(
                 modifier = Modifier
                     .size(100.dp, 100.dp)
@@ -342,7 +330,7 @@ private fun HeaderOrganic(state: AudioxState) {
             }
             Spacer(Modifier.height(14.dp))
             Text(
-                text = stringResource(R.string.app_name),
+                text = "AureON-X",
                 style = MaterialTheme.typography.displaySmall,
                 color = AxText,
                 fontWeight = FontWeight.Bold,
@@ -358,7 +346,7 @@ private fun HeaderOrganic(state: AudioxState) {
 }
 
 // ========================================================================
-// Tarjeta de estado principal — onda de sonido central
+// Tarjeta de estado principal
 // ========================================================================
 @Composable
 private fun SoundStageCard(
@@ -460,7 +448,7 @@ private fun SoundStageCard(
 }
 
 // ========================================================================
-// Selector de modos — tarjetas orgánicas redondeadas
+// Selector de modos
 // ========================================================================
 @Composable
 private fun ModeSelector(mode: AudioxMode, enabled: Boolean, onSelect: (AudioxMode) -> Unit) {
@@ -523,7 +511,7 @@ private fun RowScope.ModeCard(
 }
 
 // ========================================================================
-// Escenas — píldoras orgánicas horizontales
+// Escenas
 // ========================================================================
 @Composable
 private fun SceneRow(scene: AudioxScene, enabled: Boolean, onSelect: (AudioxScene) -> Unit) {
@@ -570,20 +558,22 @@ private fun SceneRow(scene: AudioxScene, enabled: Boolean, onSelect: (AudioxScen
 }
 
 // ========================================================================
-// Sección de ecualizador — diseño orgánico
+// Sección de ecualizador
 // ========================================================================
 @Composable
 private fun CustomSection(
     state: AudioxState,
     controller: AudioxController,
     enabled: Boolean,
-    haptic: () -> Unit,
+    vibrator: Vibrator,
     eqViewMode: String,
     onViewModeChange: (String) -> Unit,
     onExport: () -> Unit,
     onImport: () -> Unit,
     onResetBand: (Int) -> Unit,
 ) {
+    val haptic = { hapticFeedback(vibrator) }
+
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -594,7 +584,6 @@ private fun CustomSection(
             .alpha(if (enabled) 1f else 0.5f),
         verticalArrangement = Arrangement.spacedBy(18.dp),
     ) {
-        // Cabecera
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -644,7 +633,6 @@ private fun CustomSection(
             }
         }
 
-        // Selector de vista — toggle orgánico
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -665,7 +653,6 @@ private fun CustomSection(
             )
         }
 
-        // Presets rápidos — chips orgánicos
         Row(
             modifier = Modifier
                 .horizontalScroll(rememberScrollState())
@@ -698,7 +685,6 @@ private fun CustomSection(
             }
         }
 
-        // Ecualizador según vista
         if (eqViewMode == "wave") {
             InteractiveWaveEq(
                 gains = state.gains,
@@ -717,7 +703,6 @@ private fun CustomSection(
             )
         }
 
-        // Band Tuner orgánico
         BandTunerOrganic(
             gains = state.gains,
             enabled = enabled,
@@ -859,21 +844,19 @@ private fun OrganicSlidersEq(
                             }
                         },
                 ) {
-                    val cx = size.width / 2
-                    val mid = size.height / 2
-                    val y = mid - db / range.toFloat() * (mid - 8.dp.toPx())
-                    drawLine(AxOutline, Offset(cx, 8.dp.toPx()), Offset(cx, size.height - 8.dp.toPx()), 2.dp.toPx())
-                    drawLine(AxPrimary, Offset(cx, mid), Offset(cx, y), 2.dp.toPx())
-                    drawCircle(color = AxPrimary, radius = 6.dp.toPx(), center = Offset(cx, y))
-                    // Glow alrededor del punto
-                    drawCircle(color = AxPrimary.copy(alpha = 0.3f), radius = 10.dp.toPx(), center = Offset(cx, y))
+                    val cx = size.width / 2f
+                    val mid = size.height / 2f
+                    val y = mid - db / range.toFloat() * (mid - 8f)
+                    drawLine(AxOutline, Offset(cx, 8f), Offset(cx, size.height - 8f), 2f)
+                    drawLine(AxPrimary, Offset(cx, mid), Offset(cx, y), 2f)
+                    drawCircle(color = AxPrimary, radius = 6f, center = Offset(cx, y))
+                    drawCircle(color = AxPrimary.copy(alpha = 0.3f), radius = 10f, center = Offset(cx, y))
                 }
                 Text(
                     text = BAND_LABELS.getOrElse(band) { "" },
                     style = MaterialTheme.typography.labelSmall,
                     color = AxTextSecondary,
                 )
-                // Ajuste fino orgánico
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
@@ -936,7 +919,7 @@ private fun FineTuneOrganic(
 }
 
 // ========================================================================
-// Curva de frecuencia orgánica — diseño fluido, no lineal
+// Curva de frecuencia orgánica
 // ========================================================================
 @Composable
 private fun InteractiveWaveEq(
@@ -948,14 +931,13 @@ private fun InteractiveWaveEq(
 ) {
     val range = 12
     val bandCount = gains.size
-    val hPad = 24.dp.toPx()
-    val vPadTop = 30.dp.toPx()
-    val vPadBottom = 56.dp.toPx()
+    val density = LocalContext.current.resources.displayMetrics.density
+    val hPad = (24f * density).toFloat()
+    val vPadTop = (30f * density).toFloat()
+    val vPadBottom = (56f * density).toFloat()
 
     var draggedIndex by remember { mutableStateOf<Int?>(null) }
-    var dragPoints by remember(bandCount) {
-        mutableStateOf(gains.map { it.toFloat() })
-    }
+    var dragPoints by remember { mutableStateOf(gains.map { it.toFloat() }.toMutableList()) }
 
     Box(
         modifier = Modifier
@@ -981,7 +963,7 @@ private fun InteractiveWaveEq(
 
                             gains.forEachIndexed { index, _ ->
                                 val x = hPad + index * stepX
-                                val gain = dragPoints.getOrElse(index) { 0f }
+                                val gain = dragPoints.value.getOrElse(index) { 0f }
                                 val normalizedGain = (gain / range.toFloat()).coerceIn(-1f, 1f)
                                 val y = centerY - (normalizedGain * halfPlotH)
                                 val dx = offset.x - x
@@ -1006,8 +988,11 @@ private fun InteractiveWaveEq(
                                 val y = change.position.y
                                 val normalizedGain = ((centerY - y) / halfPlotH).coerceIn(-1f, 1f)
                                 val snappedGain = (normalizedGain * range.toFloat()).roundToInt().coerceIn(-range, range)
-                                if (index < dragPoints.size && dragPoints[index] != snappedGain.toFloat()) {
-                                    dragPoints = dragPoints.toMutableList().apply { this[index] = snappedGain.toFloat() }
+                                val currentPoints = dragPoints.value
+                                if (index < currentPoints.size && currentPoints[index] != snappedGain.toFloat()) {
+                                    val newPoints = currentPoints.toMutableList()
+                                    newPoints[index] = snappedGain.toFloat()
+                                    dragPoints.value = newPoints
                                     onChange(index, snappedGain)
                                     haptic()
                                 }
@@ -1029,34 +1014,31 @@ private fun InteractiveWaveEq(
             val plotH = (size.height - vPadTop - vPadBottom).coerceAtLeast(1f)
             val centerY = vPadTop + plotH / 2f
             val halfPlotH = plotH / 2f
-            val stepX = plotW / (bandCount - 1).coerceAtLeast(1f).toFloat()
+            val stepX = plotW / (bandCount - 1).coerceAtLeast(1).toFloat()
 
-            // Rejilla sutil
             val gridColor = AxTextSecondary.copy(alpha = 0.06f)
             for (step in listOf(-1f, -0.5f, 0.5f, 1f)) {
                 val y = centerY - step * halfPlotH
-                drawLine(color = gridColor, start = Offset(hPad, y), end = Offset(size.width - hPad, y), strokeWidth = 1.dp.toPx())
+                drawLine(color = gridColor, start = Offset(hPad, y), end = Offset(size.width - hPad, y), strokeWidth = 1f)
             }
-            drawLine(color = gridColor.copy(alpha = 0.3f), start = Offset(hPad, centerY), end = Offset(size.width - hPad, centerY), strokeWidth = 1.dp.toPx())
+            drawLine(color = gridColor.copy(alpha = 0.3f), start = Offset(hPad, centerY), end = Offset(size.width - hPad, centerY), strokeWidth = 1f)
 
-            // Líneas verticales por banda
             for (i in 0 until bandCount) {
                 val x = hPad + i * stepX
-                drawLine(color = gridColor.copy(alpha = 0.04f), start = Offset(x, vPadTop), end = Offset(x, vPadTop + plotH), strokeWidth = 0.5.dp.toPx())
+                drawLine(color = gridColor.copy(alpha = 0.04f), start = Offset(x, vPadTop), end = Offset(x, vPadTop + plotH), strokeWidth = 0.5f)
             }
 
-            // Curva fluida (spline cúbico)
             if (bandCount > 1) {
                 val path = Path()
                 gains.forEachIndexed { index, gain ->
                     val x = hPad + index * stepX
-                    val normalizedGain = (dragPoints.getOrElse(index) { gain.toFloat() } / range.toFloat()).coerceIn(-1f, 1f)
+                    val normalizedGain = (dragPoints.value.getOrElse(index) { gain.toFloat() } / range.toFloat()).coerceIn(-1f, 1f)
                     val y = centerY - (normalizedGain * halfPlotH)
                     if (index == 0) {
                         path.moveTo(x, y)
                     } else {
                         val prevX = hPad + (index - 1) * stepX
-                        val prevGain = dragPoints.getOrElse(index - 1) { gains[index - 1].toFloat() }
+                        val prevGain = dragPoints.value.getOrElse(index - 1) { gains[index - 1].toFloat() }
                         val prevNormalized = (prevGain / range.toFloat()).coerceIn(-1f, 1f)
                         val prevY = centerY - (prevNormalized * halfPlotH)
                         val cpX1 = prevX + stepX * 0.42f
@@ -1065,7 +1047,6 @@ private fun InteractiveWaveEq(
                     }
                 }
 
-                // Relleno orgánico bajo la curva
                 val fillPath = Path().apply {
                     addPath(path)
                     lineTo(hPad + plotW, vPadTop + plotH)
@@ -1081,43 +1062,39 @@ private fun InteractiveWaveEq(
                     )
                 )
 
-                // Línea de curva con gradiente
                 drawPath(
                     path = path,
                     brush = Brush.horizontalGradient(colors = listOf(AxPrimary, AxAccent, AxPrimary)),
-                    style = Stroke(width = 3.5.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round),
+                    style = Stroke(width = 3.5f, cap = StrokeCap.Round, join = StrokeJoin.Round),
                 )
 
-                // Puntos de control orgánicos
                 gains.forEachIndexed { index, gain ->
                     val x = hPad + index * stepX
-                    val currentGain = dragPoints.getOrElse(index) { gain.toFloat() }
+                    val currentGain = dragPoints.value.getOrElse(index) { gain.toFloat() }
                     val normalizedGain = (currentGain / range.toFloat()).coerceIn(-1f, 1f)
                     val y = centerY - (normalizedGain * halfPlotH)
                     val isBeingDragged = draggedIndex == index
 
                     if (isBeingDragged) {
-                        drawLine(color = AxPrimary.copy(alpha = 0.5f), start = Offset(x, centerY), end = Offset(x, y), strokeWidth = 2.dp.toPx())
-                        drawCircle(color = AxPrimary.copy(alpha = 0.2f), radius = 18.dp.toPx(), center = Offset(x, y))
+                        drawLine(color = AxPrimary.copy(alpha = 0.5f), start = Offset(x, centerY), end = Offset(x, y), strokeWidth = 2f)
+                        drawCircle(color = AxPrimary.copy(alpha = 0.2f), radius = 18f, center = Offset(x, y))
                     }
 
-                    drawCircle(color = AxSurfaceElevated, radius = 5.dp.toPx() + 2.dp.toPx(), center = Offset(x, y))
-                    drawCircle(color = if (isBeingDragged) AxPrimary else AxAccent, radius = 5.dp.toPx(), center = Offset(x, y))
+                    drawCircle(color = AxSurfaceElevated, radius = 7f, center = Offset(x, y))
+                    drawCircle(color = if (isBeingDragged) AxPrimary else AxAccent, radius = 5f, center = Offset(x, y))
                     if (isBeingDragged) {
-                        drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(x, y))
+                        drawCircle(color = Color.White, radius = 2.5f, center = Offset(x, y))
                     }
                 }
             }
         }
 
-        // Etiquetas de frecuencia y ajuste fino debajo
         Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(top = 12.dp, horizontal = 4.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            // Etiquetas de frecuencia
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -1138,7 +1115,6 @@ private fun InteractiveWaveEq(
                 }
             }
 
-            // Ajuste fino por banda
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -1173,7 +1149,7 @@ private fun InteractiveWaveEq(
 }
 
 // ========================================================================
-// Band Tuner orgánico — ajuste de una banda a la vez
+// Band Tuner orgánico
 // ========================================================================
 @Composable
 private fun BandTunerOrganic(
@@ -1213,14 +1189,13 @@ private fun BandTunerOrganic(
             )
         }
 
-        // Selector de banda
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically,
         ) {
             BandStepOrganic(
-                icon = androidx.compose.material.icons.rounded.ChevronLeft,
+                icon = ChevronLeft,
                 enabled = enabled && index > 0,
                 onClick = { haptic(); selectedIndex = index - 1 },
             )
@@ -1240,7 +1215,7 @@ private fun BandTunerOrganic(
             }
 
             BandStepOrganic(
-                icon = androidx.compose.material.icons.rounded.ChevronRight,
+                icon = ChevronRight,
                 enabled = enabled && index < gains.lastIndex,
                 onClick = { haptic(); selectedIndex = index + 1 },
             )
@@ -1248,7 +1223,6 @@ private fun BandTunerOrganic(
 
         Spacer(Modifier.height(8.dp))
 
-        // Botones de ajuste fino
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -1277,7 +1251,7 @@ private fun BandTunerOrganic(
 // ========================================================================
 @Composable
 private fun BandStepOrganic(
-    icon: androidx.compose.material.icons.rounded.ImageVector,
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
     enabled: Boolean,
     onClick: () -> Unit,
 ) {
@@ -1550,7 +1524,7 @@ private fun importPresetFromFile(context: Context): IntArray? {
 }
 
 // ========================================================================
-// Analizador de espectro animado — ondas orgánicas
+// Analizador de espectro animado
 // ========================================================================
 @Composable
 private fun Spectrum(active: Boolean, gains: IntArray) {
@@ -1568,25 +1542,24 @@ private fun Spectrum(active: Boolean, gains: IntArray) {
             .height(68.dp),
     ) {
         val bars = 14
-        val gap = 7.dp.toPx()
+        val gap = 7f
         val w = (size.width - gap * (bars - 1)) / bars
         for (i in 0 until bars) {
-            val band = (i * (gains.size - 1) / (bars - 1).toFloat()).roundToInt()
+            val band = (i * (gains.size - 1) / (bars - 1)).roundToInt()
             val tilt = 1f + gains.getOrElse(band) { 0 } / AudioxController.EQ_RANGE_DB.toFloat() * 0.4f
             val wave = 0.5f + 0.5f * sin(phase * (1 + i % 3) + i * 1.0f)
             val shape = 0.4f + 0.6f * sin(Math.PI.toFloat() * (i + 1) / (bars + 1))
-            val h = (size.height * shape * wave * tilt * level).coerceIn(4.dp.toPx(), size.height)
+            val h = (size.height * shape * wave * tilt * level).coerceIn(4f, size.height)
             val x = i * (w + gap)
-            drawRoundRect(AxOutline.copy(alpha = 0.3f), Offset(x, 0f), Size(w, size.height), CornerRadius(w / 2))
-            drawRoundRect(AxPrimary, Offset(x, size.height - h), Size(w, h), CornerRadius(w / 2))
-            // Glow en la punta de cada barra
-            drawRoundRect(AxPrimary.copy(alpha = 0.4f), Offset(x, size.height - h - 2.dp.toPx()), Size(w, 2.dp.toPx()), CornerRadius(1.dp.toPx()))
+            drawRoundRect(AxOutline.copy(alpha = 0.3f), Offset(x, 0f), Size(w, size.height), CornerRadius(w / 2f))
+            drawRoundRect(AxPrimary, Offset(x, size.height - h), Size(w, h), CornerRadius(w / 2f))
+            drawRoundRect(AxPrimary.copy(alpha = 0.4f), Offset(x, size.height - h - 2f), Size(w, 2f), CornerRadius(1f))
         }
     }
 }
 
 // ========================================================================
-// Fila de switch con estilo orgánico
+// Fila de switch
 // ========================================================================
 @Composable
 private fun SwitchRow(
@@ -1612,7 +1585,7 @@ private fun SwitchRow(
 }
 
 // ========================================================================
-// Grupo de toggles con tarjeta orgánica
+// Grupo de toggles
 // ========================================================================
 @Composable
 private fun ToggleGroup(content: @Composable () -> Unit) {
