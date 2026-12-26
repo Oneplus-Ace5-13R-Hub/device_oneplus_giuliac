@@ -85,7 +85,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.android.axion.compose.preferences.PreferenceGroup
 import com.android.axion.compose.preferences.SwitchPreference
-import kotlinx.coroutines.flow.collectAsState
 import kotlin.math.roundToInt
 import kotlin.math.sin
 import org.lineageos.device.settings.R
