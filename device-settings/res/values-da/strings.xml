@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibration og haptik"</string>
     <string name="haptics_vibration_settings_summary">Styrke for ringning, notifikationer og berøring</string>
     <string name="sound_effects_title">Lydeffekter</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Brug AudioX</string>
-    <string name="sound_effects_switch_summary">Når den er slået fra, spiller hovedtelefoner uden AudioX. Højttaleren beholder altid sin egen afstemning.</string>
-    <string name="sound_effects_unavailable">AudioX er ikke tilgængelig</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Brug AureON-X</string>
+    <string name="sound_effects_switch_summary">Når den er slået fra, spiller hovedtelefoner uden AureON-X. Højttaleren beholder altid sin egen afstemning.</string>
+    <string name="sound_effects_unavailable">AureON-X er ikke tilgængelig</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Højttaler</string>
     <string name="sound_effects_headphones">Hovedtelefoner</string>
     <string name="sound_effects_off_headphones">Fra for hovedtelefoner</string>

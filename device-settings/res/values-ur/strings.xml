@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"وائبریشن اور ہیپٹکس"</string>
     <string name="haptics_vibration_settings_summary">رنگ، اطلاع اور ٹچ وائبریشن کی قوت</string>
     <string name="sound_effects_title">آواز کے اثرات</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX استعمال کریں</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X استعمال کریں</string>
     <string name="sound_effects_switch_summary">آف ہونے پر ہیڈ فونز اس کے بغیر چلتے ہیں۔ اسپیکر ہمیشہ اپنی ٹیوننگ برقرار رکھتا ہے۔</string>
-    <string name="sound_effects_unavailable">AudioX دستیاب نہیں ہے</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X دستیاب نہیں ہے</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">اسپیکر</string>
     <string name="sound_effects_headphones">ہیڈ فونز</string>
     <string name="sound_effects_off_headphones">ہیڈ فونز کے لیے آف</string>

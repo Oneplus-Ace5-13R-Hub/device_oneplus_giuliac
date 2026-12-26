@@ -61,11 +61,11 @@
     <string name="haptics_vibration_settings">Asenhez d tririt n umaḍes</string>
     <string name="haptics_vibration_settings_summary">Tazmert n usenhez i usiwel, ilɣa d umaḍes</string>
     <string name="sound_effects_title">Isemda n yimesli</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Seqdec AudioX</string>
-    <string name="sound_effects_switch_summary">Ma insa, amsegdal n timesliwt ad yeddu war AudioX. Amsimɣur usiwel yeṭṭef yal tikkelt aswesten-is.</string>
-    <string name="sound_effects_unavailable">AudioX ur yewjid ara</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Seqdec AureON-X</string>
+    <string name="sound_effects_switch_summary">Ma insa, amsegdal n timesliwt ad yeddu war AureON-X. Amsimɣur usiwel yeṭṭef yal tikkelt aswesten-is.</string>
+    <string name="sound_effects_unavailable">AureON-X ur yewjid ara</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Amsimɣur usiwel</string>
     <string name="sound_effects_headphones">Amsegdal n timesliwt</string>
     <string name="sound_effects_off_headphones">Insa i umsegdal n timesliwt</string>

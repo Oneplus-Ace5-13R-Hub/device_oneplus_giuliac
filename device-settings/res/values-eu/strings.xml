@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Dardara eta teknologia haptikoa"</string>
     <string name="haptics_vibration_settings_summary">Deien, jakinarazpenen eta ukipenen dardararen indarra</string>
     <string name="sound_effects_title">Soinu-efektuak</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Erabili AudioX</string>
-    <string name="sound_effects_switch_summary">Desaktibatuta, aurikularrek AudioX gabe erreproduzitzen dute. Bozgorailuak bere doikuntza mantentzen du beti.</string>
-    <string name="sound_effects_unavailable">AudioX ez dago erabilgarri</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Erabili AureON-X</string>
+    <string name="sound_effects_switch_summary">Desaktibatuta, aurikularrek AureON-X gabe erreproduzitzen dute. Bozgorailuak bere doikuntza mantentzen du beti.</string>
+    <string name="sound_effects_unavailable">AureON-X ez dago erabilgarri</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Bozgorailua</string>
     <string name="sound_effects_headphones">Aurikularrak</string>
     <string name="sound_effects_off_headphones">Desaktibatuta aurikularretan</string>

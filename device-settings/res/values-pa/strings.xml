@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ਥਰਥਰਾਹਟ ਅਤੇ ਹੈਪਟਿਕਸ"</string>
     <string name="haptics_vibration_settings_summary">ਰਿੰਗ, ਸੂਚਨਾ ਅਤੇ ਸਪਰਸ਼ ਥਰਥਰਾਹਟ ਦੀ ਤੀਬਰਤਾ</string>
     <string name="sound_effects_title">ਧੁਨੀ ਪ੍ਰਭਾਵ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ਵਰਤੋ</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ਵਰਤੋ</string>
     <string name="sound_effects_switch_summary">ਬੰਦ ਹੋਣ \'ਤੇ ਹੈੱਡਫ਼ੋਨ ਇਸ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੇ ਹਨ। ਸਪੀਕਰ ਹਮੇਸ਼ਾਂ ਆਪਣੀ ਖੁਦ ਦੀ ਟਿਊਨਿੰਗ ਬਣਾਈ ਰੱਖਦਾ ਹੈ।</string>
-    <string name="sound_effects_unavailable">AudioX ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ਸਪੀਕਰ</string>
     <string name="sound_effects_headphones">ਹੈੱਡਫ਼ੋਨ</string>
     <string name="sound_effects_off_headphones">ਹੈੱਡਫ਼ੋਨਾਂ ਲਈ ਬੰਦ</string>

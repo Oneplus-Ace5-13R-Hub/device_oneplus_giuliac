@@ -17,8 +17,8 @@
             android:theme="@android:style/Theme.Translucent.NoTitleBar"
             android:exported="true" />
 
-        <!-- Launcher entry so AudioX shows up in the app drawer as an app
-             named AudioX with its own icon. -->
+        <!-- Launcher entry so AureON-X shows up in the app drawer as an app
+             named AureON-X with its own icon. -->
         <activity-alias
             android:name=".LauncherActivity"
             android:targetActivity=".AudioXActivity"

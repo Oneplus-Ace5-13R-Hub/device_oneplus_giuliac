@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibrasie en fisiese terugvoer"</string>
     <string name="haptics_vibration_settings_summary">Sterkte vir lui, kennisgewings en aanraking</string>
     <string name="sound_effects_title">Klankeffekte</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Gebruik AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Gebruik AureON-X</string>
     <string name="sound_effects_switch_summary">As dit af is, speel kopfone daarsonder. Die luidspreker behou altyd sy eie afstemming.</string>
-    <string name="sound_effects_unavailable">AudioX is nie beskikbaar nie</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X is nie beskikbaar nie</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Luidspreker</string>
     <string name="sound_effects_headphones">Kopfone</string>
     <string name="sound_effects_off_headphones">Af vir kopfone</string>

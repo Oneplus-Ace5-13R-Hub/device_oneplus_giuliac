@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"การสั่นและการโต้ตอบการสัมผัส"</string>
     <string name="haptics_vibration_settings_summary">ความแรงของเสียงเรียกเข้า การแจ้งเตือน และการสัมผัส</string>
     <string name="sound_effects_title">เอฟเฟกต์เสียง</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">ใช้ AudioX</string>
-    <string name="sound_effects_switch_summary">เมื่อปิด หูฟังจะเล่นเสียงโดยไม่ใช้ AudioX ลำโพงจะคงการปรับจูนของตัวเองไว้เสมอ</string>
-    <string name="sound_effects_unavailable">AudioX ไม่พร้อมใช้งาน</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">ใช้ AureON-X</string>
+    <string name="sound_effects_switch_summary">เมื่อปิด หูฟังจะเล่นเสียงโดยไม่ใช้ AureON-X ลำโพงจะคงการปรับจูนของตัวเองไว้เสมอ</string>
+    <string name="sound_effects_unavailable">AureON-X ไม่พร้อมใช้งาน</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ลำโพง</string>
     <string name="sound_effects_headphones">หูฟัง</string>
     <string name="sound_effects_off_headphones">ปิดสำหรับหูฟัง</string>

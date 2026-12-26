@@ -69,11 +69,11 @@
     <string name="haptics_vibration_settings">Vibrazion e rispueste tatile</string>
     <string name="haptics_vibration_settings_summary">Fuarce di sunarie, notifichis e tocjadis</string>
     <string name="sound_effects_title">Efiets sonôrs</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Dopre AudioX</string>
-    <string name="sound_effects_switch_summary">Se al è disativât, lis scufis a sunin cence AudioX. La casse e ten simpri la sô regolazion.</string>
-    <string name="sound_effects_unavailable">AudioX nol è disponibil</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Dopre AureON-X</string>
+    <string name="sound_effects_switch_summary">Se al è disativât, lis scufis a sunin cence AureON-X. La casse e ten simpri la sô regolazion.</string>
+    <string name="sound_effects_unavailable">AureON-X nol è disponibil</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Casse</string>
     <string name="sound_effects_headphones">Scufis</string>
     <string name="sound_effects_off_headphones">Disativât pes scufis</string>

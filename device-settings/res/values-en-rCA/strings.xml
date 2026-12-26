@@ -33,11 +33,11 @@
     <string name="haptics_vibration_settings">"Vibration and haptics"</string>
     <string name="haptics_vibration_settings_summary">Ring, notification and touch strength</string>
     <string name="sound_effects_title">Sound effects</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Use AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Use AureON-X</string>
     <string name="sound_effects_switch_summary">Off plays headphones without it. The speaker always keeps its own tuning.</string>
-    <string name="sound_effects_unavailable">AudioX isn\'t available</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X isn\'t available</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Speaker</string>
     <string name="sound_effects_headphones">Headphones</string>
     <string name="sound_effects_off_headphones">Off for headphones</string>

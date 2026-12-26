@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Вибрирање и хаптика"</string>
     <string name="haptics_vibration_settings_summary">Јачина вибрације за звоно, обавештења и додир</string>
     <string name="sound_effects_title">Звучни ефекти</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Користи AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Користи AureON-X</string>
     <string name="sound_effects_switch_summary">Када је искључено, слушалице репродукују звук без њега. Звучник увек задржава сопствено подешавање.</string>
-    <string name="sound_effects_unavailable">AudioX није доступан</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X није доступан</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Звучник</string>
     <string name="sound_effects_headphones">Слушалице</string>
     <string name="sound_effects_off_headphones">Искључено за слушалице</string>

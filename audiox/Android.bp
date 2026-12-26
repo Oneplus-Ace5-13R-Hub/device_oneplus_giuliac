@@ -5,7 +5,7 @@
 //
 
 android_app {
-    name: "AudioX",
+    name: "AureON-X",
 
     srcs: ["src/**/*.java"],
     resource_dirs: ["res"],

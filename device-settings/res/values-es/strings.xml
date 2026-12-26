@@ -301,11 +301,11 @@ Mantén presionado para establecer</string>
     <string name="haptics_vibration_settings">"Vibración y vibración al pulsar"</string>
     <string name="haptics_vibration_settings_summary">Intensidad de llamadas, notificaciones y respuesta táctil</string>
     <string name="sound_effects_title">Efectos de sonido</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Usar AudioX</string>
-    <string name="sound_effects_switch_summary">Si lo desactivas, los auriculares suenan sin AudioX. El altavoz siempre mantiene su propio ajuste.</string>
-    <string name="sound_effects_unavailable">AudioX no está disponible</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">AureON-X</string>
+    <string name="sound_effects_switch">Usar AureON-X</string>
+    <string name="sound_effects_switch_summary">Si lo desactivas, los auriculares suenan sin AureON-X. El altavoz siempre mantiene su propio ajuste.</string>
+    <string name="sound_effects_unavailable">AureON-X no está disponible</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Altavoz</string>
     <string name="sound_effects_headphones">Auriculares</string>
     <string name="sound_effects_off_headphones">Desactivado para auriculares</string>
@@ -339,4 +339,28 @@ Mantén presionado para establecer</string>
     <string name="sound_effects_preset_custom">Personalizado</string>
     <string name="sound_effects_spatial_title">"Audio espacial"</string>
     <string name="sound_effects_spatial_summary">Sonido envolvente desde el altavoz del teléfono</string>
+
+    <!-- Equalizer view modes -->
+    <string name="sound_effects_eq_view_curve">Curva</string>
+    <string name="sound_effects_eq_view_sliders">Deslizadores</string>
+    <string name="sound_effects_eq_view_curve_summary">Dibuja tu curva de respuesta de frecuencia</string>
+    <string name="sound_effects_eq_view_sliders_summary">Deslizadores de ganancia precisos por banda</string>
+
+    <!-- Band tuner -->
+    <string name="sound_effects_eq_tuner">Afinador de banda</string>
+    <string name="sound_effects_eq_tuner_desc">Ajuste fino una banda a la vez</string>
+    <string name="sound_effects_eq_band">Banda %d</string>
+    <string name="sound_effects_eq_reset_band">Restablecer banda</string>
+    <string name="sound_effects_eq_decrement">-1 dB</string>
+    <string name="sound_effects_eq_increment">+1 dB</string>
+
+    <!-- Preset import/export -->
+    <string name="sound_effects_eq_export">Exportar preajuste</string>
+    <string name="sound_effects_eq_import">Importar preajuste</string>
+    <string name="sound_effects_eq_save_as">Guardar como…</string>
+    <string name="sound_effects_eq_exported">Preajuste exportado a Descargas</string>
+    <string name="sound_effects_eq_imported">Preajuste importado correctamente</string>
+    <string name="sound_effects_eq_export_failed">Error al exportar el preajuste</string>
+    <string name="sound_effects_eq_import_failed">Error al importar el preajuste</string>
+    <string name="sound_effects_eq_invalid_file">Archivo de preajuste no válido</string>
 </resources>

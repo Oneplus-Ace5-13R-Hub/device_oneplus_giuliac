@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ভাইব্রেশন ও হ্যাপটিক"</string>
     <string name="haptics_vibration_settings_summary">রিং, বিজ্ঞপ্তি ও টাচ ভাইব্রেশনের মাত্রা</string>
     <string name="sound_effects_title">সাউন্ড ইফেক্ট</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ব্যবহার করুন</string>
-    <string name="sound_effects_switch_summary">বন্ধ থাকলে হেডফোনে AudioX ছাড়াই চলে। স্পিকার সবসময় নিজস্ব টিউনিং বজায় রাখে।</string>
-    <string name="sound_effects_unavailable">AudioX উপলভ্য নয়</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ব্যবহার করুন</string>
+    <string name="sound_effects_switch_summary">বন্ধ থাকলে হেডফোনে AureON-X ছাড়াই চলে। স্পিকার সবসময় নিজস্ব টিউনিং বজায় রাখে।</string>
+    <string name="sound_effects_unavailable">AureON-X উপলভ্য নয়</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">স্পিকার</string>
     <string name="sound_effects_headphones">হেডফোন</string>
     <string name="sound_effects_off_headphones">হেডফোনের জন্য বন্ধ</string>

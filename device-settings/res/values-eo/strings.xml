@@ -39,11 +39,11 @@
     <string name="haptics_vibration_settings">Vibrado kaj haptiko</string>
     <string name="haptics_vibration_settings_summary">Vibra forto por sonorado, sciigoj kaj tuŝo</string>
     <string name="sound_effects_title">Sonefektoj</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Uzi AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Uzi AureON-X</string>
     <string name="sound_effects_switch_summary">Malŝaltite, kapaŭskultiloj ludas sen ĝi. La laŭtparolilo ĉiam gardas sian propran agordon.</string>
-    <string name="sound_effects_unavailable">AudioX ne disponeblas</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ne disponeblas</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Laŭtparolilo</string>
     <string name="sound_effects_headphones">Kapaŭskultiloj</string>
     <string name="sound_effects_off_headphones">Malŝaltita por kapaŭskultiloj</string>

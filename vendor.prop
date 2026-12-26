@@ -1,6 +1,6 @@
 # Audio
 # AudioService only creates the Spatializer when this is set. The OPlus
-# AudioX spatializer effect and the "spatial output" mix port are already
+# AureON-X spatializer effect and the "spatial output" mix port are already
 # shipped on this device.
 ro.audio.spatializer_enabled=true
 # Let AudioService follow display rotation for the spatializer.

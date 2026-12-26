@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"震動與觸覺回饋"</string>
     <string name="haptics_vibration_settings_summary">響鈴、通知與觸控震動強度</string>
     <string name="sound_effects_title">音效</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">使用 AudioX</string>
-    <string name="sound_effects_switch_summary">關閉後耳機將不經 AudioX 播放。揚聲器始終保留專屬調校。</string>
-    <string name="sound_effects_unavailable">無法使用 AudioX</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">使用 AureON-X</string>
+    <string name="sound_effects_switch_summary">關閉後耳機將不經 AureON-X 播放。揚聲器始終保留專屬調校。</string>
+    <string name="sound_effects_unavailable">無法使用 AureON-X</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">揚聲器</string>
     <string name="sound_effects_headphones">耳機</string>
     <string name="sound_effects_off_headphones">已針對耳機關閉</string>

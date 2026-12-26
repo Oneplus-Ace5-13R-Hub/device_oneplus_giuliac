@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Pag-vibrate at haptics"</string>
     <string name="haptics_vibration_settings_summary">Lakas ng ring, notification, at pagpindot</string>
     <string name="sound_effects_title">Mga sound effect</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Gamitin ang AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Gamitin ang AureON-X</string>
     <string name="sound_effects_switch_summary">Kapag naka-off, magpe-play ang headphones nang wala ito. Palaging pinapanatili ng speaker ang sarili nitong tuning.</string>
-    <string name="sound_effects_unavailable">Hindi available ang AudioX</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">Hindi available ang AureON-X</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Speaker</string>
     <string name="sound_effects_headphones">Headphones</string>
     <string name="sound_effects_off_headphones">Naka-off para sa headphones</string>

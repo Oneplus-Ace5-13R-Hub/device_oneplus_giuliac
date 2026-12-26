@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Dridhja dhe prekja"</string>
     <string name="haptics_vibration_settings_summary">Fuqia e dridhjes për zilen, njoftimet dhe prekjen</string>
     <string name="sound_effects_title">Efektet zanore</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Përdor AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Përdor AureON-X</string>
     <string name="sound_effects_switch_summary">Kur është joaktiv, kufjet luajnë pa të. Altoparlanti ruan gjithmonë akordimin e vet.</string>
-    <string name="sound_effects_unavailable">AudioX nuk ofrohet</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X nuk ofrohet</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Altoparlanti</string>
     <string name="sound_effects_headphones">Kufjet</string>
     <string name="sound_effects_off_headphones">Joaktiv për kufjet</string>

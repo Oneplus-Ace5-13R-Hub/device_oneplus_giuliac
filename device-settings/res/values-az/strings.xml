@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibrasiya və taktil funksiyalar"</string>
     <string name="haptics_vibration_settings_summary">Zəng, bildiriş və toxunuş vibrasiyasının gücü</string>
     <string name="sound_effects_title">Səs effektləri</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX istifadə edin</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X istifadə edin</string>
     <string name="sound_effects_switch_summary">Deaktiv olduqda qulaqlıqlar onsuz səslənir. Səsucaldan həmişə öz tənzimləməsini saxlayır.</string>
-    <string name="sound_effects_unavailable">AudioX əlçatan deyil</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X əlçatan deyil</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Səsucaldan</string>
     <string name="sound_effects_headphones">Qulaqlıqlar</string>
     <string name="sound_effects_off_headphones">Qulaqlıqlar üçün deaktiv</string>

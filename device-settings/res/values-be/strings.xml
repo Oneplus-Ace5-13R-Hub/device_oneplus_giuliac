@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Вібрацыя і тактыльны водгук"</string>
     <string name="haptics_vibration_settings_summary">Сіла вібрацыі званка, апавяшчэнняў і дотыку</string>
     <string name="sound_effects_title">Гукавыя эфекты</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Выкарыстоўваць AudioX</string>
-    <string name="sound_effects_switch_summary">Калі выключана, навушнікі прайграюць без AudioX. Дынамік заўсёды захоўвае ўласную настройку.</string>
-    <string name="sound_effects_unavailable">AudioX недаступны</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Выкарыстоўваць AureON-X</string>
+    <string name="sound_effects_switch_summary">Калі выключана, навушнікі прайграюць без AureON-X. Дынамік заўсёды захоўвае ўласную настройку.</string>
+    <string name="sound_effects_unavailable">AureON-X недаступны</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Дынамік</string>
     <string name="sound_effects_headphones">Навушнікі</string>
     <string name="sound_effects_off_headphones">Выключана для навушнікаў</string>

@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"কম্পন আৰু হেপ্‌টিক"</string>
     <string name="haptics_vibration_settings_summary">ৰিং, জাননী আৰু স্পৰ্শৰ তীব্ৰতা</string>
     <string name="sound_effects_title">ধ্বনি প্ৰভাৱসমূহ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ব্যৱহাৰ কৰক</string>
-    <string name="sound_effects_switch_summary">অফ কৰিলে হেডফ\'নত AudioX অবিহনে বাজে। স্পীকাৰে সদায় নিজা টিউনিং ৰাখে।</string>
-    <string name="sound_effects_unavailable">AudioX উপলব্ধ নহয়</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ব্যৱহাৰ কৰক</string>
+    <string name="sound_effects_switch_summary">অফ কৰিলে হেডফ\'নত AureON-X অবিহনে বাজে। স্পীকাৰে সদায় নিজা টিউনিং ৰাখে।</string>
+    <string name="sound_effects_unavailable">AureON-X উপলব্ধ নহয়</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">স্পীকাৰ</string>
     <string name="sound_effects_headphones">হেডফ\'ন</string>
     <string name="sound_effects_off_headphones">হেডফ\'নৰ বাবে অফ</string>

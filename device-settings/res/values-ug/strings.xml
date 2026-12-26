@@ -64,11 +64,11 @@
     <string name="haptics_vibration_settings">تىترەش ۋە تېگىش ئىنكاسى</string>
     <string name="haptics_vibration_settings_summary">قوڭغۇراق، ئۇقتۇرۇش ۋە تېگىش كۈچى</string>
     <string name="sound_effects_title">ئاۋاز ئۈنۈمى</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ئىشلىتىش</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ئىشلىتىش</string>
     <string name="sound_effects_switch_summary">تاقالسا تىڭشىغۇچ ئۇنىڭسىز قويىدۇ. ياڭراتقۇ ھەمىشە ئۆزىنىڭ تەڭشىكىنى ساقلايدۇ.</string>
-    <string name="sound_effects_unavailable">AudioX نى ئىشلەتكىلى بولمايدۇ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X نى ئىشلەتكىلى بولمايدۇ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ياڭراتقۇ</string>
     <string name="sound_effects_headphones">تىڭشىغۇچ</string>
     <string name="sound_effects_off_headphones">تىڭشىغۇچ ئۈچۈن تاقاق</string>

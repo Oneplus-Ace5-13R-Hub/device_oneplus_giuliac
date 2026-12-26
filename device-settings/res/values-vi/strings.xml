@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Chế độ rung và phản hồi xúc giác"</string>
     <string name="haptics_vibration_settings_summary">Cường độ đổ chuông, thông báo và chạm</string>
     <string name="sound_effects_title">Hiệu ứng âm thanh</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Dùng AudioX</string>
-    <string name="sound_effects_switch_summary">Khi tắt, tai nghe sẽ phát mà không có AudioX. Loa luôn giữ cách tinh chỉnh riêng.</string>
-    <string name="sound_effects_unavailable">AudioX không khả dụng</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Dùng AureON-X</string>
+    <string name="sound_effects_switch_summary">Khi tắt, tai nghe sẽ phát mà không có AureON-X. Loa luôn giữ cách tinh chỉnh riêng.</string>
+    <string name="sound_effects_unavailable">AureON-X không khả dụng</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Loa</string>
     <string name="sound_effects_headphones">Tai nghe</string>
     <string name="sound_effects_off_headphones">Tắt cho tai nghe</string>

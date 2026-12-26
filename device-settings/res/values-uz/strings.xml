@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Tebranish va teginish"</string>
     <string name="haptics_vibration_settings_summary">Qo‘ng‘iroq, bildirishnoma va teginish kuchi</string>
     <string name="sound_effects_title">Tovush effektlari</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ishlatish</string>
-    <string name="sound_effects_switch_summary">O‘chiq bo‘lsa, quloqliklar AudioX ishlatmasdan ijro etadi. Karnay doim o‘z sozlamasini saqlab qoladi.</string>
-    <string name="sound_effects_unavailable">AudioX mavjud emas</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ishlatish</string>
+    <string name="sound_effects_switch_summary">O‘chiq bo‘lsa, quloqliklar AureON-X ishlatmasdan ijro etadi. Karnay doim o‘z sozlamasini saqlab qoladi.</string>
+    <string name="sound_effects_unavailable">AureON-X mavjud emas</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Karnay</string>
     <string name="sound_effects_headphones">Quloqliklar</string>
     <string name="sound_effects_off_headphones">Quloqliklar uchun o‘chiq</string>

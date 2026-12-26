@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibration und haptisches Feedback"</string>
     <string name="haptics_vibration_settings_summary">Stärke für Klingeln, Benachrichtigungen und Berührung</string>
     <string name="sound_effects_title">Soundeffekte</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX verwenden</string>
-    <string name="sound_effects_switch_summary">Aus: Kopfhörer spielen ohne AudioX. Der Lautsprecher behält immer seine eigene Abstimmung.</string>
-    <string name="sound_effects_unavailable">AudioX ist nicht verfügbar</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X verwenden</string>
+    <string name="sound_effects_switch_summary">Aus: Kopfhörer spielen ohne AureON-X. Der Lautsprecher behält immer seine eigene Abstimmung.</string>
+    <string name="sound_effects_unavailable">AureON-X ist nicht verfügbar</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Lautsprecher</string>
     <string name="sound_effects_headphones">Kopfhörer</string>
     <string name="sound_effects_off_headphones">Aus für Kopfhörer</string>

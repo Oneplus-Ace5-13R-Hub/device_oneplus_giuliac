@@ -410,11 +410,11 @@
 
     <!-- Sound effects -->
     <string name="sound_effects_title">Sound effects</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Use AudioX</string>
+    <string name="sound_effects_summary">AureON-X</string>
+    <string name="sound_effects_switch">Use AureON-X</string>
     <string name="sound_effects_switch_summary">Off plays headphones without it. The speaker always keeps its own tuning.</string>
-    <string name="sound_effects_unavailable">AudioX isn\'t available</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X isn\'t available</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Speaker</string>
     <string name="sound_effects_headphones">Headphones</string>
     <string name="sound_effects_off_headphones">Off for headphones</string>
@@ -433,7 +433,7 @@
     <string name="sound_effects_scene_title">Sound profile</string>
     <string name="sound_effects_scene_auto">Auto</string>
     <string name="sound_effects_boost_title">Enhance speaker sound</string>
-    <string name="sound_effects_boost_summary">Raises the speaker level while AudioX is on</string>
+    <string name="sound_effects_boost_summary">Raises the speaker level while AureON-X is on</string>
     <string name="sound_effects_off_spatial">Paused while spatial audio is on</string>
     <string name="sound_effects_scene_standard">Standard</string>
     <string name="sound_effects_scene_video">Video</string>
@@ -457,6 +457,30 @@
     <string name="sound_effects_spatial_summary">Surround sound from the phone speaker</string>
     <string name="sound_effects_dolby_volume_title">Dolby Volume Leveler</string>
     <string name="sound_effects_dolby_volume_summary">Keeps volume consistent across content</string>
+
+    <!-- Equalizer view modes (LunarisDolby inspired) -->
+    <string name="sound_effects_eq_view_curve">Curve</string>
+    <string name="sound_effects_eq_view_sliders">Sliders</string>
+    <string name="sound_effects_eq_view_curve_summary">Draw your frequency response curve</string>
+    <string name="sound_effects_eq_view_sliders_summary">Precise per-band gain sliders</string>
+
+    <!-- Band tuner -->
+    <string name="sound_effects_eq_tuner">Band Tuner</string>
+    <string name="sound_effects_eq_tuner_desc">Fine-tune one band at a time</string>
+    <string name="sound_effects_eq_band">Band %d</string>
+    <string name="sound_effects_eq_reset_band">Reset band</string>
+    <string name="sound_effects_eq_decrement">-1 dB</string>
+    <string name="sound_effects_eq_increment">+1 dB</string>
+
+    <!-- Preset import/export -->
+    <string name="sound_effects_eq_export">Export preset</string>
+    <string name="sound_effects_eq_import">Import preset</string>
+    <string name="sound_effects_eq_save_as">Save as…</string>
+    <string name="sound_effects_eq_exported">Preset exported to Downloads</string>
+    <string name="sound_effects_eq_imported">Preset imported successfully</string>
+    <string name="sound_effects_eq_export_failed">Failed to export preset</string>
+    <string name="sound_effects_eq_import_failed">Failed to import preset</string>
+    <string name="sound_effects_eq_invalid_file">Invalid preset file</string>
     <string name="aod_low_power_title">Low-power AOD</string>
     <string name="aod_low_power_summary">Let the panel drop to its lowest-power state while Always On Display is showing</string>
     <string name="speaker_cleaner_title">Speaker cleaner</string>

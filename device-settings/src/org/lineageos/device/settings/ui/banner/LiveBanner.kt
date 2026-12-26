@@ -63,7 +63,7 @@ private const val DESIGN_W = 358f
 /** Aspect ratio (width / height) of the banner artwork (1600 x 639). */
 private const val BANNER_IMAGE_ASPECT = 1600f / 639f
 
-/** Height / width aspect ratio of the AudioX banner artwork (1600 x 639). */
+/** Height / width aspect ratio of the AureON-X banner artwork (1600 x 639). */
 internal const val AUDIOX_BANNER_ASPECT = 639f / 1600f
 
 /** Height reserved under the artwork for the gauge row: 6 + 73 + 6 units. */
@@ -94,9 +94,9 @@ private val Tight = TextStyle(
 fun LiveBanner(
     modifier: Modifier = Modifier,
     active: Boolean = true,
-    audioX: Boolean = false,
+    isAureONX: Boolean = false,
 ) {
-    if (audioX) {
+    if (isAureONX) {
         Image(
             painter = painterResource(R.drawable.audiox_banner),
             contentDescription = null,

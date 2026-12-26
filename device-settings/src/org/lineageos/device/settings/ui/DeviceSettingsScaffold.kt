@@ -73,7 +73,7 @@ private val BACK_TOP = 10.dp
 fun DeviceSettingsScaffold(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
-    audioX: Boolean = false,
+    isAureONX: Boolean = false,
     content: @Composable (PaddingValues) -> Unit,
 ) {
     // The default snap is a spring and it overshoots the expanded and collapsed heights.
@@ -85,8 +85,8 @@ fun DeviceSettingsScaffold(
 
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val artWidth = (maxWidth - 32.dp).coerceAtLeast(1.dp)
-        val artHeight = artWidth * if (audioX) AUDIOX_BANNER_ASPECT else BANNER_ASPECT
-        val stripHeight = if (audioX) artHeight else artWidth * STRIP_ASPECT
+        val artHeight = artWidth * if (isAureONX) AUDIOX_BANNER_ASPECT else BANNER_ASPECT
+        val stripHeight = if (isAureONX) artHeight else artWidth * STRIP_ASPECT
         val shape = RoundedCornerShape(artWidth * CORNER)
         val statusPx = WindowInsets.statusBars.getTop(density).toFloat()
         val artHeightPx = with(density) { artHeight.toPx() }
@@ -102,12 +102,12 @@ fun DeviceSettingsScaffold(
         val barHeight = with(density) {
             (expandedPx + scrollBehavior.state.heightOffset).toDp()
         }
-        val expandedAlpha = if (audioX) {
+        val expandedAlpha = if (isAureONX) {
             1f
         } else {
             (1f - scrollBehavior.state.collapsedFraction).coerceIn(0f, 1f)
         }
-        val collapsedAlpha = if (audioX) {
+        val collapsedAlpha = if (isAureONX) {
             0f
         } else {
             scrollBehavior.state.collapsedFraction.coerceIn(0f, 1f)
@@ -137,14 +137,14 @@ fun DeviceSettingsScaffold(
                     ) {
                         LiveBanner(
                             active = expandedAlpha > 0.01f,
-                            audioX = audioX,
+                            isAureONX = isAureONX,
                             modifier = Modifier
                                 .fillMaxSize()
                                 .align(Alignment.TopCenter)
                                 .alpha(expandedAlpha)
                                 .border(1.dp, CARD_EDGE, shape),
                         )
-                        if (!audioX) {
+                        if (!isAureONX) {
                             CollapsedBanner(
                                 active = collapsedAlpha > 0.01f,
                                 modifier = Modifier

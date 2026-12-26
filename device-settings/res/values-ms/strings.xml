@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Getaran &amp; haptik"</string>
     <string name="haptics_vibration_settings_summary">Kekuatan deringan, pemberitahuan dan sentuhan</string>
     <string name="sound_effects_title">Kesan bunyi</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Gunakan AudioX</string>
-    <string name="sound_effects_switch_summary">Apabila dimatikan, fon kepala dimainkan tanpa AudioX. Pembesar suara sentiasa mengekalkan penalaannya sendiri.</string>
-    <string name="sound_effects_unavailable">AudioX tidak tersedia</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Gunakan AureON-X</string>
+    <string name="sound_effects_switch_summary">Apabila dimatikan, fon kepala dimainkan tanpa AureON-X. Pembesar suara sentiasa mengekalkan penalaannya sendiri.</string>
+    <string name="sound_effects_unavailable">AureON-X tidak tersedia</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Pembesar suara</string>
     <string name="sound_effects_headphones">Fon kepala</string>
     <string name="sound_effects_off_headphones">Dimatikan untuk fon kepala</string>

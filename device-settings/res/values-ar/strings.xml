@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"الاهتزاز واللمس"</string>
     <string name="haptics_vibration_settings_summary">قوة الاهتزاز للرنين والإشعارات واللمس</string>
     <string name="sound_effects_title">المؤثرات الصوتية</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">استخدام AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">استخدام AureON-X</string>
     <string name="sound_effects_switch_summary">عند إيقافه، تعمل سماعات الرأس بدونه. ويحتفظ مكبر الصوت دائمًا بضبطه الخاص.</string>
-    <string name="sound_effects_unavailable">AudioX غير متاح</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X غير متاح</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">مكبر الصوت</string>
     <string name="sound_effects_headphones">سماعات الرأس</string>
     <string name="sound_effects_off_headphones">متوقف لسماعات الرأس</string>

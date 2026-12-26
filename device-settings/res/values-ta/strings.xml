@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"அதிர்வு &amp; ஹாப்டிக்ஸ்"</string>
     <string name="haptics_vibration_settings_summary">ரிங், அறிவிப்பு, தொடுதலுக்கான அதிர்வின் வலிமை</string>
     <string name="sound_effects_title">ஒலி விளைவுகள்</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ஐப் பயன்படுத்து</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ஐப் பயன்படுத்து</string>
     <string name="sound_effects_switch_summary">முடக்கினால் ஹெட்ஃபோன்கள் இது இல்லாமல் இயங்கும். ஸ்பீக்கர் எப்போதும் அதன் சொந்த டியூனிங்கை வைத்திருக்கும்.</string>
-    <string name="sound_effects_unavailable">AudioX கிடைக்கவில்லை</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X கிடைக்கவில்லை</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ஸ்பீக்கர்</string>
     <string name="sound_effects_headphones">ஹெட்ஃபோன்கள்</string>
     <string name="sound_effects_off_headphones">ஹெட்ஃபோன்களுக்கு முடக்கப்பட்டுள்ளது</string>

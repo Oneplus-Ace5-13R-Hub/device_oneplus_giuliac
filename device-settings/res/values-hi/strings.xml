@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"वाइब्रेशन और हैप्टिक"</string>
     <string name="haptics_vibration_settings_summary">रिंग, सूचना और टच की तीव्रता</string>
     <string name="sound_effects_title">साउंड इफेक्ट</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX का इस्तेमाल करें</string>
-    <string name="sound_effects_switch_summary">बंद होने पर हेडफ़ोन AudioX के बिना चलते हैं। स्पीकर हमेशा अपनी ट्यूनिंग बनाए रखता है।</string>
-    <string name="sound_effects_unavailable">AudioX उपलब्ध नहीं है</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X का इस्तेमाल करें</string>
+    <string name="sound_effects_switch_summary">बंद होने पर हेडफ़ोन AureON-X के बिना चलते हैं। स्पीकर हमेशा अपनी ट्यूनिंग बनाए रखता है।</string>
+    <string name="sound_effects_unavailable">AureON-X उपलब्ध नहीं है</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">स्पीकर</string>
     <string name="sound_effects_headphones">हेडफ़ोन</string>
     <string name="sound_effects_off_headphones">हेडफ़ोन के लिए बंद</string>

@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"لرزش و لمسی"</string>
     <string name="haptics_vibration_settings_summary">شدت لرزش زنگ، اعلان و لمس</string>
     <string name="sound_effects_title">جلوه‌های صوتی</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">استفاده از AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">استفاده از AureON-X</string>
     <string name="sound_effects_switch_summary">وقتی خاموش باشد، هدفون بدون آن پخش می‌کند. بلندگو همیشه تنظیم صدای خودش را حفظ می‌کند.</string>
-    <string name="sound_effects_unavailable">AudioX در دسترس نیست</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X در دسترس نیست</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">بلندگو</string>
     <string name="sound_effects_headphones">هدفون</string>
     <string name="sound_effects_off_headphones">خاموش برای هدفون</string>

@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibrācija un vibrācija pieskaroties"</string>
     <string name="haptics_vibration_settings_summary">Zvana, paziņojumu un pieskārienu vibrācijas stiprums</string>
     <string name="sound_effects_title">Skaņas efekti</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Izmantot AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Izmantot AureON-X</string>
     <string name="sound_effects_switch_summary">Ja izslēgts, austiņās skaņa tiek atskaņota bez tā. Skaļrunis vienmēr saglabā savu noregulējumu.</string>
-    <string name="sound_effects_unavailable">AudioX nav pieejams</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X nav pieejams</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Skaļrunis</string>
     <string name="sound_effects_headphones">Austiņas</string>
     <string name="sound_effects_off_headphones">Izslēgts austiņām</string>

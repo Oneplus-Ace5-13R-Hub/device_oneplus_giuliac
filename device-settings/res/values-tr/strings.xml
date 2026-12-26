@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Titreşim ve dokunma teknolojisi"</string>
     <string name="haptics_vibration_settings_summary">Zil, bildirim ve dokunma titreşim gücü</string>
     <string name="sound_effects_title">Ses efektleri</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX\'i kullan</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X\'i kullan</string>
     <string name="sound_effects_switch_summary">Kapalıyken kulaklıklar onsuz çalar. Hoparlör her zaman kendi ayarını korur.</string>
-    <string name="sound_effects_unavailable">AudioX kullanılamıyor</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X kullanılamıyor</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Hoparlör</string>
     <string name="sound_effects_headphones">Kulaklık</string>
     <string name="sound_effects_off_headphones">Kulaklık için kapalı</string>

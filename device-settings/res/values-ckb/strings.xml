@@ -75,11 +75,11 @@
     <string name="haptics_vibration_settings">لەرزین و کاردانەوەی دەستلێدان</string>
     <string name="haptics_vibration_settings_summary">هێزی لەرزین بۆ زەنگ، ئاگادارکردنەوە و دەستلێدان</string>
     <string name="sound_effects_title">کاریگەرییە دەنگییەکان</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">بەکارهێنانی AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">بەکارهێنانی AureON-X</string>
     <string name="sound_effects_switch_summary">کە ناچالاک بێت، بیستۆکەکان بەبێ ئەو لێدەدەن. بڵندگۆ هەمیشە ڕێکخستنی تایبەتی خۆی دەپارێزێت.</string>
-    <string name="sound_effects_unavailable">AudioX بەردەست نییە</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X بەردەست نییە</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">بڵندگۆ</string>
     <string name="sound_effects_headphones">بیستۆک</string>
     <string name="sound_effects_off_headphones">ناچالاکە بۆ بیستۆک</string>

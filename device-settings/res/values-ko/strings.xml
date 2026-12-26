@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"진동 및 햅틱"</string>
     <string name="haptics_vibration_settings_summary">벨소리, 알림, 터치 진동 강도</string>
     <string name="sound_effects_title">사운드 효과</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX 사용</string>
-    <string name="sound_effects_switch_summary">끄면 헤드폰에서는 AudioX 없이 재생됩니다. 스피커는 항상 자체 튜닝을 유지합니다.</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X 사용</string>
+    <string name="sound_effects_switch_summary">끄면 헤드폰에서는 AureON-X 없이 재생됩니다. 스피커는 항상 자체 튜닝을 유지합니다.</string>
     <string name="sound_effects_unavailable">AudioX를 사용할 수 없음</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">스피커</string>
     <string name="sound_effects_headphones">헤드폰</string>
     <string name="sound_effects_off_headphones">헤드폰에서 꺼짐</string>

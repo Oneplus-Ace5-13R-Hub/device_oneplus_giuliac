@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"વાઇબ્રેશન અને હેપ્ટિક"</string>
     <string name="haptics_vibration_settings_summary">રિંગ, નોટિફિકેશન અને ટચ વાઇબ્રેશનની તીવ્રતા</string>
     <string name="sound_effects_title">સાઉન્ડ ઇફેક્ટ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
     <string name="sound_effects_switch">AudioXનો ઉપયોગ કરો</string>
     <string name="sound_effects_switch_summary">બંધ હોય ત્યારે હેડફોન તેના વિના વાગે છે. સ્પીકર હંમેશાં પોતાનું ટ્યૂનિંગ જાળવી રાખે છે.</string>
-    <string name="sound_effects_unavailable">AudioX ઉપલબ્ધ નથી</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ઉપલબ્ધ નથી</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">સ્પીકર</string>
     <string name="sound_effects_headphones">હેડફોન</string>
     <string name="sound_effects_off_headphones">હેડફોન માટે બંધ</string>

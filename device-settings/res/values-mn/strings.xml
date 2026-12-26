@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Чичиргээ болон хүртэхүй"</string>
     <string name="haptics_vibration_settings_summary">Хонх, мэдэгдэл, хүрэлтийн чичиргээний хүч</string>
     <string name="sound_effects_title">Дууны эффект</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ашиглах</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ашиглах</string>
     <string name="sound_effects_switch_summary">Унтраавал чихэвч үүнгүйгээр тоглуулна. Чанга яригч үргэлж өөрийн тохируулгыг хадгална.</string>
-    <string name="sound_effects_unavailable">AudioX боломжгүй байна</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X боломжгүй байна</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Чанга яригч</string>
     <string name="sound_effects_headphones">Чихэвч</string>
     <string name="sound_effects_off_headphones">Чихэвчид унтраалттай</string>

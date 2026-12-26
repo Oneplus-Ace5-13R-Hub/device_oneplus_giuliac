@@ -35,11 +35,11 @@
     <string name="haptics_vibration_settings">Geter jeung haptik</string>
     <string name="haptics_vibration_settings_summary">Kakuatan dering, béwara, jeung toél</string>
     <string name="sound_effects_title">Éfék sora</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Paké AudioX</string>
-    <string name="sound_effects_switch_summary">Upami pareum, headphone muter tanpa AudioX. Spiker salawasna ngajaga setélanana sorangan.</string>
-    <string name="sound_effects_unavailable">AudioX teu sayogi</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Paké AureON-X</string>
+    <string name="sound_effects_switch_summary">Upami pareum, headphone muter tanpa AureON-X. Spiker salawasna ngajaga setélanana sorangan.</string>
+    <string name="sound_effects_unavailable">AureON-X teu sayogi</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Spiker</string>
     <string name="sound_effects_headphones">Headphone</string>
     <string name="sound_effects_off_headphones">Pareum pikeun headphone</string>

@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ვიბრაცია და შეხებისადმი მგრძნობელობა"</string>
     <string name="haptics_vibration_settings_summary">ზარის, შეტყობინებებისა და შეხების სიძლიერე</string>
     <string name="sound_effects_title">ხმის ეფექტები</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX-ის გამოყენება</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X-ის გამოყენება</string>
     <string name="sound_effects_switch_summary">გამორთვისას ყურსასმენები მის გარეშე უკრავს. დინამიკი ყოველთვის საკუთარ პარამეტრებს ინარჩუნებს.</string>
-    <string name="sound_effects_unavailable">AudioX მიუწვდომელია</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X მიუწვდომელია</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">დინამიკი</string>
     <string name="sound_effects_headphones">ყურსასმენები</string>
     <string name="sound_effects_off_headphones">გამორთულია ყურსასმენებისთვის</string>

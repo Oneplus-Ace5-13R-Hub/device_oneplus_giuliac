@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Rezgés és haptikus visszajelzés"</string>
     <string name="haptics_vibration_settings_summary">Csengés, értesítés és érintés rezgéserőssége</string>
     <string name="sound_effects_title">Hangeffektusok</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX használata</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X használata</string>
     <string name="sound_effects_switch_summary">Kikapcsolva a fejhallgató nélküle szól. A hangszóró mindig megtartja a saját hangolását.</string>
-    <string name="sound_effects_unavailable">Az AudioX nem érhető el</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">Az AureON-X nem érhető el</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Hangszóró</string>
     <string name="sound_effects_headphones">Fejhallgató</string>
     <string name="sound_effects_off_headphones">Fejhallgatón kikapcsolva</string>

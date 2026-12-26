@@ -36,11 +36,11 @@
     <string name="haptics_vibration_settings">Тибрәнү һәм тактиль эффектлар</string>
     <string name="haptics_vibration_settings_summary">Шалтырату, белдерү һәм кагылу көче</string>
     <string name="sound_effects_title">Тавыш эффектлары</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX куллану</string>
-    <string name="sound_effects_switch_summary">Сүндерелгәндә колакчыннар AudioX-сыз уйный. Динамик һәрвакыт үз көйләнешен саклый.</string>
-    <string name="sound_effects_unavailable">AudioX кулланып булмый</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X куллану</string>
+    <string name="sound_effects_switch_summary">Сүндерелгәндә колакчыннар AureON-X-сыз уйный. Динамик һәрвакыт үз көйләнешен саклый.</string>
+    <string name="sound_effects_unavailable">AureON-X кулланып булмый</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Динамик</string>
     <string name="sound_effects_headphones">Колакчыннар</string>
     <string name="sound_effects_off_headphones">Колакчыннар өчен сүндерелгән</string>

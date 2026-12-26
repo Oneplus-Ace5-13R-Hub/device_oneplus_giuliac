@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Ukudlidliza nama-haptic"</string>
     <string name="haptics_vibration_settings_summary">Amandla okukhala, ezaziso nawokuthinta</string>
     <string name="sound_effects_title">Imiphumela yomsindo</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Sebenzisa i-AudioX</string>
-    <string name="sound_effects_switch_summary">Uma kuvaliwe, ama-headphone adlala ngaphandle kwe-AudioX. Isipikha sihlala sigcina ukulungiswa kwaso.</string>
-    <string name="sound_effects_unavailable">I-AudioX ayitholakali</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Sebenzisa i-AureON-X</string>
+    <string name="sound_effects_switch_summary">Uma kuvaliwe, ama-headphone adlala ngaphandle kwe-AureON-X. Isipikha sihlala sigcina ukulungiswa kwaso.</string>
+    <string name="sound_effects_unavailable">I-AureON-X ayitholakali</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Isipikha</string>
     <string name="sound_effects_headphones">Ama-headphone</string>
     <string name="sound_effects_off_headphones">Kuvaliwe kuma-headphone</string>

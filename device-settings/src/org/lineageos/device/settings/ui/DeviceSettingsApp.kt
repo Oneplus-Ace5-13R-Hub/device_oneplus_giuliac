@@ -53,7 +53,7 @@ fun DeviceSettingsApp(
     val panelRate = rememberPanelRate()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route ?: start.route
-    val isAudioX = currentRoute == DeviceSettingsDest.SoundEffects.route
+    val isAureONX = currentRoute == DeviceSettingsDest.SoundEffects.route
     BackHandler {
         if (!navController.popBackStack()) onFinish()
     }
@@ -62,7 +62,7 @@ fun DeviceSettingsApp(
             onBack = {
                 if (!navController.popBackStack()) onFinish()
             },
-            audioX = isAudioX,
+            isAureONX = isAureONX,
         ) { padding ->
             NavHost(
                 navController = navController,

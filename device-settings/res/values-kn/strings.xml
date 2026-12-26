@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ವೈಬ್ರೇಷನ್‌ ಮತ್ತು ಹ್ಯಾಪ್ಟಿಕ್ಸ್"</string>
     <string name="haptics_vibration_settings_summary">ರಿಂಗ್, ನೋಟಿಫಿಕೇಶನ್ ಮತ್ತು ಸ್ಪರ್ಶದ ತೀವ್ರತೆ</string>
     <string name="sound_effects_title">ಧ್ವನಿ ಪರಿಣಾಮಗಳು</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ಬಳಸಿ</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ಬಳಸಿ</string>
     <string name="sound_effects_switch_summary">ಆಫ್ ಮಾಡಿದರೆ, ಹೆಡ್‌ಫೋನ್‌ಗಳು ಅದು ಇಲ್ಲದೆ ಪ್ಲೇ ಆಗುತ್ತವೆ. ಸ್ಪೀಕರ್ ಯಾವಾಗಲೂ ತನ್ನದೇ ಆದ ಟ್ಯೂನಿಂಗ್ ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ.</string>
-    <string name="sound_effects_unavailable">AudioX ಲಭ್ಯವಿಲ್ಲ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ಸ್ಪೀಕರ್</string>
     <string name="sound_effects_headphones">ಹೆಡ್‌ಫೋನ್‌ಗಳು</string>
     <string name="sound_effects_off_headphones">ಹೆಡ್‌ಫೋನ್‌ಗಳಿಗೆ ಆಫ್ ಆಗಿದೆ</string>

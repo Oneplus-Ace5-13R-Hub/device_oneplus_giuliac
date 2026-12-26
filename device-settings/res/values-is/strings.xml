@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Titringur og snertisvörun"</string>
     <string name="haptics_vibration_settings_summary">Styrkur hringingar, tilkynninga og snertingar</string>
     <string name="sound_effects_title">Hljóðbrellur</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Nota AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Nota AureON-X</string>
     <string name="sound_effects_switch_summary">Þegar slökkt er á því spila heyrnartól án þess. Hátalarinn heldur alltaf eigin stillingu.</string>
-    <string name="sound_effects_unavailable">AudioX er ekki í boði</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X er ekki í boði</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Hátalari</string>
     <string name="sound_effects_headphones">Heyrnartól</string>
     <string name="sound_effects_off_headphones">Slökkt fyrir heyrnartól</string>

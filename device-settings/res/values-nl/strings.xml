@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Trillen en haptische technologie"</string>
     <string name="haptics_vibration_settings_summary">Sterkte voor bellen, meldingen en aanraking</string>
     <string name="sound_effects_title">Geluidseffecten</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX gebruiken</string>
-    <string name="sound_effects_switch_summary">Uit: de koptelefoon speelt zonder AudioX. De luidspreker houdt altijd zijn eigen afstemming.</string>
-    <string name="sound_effects_unavailable">AudioX is niet beschikbaar</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X gebruiken</string>
+    <string name="sound_effects_switch_summary">Uit: de koptelefoon speelt zonder AureON-X. De luidspreker houdt altijd zijn eigen afstemming.</string>
+    <string name="sound_effects_unavailable">AureON-X is niet beschikbaar</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Luidspreker</string>
     <string name="sound_effects_headphones">Koptelefoon</string>
     <string name="sound_effects_off_headphones">Uit voor koptelefoon</string>

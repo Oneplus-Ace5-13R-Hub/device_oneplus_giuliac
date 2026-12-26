@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Mtetemo na miguso"</string>
     <string name="haptics_vibration_settings_summary">Nguvu ya mtetemo wa mlio, arifa na mguso</string>
     <string name="sound_effects_title">Athari za sauti</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Tumia AudioX</string>
-    <string name="sound_effects_switch_summary">Ikizimwa, vipokea sauti vya kichwani hucheza bila AudioX. Spika huhifadhi urekebishaji wake kila wakati.</string>
-    <string name="sound_effects_unavailable">AudioX haipatikani</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Tumia AureON-X</string>
+    <string name="sound_effects_switch_summary">Ikizimwa, vipokea sauti vya kichwani hucheza bila AureON-X. Spika huhifadhi urekebishaji wake kila wakati.</string>
+    <string name="sound_effects_unavailable">AureON-X haipatikani</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Spika</string>
     <string name="sound_effects_headphones">Vipokea sauti vya kichwani</string>
     <string name="sound_effects_off_headphones">Imezimwa kwa vipokea sauti vya kichwani</string>

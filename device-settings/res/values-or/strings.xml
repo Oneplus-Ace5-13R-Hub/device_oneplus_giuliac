@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ଭାଇବ୍ରେସନ ଓ ହାପଟିକ୍ସ"</string>
     <string name="haptics_vibration_settings_summary">ରିଂ, ବିଜ୍ଞପ୍ତି ଓ ଟଚ୍ ଭାଇବ୍ରେସନର ଶକ୍ତି</string>
     <string name="sound_effects_title">ସାଉଣ୍ଡ ଇଫେକ୍ଟ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ବ୍ୟବହାର କରନ୍ତୁ</string>
-    <string name="sound_effects_switch_summary">ବନ୍ଦ ଥିଲେ ହେଡଫୋନ AudioX ବିନା ଚାଲେ। ସ୍ପିକର ସର୍ବଦା ନିଜର ଟ୍ୟୁନିଂ ରଖେ।</string>
-    <string name="sound_effects_unavailable">AudioX ଉପଲବ୍ଧ ନାହିଁ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="sound_effects_switch_summary">ବନ୍ଦ ଥିଲେ ହେଡଫୋନ AureON-X ବିନା ଚାଲେ। ସ୍ପିକର ସର୍ବଦା ନିଜର ଟ୍ୟୁନିଂ ରଖେ।</string>
+    <string name="sound_effects_unavailable">AureON-X ଉପଲବ୍ଧ ନାହିଁ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ସ୍ପିକର</string>
     <string name="sound_effects_headphones">ହେଡଫୋନ</string>
     <string name="sound_effects_off_headphones">ହେଡଫୋନ ପାଇଁ ବନ୍ଦ</string>

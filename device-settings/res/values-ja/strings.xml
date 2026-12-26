@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"バイブレーションとハプティクス"</string>
     <string name="haptics_vibration_settings_summary">着信、通知、タッチの強さ</string>
     <string name="sound_effects_title">サウンド効果</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX を使用</string>
-    <string name="sound_effects_switch_summary">OFF にすると、ヘッドフォンは AudioX なしで再生されます。スピーカーは常に独自のチューニングを保ちます。</string>
-    <string name="sound_effects_unavailable">AudioX は利用できません</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X を使用</string>
+    <string name="sound_effects_switch_summary">OFF にすると、ヘッドフォンは AureON-X なしで再生されます。スピーカーは常に独自のチューニングを保ちます。</string>
+    <string name="sound_effects_unavailable">AureON-X は利用できません</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">スピーカー</string>
     <string name="sound_effects_headphones">ヘッドフォン</string>
     <string name="sound_effects_off_headphones">ヘッドフォンでは OFF</string>

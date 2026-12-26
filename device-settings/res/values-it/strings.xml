@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibrazione e feedback aptico"</string>
     <string name="haptics_vibration_settings_summary">Intensità di suoneria, notifiche e tocco</string>
     <string name="sound_effects_title">Effetti sonori</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Usa AudioX</string>
-    <string name="sound_effects_switch_summary">Se disattivato, gli auricolari suonano senza AudioX. L\'altoparlante mantiene sempre la propria calibrazione.</string>
-    <string name="sound_effects_unavailable">AudioX non è disponibile</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Usa AureON-X</string>
+    <string name="sound_effects_switch_summary">Se disattivato, gli auricolari suonano senza AureON-X. L\'altoparlante mantiene sempre la propria calibrazione.</string>
+    <string name="sound_effects_unavailable">AureON-X non è disponibile</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Altoparlante</string>
     <string name="sound_effects_headphones">Auricolari</string>
     <string name="sound_effects_off_headphones">Disattivato per gli auricolari</string>

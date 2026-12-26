@@ -71,11 +71,11 @@
     <string name="haptics_vibration_settings">Dirgrynu a haptigau</string>
     <string name="haptics_vibration_settings_summary">Cryfder dirgrynu ar gyfer canu, hysbysiadau a chyffwrdd</string>
     <string name="sound_effects_title">Effeithiau sain</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Defnyddio AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Defnyddio AureON-X</string>
     <string name="sound_effects_switch_summary">Pan fydd i ffwrdd, mae clustffonau\'n chwarae hebddo. Mae\'r seinydd bob amser yn cadw ei diwnio ei hun.</string>
-    <string name="sound_effects_unavailable">Nid yw AudioX ar gael</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">Nid yw AureON-X ar gael</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Seinydd</string>
     <string name="sound_effects_headphones">Clustffonau</string>
     <string name="sound_effects_off_headphones">I ffwrdd ar gyfer clustffonau</string>

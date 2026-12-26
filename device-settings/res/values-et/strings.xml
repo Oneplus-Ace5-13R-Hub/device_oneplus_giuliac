@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibreerimine ja värintagasiside"</string>
     <string name="haptics_vibration_settings_summary">Helina, märguannete ja puudutuste tugevus</string>
     <string name="sound_effects_title">Heliefektid</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Kasuta AudioX-i</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Kasuta AureON-X-i</string>
     <string name="sound_effects_switch_summary">Kui see on väljas, mängivad kõrvaklapid ilma selleta. Kõlar säilitab alati oma häälestuse.</string>
-    <string name="sound_effects_unavailable">AudioX pole saadaval</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X pole saadaval</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Kõlar</string>
     <string name="sound_effects_headphones">Kõrvaklapid</string>
     <string name="sound_effects_off_headphones">Kõrvaklappide jaoks väljas</string>

@@ -63,9 +63,9 @@
     <string name="haptics_vibration_settings">Вибрация и виброотклик</string>
     <string name="haptics_vibration_settings_summary">Сила вибрации для звонков, уведомлений и касаний</string>
     <string name="sound_effects_title">Звуковые эффекты</string>
-    <string name="sound_effects_switch">Использовать AudioX</string>
+    <string name="sound_effects_switch">Использовать AureON-X</string>
     <string name="sound_effects_switch_summary">Если выключено, наушники звучат без него. Динамик всегда сохраняет собственную настройку.</string>
-    <string name="sound_effects_unavailable">AudioX недоступен</string>
+    <string name="sound_effects_unavailable">AureON-X недоступен</string>
     <string name="sound_effects_speaker">Динамик</string>
     <string name="sound_effects_headphones">Наушники</string>
     <string name="sound_effects_off_headphones">Выключено для наушников</string>

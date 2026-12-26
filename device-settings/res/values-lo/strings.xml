@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ການສັ່ນເຕືອນ ແລະ ການສຳຜັດ"</string>
     <string name="haptics_vibration_settings_summary">ຄວາມແຮງຂອງສຽງໂທ, ການແຈ້ງເຕືອນ ແລະ ການສຳຜັດ</string>
     <string name="sound_effects_title">ເອັບເຟັກສຽງ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">ໃຊ້ AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">ໃຊ້ AureON-X</string>
     <string name="sound_effects_switch_summary">ເມື່ອປິດ, ຫູຟັງຈະຫຼິ້ນໂດຍບໍ່ມີມັນ. ລຳໂພງຈະຮັກສາການປັບແຕ່ງຂອງຕົນເອງສະເໝີ.</string>
-    <string name="sound_effects_unavailable">AudioX ບໍ່ພ້ອມໃຊ້ງານ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ບໍ່ພ້ອມໃຊ້ງານ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ລຳໂພງ</string>
     <string name="sound_effects_headphones">ຫູຟັງ</string>
     <string name="sound_effects_off_headphones">ປິດສຳລັບຫູຟັງ</string>

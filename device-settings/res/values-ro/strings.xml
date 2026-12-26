@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibrații și feedback tactil"</string>
     <string name="haptics_vibration_settings_summary">Intensitatea vibrațiilor pentru sonerie, notificări și atingere</string>
     <string name="sound_effects_title">Efecte sonore</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Folosește AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Folosește AureON-X</string>
     <string name="sound_effects_switch_summary">Când e dezactivat, căștile redau fără el. Difuzorul își păstrează mereu propria reglare.</string>
-    <string name="sound_effects_unavailable">AudioX nu este disponibil</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X nu este disponibil</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Difuzor</string>
     <string name="sound_effects_headphones">Căști</string>
     <string name="sound_effects_off_headphones">Dezactivat pentru căști</string>

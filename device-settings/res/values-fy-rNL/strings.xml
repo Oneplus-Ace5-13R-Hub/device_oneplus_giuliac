@@ -52,11 +52,11 @@
     <string name="haptics_vibration_settings">Trilje en haptyk</string>
     <string name="haptics_vibration_settings_summary">Trilsterkte foar belje, notifikaasjes en oanreitsjen</string>
     <string name="sound_effects_title">Lûdseffekten</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX brûke</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X brûke</string>
     <string name="sound_effects_switch_summary">As it út stiet, spylje koptelefoans sûnder. De lûdsprekker hâldt altyd syn eigen ôfstimming.</string>
-    <string name="sound_effects_unavailable">AudioX is net beskikber</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X is net beskikber</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Lûdsprekker</string>
     <string name="sound_effects_headphones">Koptelefoans</string>
     <string name="sound_effects_off_headphones">Ut foar koptelefoans</string>

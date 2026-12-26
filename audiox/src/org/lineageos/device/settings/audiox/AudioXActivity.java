@@ -14,7 +14,7 @@ import android.util.Log;
 import android.widget.Toast;
 
 /**
- * Launcher entry for AudioX. Opens the full AudioX controls provided by
+ * Launcher entry for AureON-X. Opens the full AureON-X controls provided by
  * DeviceSettings instead of creating a competing AudioEffect instance.
  */
 public class AudioXActivity extends Activity {
@@ -33,7 +33,7 @@ public class AudioXActivity extends Activity {
         try {
             startActivity(intent);
         } catch (ActivityNotFoundException | SecurityException e) {
-            Log.e(TAG, "Unable to open the AudioX settings screen", e);
+            Log.e(TAG, "Unable to open the AureON-X settings screen", e);
             Toast.makeText(this, R.string.not_available, Toast.LENGTH_LONG).show();
         }
         finish();

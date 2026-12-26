@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibrácie a hmatová odozva"</string>
     <string name="haptics_vibration_settings_summary">Sila vibrácií pri zvonení, upozorneniach a dotyku</string>
     <string name="sound_effects_title">Zvukové efekty</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Používať AudioX</string>
-    <string name="sound_effects_switch_summary">Po vypnutí hrajú slúchadlá bez AudioX. Reproduktor si vždy zachová vlastné ladenie.</string>
-    <string name="sound_effects_unavailable">AudioX nie je k dispozícii</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Používať AureON-X</string>
+    <string name="sound_effects_switch_summary">Po vypnutí hrajú slúchadlá bez AureON-X. Reproduktor si vždy zachová vlastné ladenie.</string>
+    <string name="sound_effects_unavailable">AureON-X nie je k dispozícii</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Reproduktor</string>
     <string name="sound_effects_headphones">Slúchadlá</string>
     <string name="sound_effects_off_headphones">Vypnuté pre slúchadlá</string>

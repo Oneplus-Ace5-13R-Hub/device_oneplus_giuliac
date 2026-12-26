@@ -71,11 +71,11 @@
     <string name="haptics_vibration_settings">Creathadh agus haptaic</string>
     <string name="haptics_vibration_settings_summary">Neart glaonna, fógraí agus tadhaill</string>
     <string name="sound_effects_title">Maisíochtaí fuaime</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Úsáid AudioX</string>
-    <string name="sound_effects_switch_summary">Nuair atá sé as, seinneann na cluasáin gan AudioX. Coinníonn an callaire a thiúnáil féin i gcónaí.</string>
-    <string name="sound_effects_unavailable">Níl AudioX ar fáil</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Úsáid AureON-X</string>
+    <string name="sound_effects_switch_summary">Nuair atá sé as, seinneann na cluasáin gan AureON-X. Coinníonn an callaire a thiúnáil féin i gcónaí.</string>
+    <string name="sound_effects_unavailable">Níl AureON-X ar fáil</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Callaire</string>
     <string name="sound_effects_headphones">Cluasáin</string>
     <string name="sound_effects_off_headphones">As do chluasáin</string>

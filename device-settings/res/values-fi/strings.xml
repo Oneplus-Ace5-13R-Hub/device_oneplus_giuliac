@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Värinä ja haptinen palaute"</string>
     <string name="haptics_vibration_settings_summary">Soiton, ilmoitusten ja kosketuksen voimakkuus</string>
     <string name="sound_effects_title">Äänitehosteet</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Käytä AudioX:ää</string>
-    <string name="sound_effects_switch_summary">Kun pois päältä, kuulokkeet toistavat ilman AudioX:ää. Kaiutin säilyttää aina oman virityksensä.</string>
-    <string name="sound_effects_unavailable">AudioX ei ole käytettävissä</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Käytä AureON-X:ää</string>
+    <string name="sound_effects_switch_summary">Kun pois päältä, kuulokkeet toistavat ilman AureON-X:ää. Kaiutin säilyttää aina oman virityksensä.</string>
+    <string name="sound_effects_unavailable">AureON-X ei ole käytettävissä</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Kaiutin</string>
     <string name="sound_effects_headphones">Kuulokkeet</string>
     <string name="sound_effects_off_headphones">Pois päältä kuulokkeille</string>

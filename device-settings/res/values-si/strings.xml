@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"කම්පනය සහ ස්පර්ශ"</string>
     <string name="haptics_vibration_settings_summary">නාද, දැනුම්දීම් සහ ස්පර්ශ කම්පන ප්‍රබලතාව</string>
     <string name="sound_effects_title">ශබ්ද ප්‍රයෝග</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX භාවිතා කරන්න</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X භාවිතා කරන්න</string>
     <string name="sound_effects_switch_summary">අක්‍රිය විට හෙඩ්ෆෝන් එය නොමැතිව වාදනය වේ. ස්පීකරය සැමවිටම තමන්ගේම සුසර කිරීම රඳවා ගනී.</string>
-    <string name="sound_effects_unavailable">AudioX ලබා ගත නොහැක</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ලබා ගත නොහැක</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ස්පීකරය</string>
     <string name="sound_effects_headphones">හෙඩ්ෆෝන්</string>
     <string name="sound_effects_off_headphones">හෙඩ්ෆෝන් සඳහා අක්‍රියයි</string>

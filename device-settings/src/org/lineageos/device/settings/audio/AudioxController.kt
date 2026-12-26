@@ -298,7 +298,7 @@ class AudioxController private constructor(private val context: Context) {
         effect = try {
             AudioxEffect(PRIORITY)
         } catch (e: RuntimeException) {
-            Log.e(TAG, "Failed to create AudioX", e)
+            Log.e(TAG, "Failed to create AureON-X", e)
             handler.postDelayed({
                 if (effect == null) {
                     recreate()
@@ -450,7 +450,7 @@ class AudioxController private constructor(private val context: Context) {
             if (!s.headphones) sendRotation(e)
             sendBtType(e)
         } catch (ex: RuntimeException) {
-            Log.w(TAG, "Failed to apply AudioX", ex)
+            Log.w(TAG, "Failed to apply AureON-X", ex)
         }
         pushSpatializer()
     }

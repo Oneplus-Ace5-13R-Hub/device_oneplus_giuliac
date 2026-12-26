@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Թրթռոց և հապտիկ արձագանք"</string>
     <string name="haptics_vibration_settings_summary">Զանգի, ծանուցումների և հպման թրթռոցի ուժգնություն</string>
     <string name="sound_effects_title">Ձայնային էֆեկտներ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Օգտագործել AudioX-ը</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Օգտագործել AureON-X-ը</string>
     <string name="sound_effects_switch_summary">Անջատված լինելու դեպքում ականջակալներն աշխատում են առանց դրա։ Բարձրախոսը միշտ պահպանում է իր սեփական կարգավորումը։</string>
-    <string name="sound_effects_unavailable">AudioX-ը հասանելի չէ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X-ը հասանելի չէ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Բարձրախոս</string>
     <string name="sound_effects_headphones">Ականջակալներ</string>
     <string name="sound_effects_off_headphones">Անջատված է ականջակալների համար</string>

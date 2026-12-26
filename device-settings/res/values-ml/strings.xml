@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"വെെബ്രേഷനും സ്പർശനവും"</string>
     <string name="haptics_vibration_settings_summary">റിംഗ്, അറിയിപ്പ്, സ്‌പർശനം എന്നിവയുടെ ശക്തി</string>
     <string name="sound_effects_title">ശബ്‌ദ ഇഫക്റ്റുകൾ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX ഉപയോഗിക്കുക</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X ഉപയോഗിക്കുക</string>
     <string name="sound_effects_switch_summary">ഓഫാക്കിയാൽ ഹെഡ്ഫോണുകൾ ഇതില്ലാതെ പ്ലേ ചെയ്യും. സ്പീക്കർ എപ്പോഴും സ്വന്തം ട്യൂണിംഗ് നിലനിർത്തും.</string>
-    <string name="sound_effects_unavailable">AudioX ലഭ്യമല്ല</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X ലഭ്യമല്ല</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">സ്പീക്കർ</string>
     <string name="sound_effects_headphones">ഹെഡ്ഫോണുകൾ</string>
     <string name="sound_effects_off_headphones">ഹെഡ്ഫോണുകൾക്ക് ഓഫാണ്</string>

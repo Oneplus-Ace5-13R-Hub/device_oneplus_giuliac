@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Δόνηση και απτική λειτουργία"</string>
     <string name="haptics_vibration_settings_summary">Ένταση δόνησης για κλήσεις, ειδοποιήσεις και αφή</string>
     <string name="sound_effects_title">Ηχητικά εφέ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Χρήση AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Χρήση AureON-X</string>
     <string name="sound_effects_switch_summary">Όταν είναι ανενεργό, τα ακουστικά παίζουν χωρίς αυτό. Το ηχείο διατηρεί πάντα τη δική του ρύθμιση.</string>
-    <string name="sound_effects_unavailable">Το AudioX δεν είναι διαθέσιμο</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">Το AureON-X δεν είναι διαθέσιμο</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Ηχείο</string>
     <string name="sound_effects_headphones">Ακουστικά</string>
     <string name="sound_effects_off_headphones">Ανενεργό για ακουστικά</string>

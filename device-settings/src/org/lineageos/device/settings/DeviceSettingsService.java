@@ -178,7 +178,7 @@ public class DeviceSettingsService extends Service {
         try {
             AudioxController.getInstance(this).start();
         } catch (Exception e) {
-            Log.e(TAG, "Failed to start AudioX", e);
+            Log.e(TAG, "Failed to start AureON-X", e);
         }
     }
 

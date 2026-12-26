@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"တုန်ခါမှုနှင့် ထိတွေ့တုံ့ပြန်မှုများ"</string>
     <string name="haptics_vibration_settings_summary">ဖုန်းမြည်ခြင်း၊ အကြောင်းကြားချက်နှင့် ထိတွေ့မှု ပြင်းအား</string>
     <string name="sound_effects_title">အသံအထူးပြုလုပ်ချက်များ</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX သုံးရန်</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X သုံးရန်</string>
     <string name="sound_effects_switch_summary">ပိတ်ထားလျှင် နားကြပ်များသည် ၎င်းမပါဘဲ ဖွင့်သည်။ စပီကာသည် ၎င်း၏ ကိုယ်ပိုင် ချိန်ညှိမှုကို အမြဲ ထိန်းထားသည်။</string>
-    <string name="sound_effects_unavailable">AudioX မရနိုင်ပါ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X မရနိုင်ပါ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">စပီကာ</string>
     <string name="sound_effects_headphones">နားကြပ်</string>
     <string name="sound_effects_off_headphones">နားကြပ်အတွက် ပိတ်ထားသည်</string>

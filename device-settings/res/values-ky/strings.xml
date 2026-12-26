@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Дирилдөө жана сенсорлор"</string>
     <string name="haptics_vibration_settings_summary">Шыңгыр, билдирме жана басуу дирилдөөсүнүн күчү</string>
     <string name="sound_effects_title">Үн эффекттери</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX колдонуу</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X колдонуу</string>
     <string name="sound_effects_switch_summary">Өчүрүлгөндө кулакчындар аны колдонбой ойнотот. Динамик дайыма өз жөндөөсүн сактайт.</string>
-    <string name="sound_effects_unavailable">AudioX жеткиликсиз</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X жеткиликсиз</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Динамик</string>
     <string name="sound_effects_headphones">Кулакчын</string>
     <string name="sound_effects_off_headphones">Кулакчын үчүн өчүк</string>

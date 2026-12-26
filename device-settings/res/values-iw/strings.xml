@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"רטט ומשוב פיזי"</string>
     <string name="haptics_vibration_settings_summary">עוצמת הרטט לצלצול, להתראות ולמגע</string>
     <string name="sound_effects_title">אפקטים קוליים</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">שימוש ב-AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">שימוש ב-AureON-X</string>
     <string name="sound_effects_switch_summary">כשהאפשרות כבויה, האוזניות מנגנות בלעדיו. הרמקול תמיד שומר על הכוונון שלו.</string>
-    <string name="sound_effects_unavailable">AudioX לא זמין</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X לא זמין</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">רמקול</string>
     <string name="sound_effects_headphones">אוזניות</string>
     <string name="sound_effects_off_headphones">כבוי לאוזניות</string>

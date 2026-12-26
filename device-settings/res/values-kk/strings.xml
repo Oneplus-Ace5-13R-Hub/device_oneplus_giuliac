@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Діріл және хептика"</string>
     <string name="haptics_vibration_settings_summary">Қоңырау, хабарландыру және түрту дірілінің күші</string>
     <string name="sound_effects_title">Дыбыстық әсерлер</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">AudioX пайдалану</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">AureON-X пайдалану</string>
     <string name="sound_effects_switch_summary">Өшірулі болса, құлақаспап онсыз ойнатады. Динамик әрқашан өз баптауын сақтайды.</string>
-    <string name="sound_effects_unavailable">AudioX қолжетімсіз</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X қолжетімсіз</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Динамик</string>
     <string name="sound_effects_headphones">Құлақаспап</string>
     <string name="sound_effects_off_headphones">Құлақаспап үшін өшірулі</string>

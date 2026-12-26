@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ንዝረት እና ረቂቅ ንዝረት"</string>
     <string name="haptics_vibration_settings_summary">የጥሪ፣ የማሳወቂያ እና የንክኪ ንዝረት ጥንካሬ</string>
     <string name="sound_effects_title">የድምፅ ውጤቶች</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
     <string name="sound_effects_switch">AudioXን ይጠቀሙ</string>
-    <string name="sound_effects_switch_summary">ሲጠፋ የጆሮ ማዳመጫዎች ያለ AudioX ያጫውታሉ። ድምፅ ማጉያው ሁልጊዜ የራሱን ቅኝት ይይዛል።</string>
-    <string name="sound_effects_unavailable">AudioX አይገኝም</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_switch_summary">ሲጠፋ የጆሮ ማዳመጫዎች ያለ AureON-X ያጫውታሉ። ድምፅ ማጉያው ሁልጊዜ የራሱን ቅኝት ይይዛል።</string>
+    <string name="sound_effects_unavailable">AureON-X አይገኝም</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ድምፅ ማጉያ</string>
     <string name="sound_effects_headphones">የጆሮ ማዳመጫዎች</string>
     <string name="sound_effects_off_headphones">ለጆሮ ማዳመጫዎች ጠፍቷል</string>

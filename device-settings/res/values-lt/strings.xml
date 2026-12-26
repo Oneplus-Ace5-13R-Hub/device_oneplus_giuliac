@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"Vibravimas ir lietimo technologija"</string>
     <string name="haptics_vibration_settings_summary">Skambučių, pranešimų ir lietimo vibravimo stiprumas</string>
     <string name="sound_effects_title">Garso efektai</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Naudoti AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Naudoti AureON-X</string>
     <string name="sound_effects_switch_summary">Išjungus ausinės groja be jo. Garsiakalbis visada išlaiko savo derinimą.</string>
-    <string name="sound_effects_unavailable">AudioX nepasiekiamas</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_unavailable">AureON-X nepasiekiamas</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Garsiakalbis</string>
     <string name="sound_effects_headphones">Ausinės</string>
     <string name="sound_effects_off_headphones">Išjungta ausinėms</string>

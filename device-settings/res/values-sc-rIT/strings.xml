@@ -69,11 +69,11 @@
     <string name="haptics_vibration_settings">Vibratzione e risposta tàtile</string>
     <string name="haptics_vibration_settings_summary">Intensidade de soneria, notìficas e tocu</string>
     <string name="sound_effects_title">Efetos de àudio</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">Imprea AudioX</string>
-    <string name="sound_effects_switch_summary">Si est istudadu, is auricolares sonant sena AudioX. S\'altoparlante mantenet semper sa calibradura sua.</string>
-    <string name="sound_effects_unavailable">AudioX no est a disponimentu</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">Imprea AureON-X</string>
+    <string name="sound_effects_switch_summary">Si est istudadu, is auricolares sonant sena AureON-X. S\'altoparlante mantenet semper sa calibradura sua.</string>
+    <string name="sound_effects_unavailable">AureON-X no est a disponimentu</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">Altoparlante</string>
     <string name="sound_effects_headphones">Auricolares</string>
     <string name="sound_effects_off_headphones">Istudadu pro is auricolares</string>

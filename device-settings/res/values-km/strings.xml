@@ -300,11 +300,11 @@
     <string name="haptics_vibration_settings">"ការ​ញ័រ និងការប៉ះ"</string>
     <string name="haptics_vibration_settings_summary">កម្លាំងរោទ៍ ការជូនដំណឹង និងការប៉ះ</string>
     <string name="sound_effects_title">បែបផែនសំឡេង</string>
-    <string name="sound_effects_summary">OnePlus AudioX</string>
-    <string name="sound_effects_switch">ប្រើ AudioX</string>
-    <string name="sound_effects_switch_summary">នៅពេលបិទ កាសចាក់ដោយគ្មាន AudioX។ ឧបករណ៍បំពងសំឡេងតែងតែរក្សាការកែសម្រួលផ្ទាល់ខ្លួនរបស់វា។</string>
-    <string name="sound_effects_unavailable">AudioX មិនអាចប្រើបានទេ</string>
-    <string name="sound_effects_stage_label">AudioX</string>
+    <string name="sound_effects_summary">OnePlus AureON-X</string>
+    <string name="sound_effects_switch">ប្រើ AureON-X</string>
+    <string name="sound_effects_switch_summary">នៅពេលបិទ កាសចាក់ដោយគ្មាន AureON-X។ ឧបករណ៍បំពងសំឡេងតែងតែរក្សាការកែសម្រួលផ្ទាល់ខ្លួនរបស់វា។</string>
+    <string name="sound_effects_unavailable">AureON-X មិនអាចប្រើបានទេ</string>
+    <string name="sound_effects_stage_label">AureON-X</string>
     <string name="sound_effects_speaker">ឧបករណ៍បំពងសំឡេង</string>
     <string name="sound_effects_headphones">កាស</string>
     <string name="sound_effects_off_headphones">បិទសម្រាប់កាស</string>
