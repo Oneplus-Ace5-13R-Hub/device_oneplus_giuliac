@@ -240,16 +240,16 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
             }
         }
 
-        if (showResetBandDialog && bandToReset.value != null) {
+        if (showResetBandDialog && bandToReset != null) {
             BandResetDialog(
-                band = bandToReset.value!!,
+                band = bandToReset!!,
                 gains = state.gains,
                 controller = controller,
-                onDismiss = { showResetBandDialog = false; bandToReset.value = null },
+                onDismiss = { showResetBandDialog = false; bandToReset = null },
                 onConfirm = {
-                    controller.setBand(bandToReset.value!!, 0)
+                    controller.setBand(bandToReset!!, 0)
                     showResetBandDialog = false
-                    bandToReset.value = null
+                    bandToReset = null
                 },
             )
         }
@@ -277,7 +277,7 @@ fun SoundEffectsScreen(contentPadding: PaddingValues) {
 }
 
 // ========================================================================
-// Haptic feedback helper (no es @Composable, se llama desde @Composable)
+// Haptic feedback helper (no es @Composable)
 // ========================================================================
 private fun hapticFeedback(vibrator: Vibrator) {
     if (vibrator.hasVibrator()) {
@@ -1092,7 +1092,7 @@ private fun InteractiveWaveEq(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(top = 12.dp, horizontal = 4.dp),
+                .padding(vertical = 12.dp, horizontal = 4.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Row(
@@ -1545,7 +1545,7 @@ private fun Spectrum(active: Boolean, gains: IntArray) {
         val gap = 7f
         val w = (size.width - gap * (bars - 1)) / bars
         for (i in 0 until bars) {
-            val band = (i * (gains.size - 1) / (bars - 1)).roundToInt()
+            val band = (i * (gains.size - 1) / (bars - 1)).toInt()
             val tilt = 1f + gains.getOrElse(band) { 0 } / AudioxController.EQ_RANGE_DB.toFloat() * 0.4f
             val wave = 0.5f + 0.5f * sin(phase * (1 + i % 3) + i * 1.0f)
             val shape = 0.4f + 0.6f * sin(Math.PI.toFloat() * (i + 1) / (bars + 1))
