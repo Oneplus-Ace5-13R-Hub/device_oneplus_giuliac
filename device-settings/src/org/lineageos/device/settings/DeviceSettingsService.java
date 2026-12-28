@@ -23,7 +23,6 @@ import android.util.Log;
 import androidx.annotation.Nullable;
 import androidx.preference.PreferenceManager;
 
-import org.lineageos.device.settings.audio.AudioxController;
 import org.lineageos.device.settings.bypasschrg.BypassChargingController;
 import org.lineageos.device.settings.bypasschrg.BypassChargingManager;
 import org.lineageos.device.settings.display.AodBrightnessController;
@@ -88,7 +87,6 @@ public class DeviceSettingsService extends Service {
         initializeGameBar();
         initializeRefreshRate();
         initializeHapticRingtones();
-        initializeAudiox();
     }
 
     private void initializeAodBrightness() {
@@ -171,14 +169,6 @@ public class DeviceSettingsService extends Service {
             if (Constants.DEBUG) Log.i(TAG, "GameBar initialized");
         } catch (Exception e) {
             Log.e(TAG, "Failed to initialize GameBar", e);
-        }
-    }
-
-    private void initializeAudiox() {
-        try {
-            AudioxController.getInstance(this).start();
-        } catch (Exception e) {
-            Log.e(TAG, "Failed to start AudioX", e);
         }
     }
 

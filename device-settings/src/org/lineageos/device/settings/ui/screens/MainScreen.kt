@@ -20,7 +20,6 @@ import android.util.Log
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -41,7 +40,6 @@ import org.lineageos.device.settings.display.HbmController
 import org.lineageos.device.settings.display.LowPowerAodController
 import org.lineageos.device.settings.display.PwmController
 import org.lineageos.device.settings.display.SunlightBoostController
-import org.lineageos.device.settings.audio.AudioxController
 import org.lineageos.device.settings.battery.BatteryHealth
 import org.lineageos.device.settings.fastcharge.FastChargeController
 import org.lineageos.device.settings.haptics.HapticProfile
@@ -65,7 +63,6 @@ fun MainScreen(
     onOpenRefresh: () -> Unit,
     onOpenGameBar: () -> Unit,
     onOpenHaptics: () -> Unit,
-    onOpenSoundEffects: () -> Unit,
     onOpenSpeakerCleaner: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -101,8 +98,6 @@ fun MainScreen(
     var hapticProfile by remember { mutableStateOf(HapticProfile.get()) }
     val batterySupported = remember { BatteryHealth.supported }
     var batteryInfo by remember { mutableStateOf(BatteryHealth.read()) }
-    val audiox = remember { AudioxController.getInstance(context) }
-    val audioxState = audiox.state.collectAsState().value
 
     fun syncHbmPwm() {
         var pwmEnabled = pwmController.isPwmEnabled
@@ -246,16 +241,6 @@ fun MainScreen(
         }
 
         PreferenceGroup(title = stringResource(R.string.sound_haptics_category_title)) {
-            if (audiox.available) {
-                item {
-                    ClickablePreference(
-                        title = stringResource(R.string.sound_effects_title),
-                        summary = stringResource(audioxState.mode.title),
-                        customIcon = { PrefIcon(R.drawable.ic_sound_effects) },
-                        onClick = onOpenSoundEffects,
-                    )
-                }
-            }
             item {
                 ClickablePreference(
                     title = stringResource(R.string.haptics_title),

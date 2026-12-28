@@ -19,6 +19,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import org.lineageos.device.settings.ui.screens.BatteryHealthScreen
 import org.lineageos.device.settings.ui.screens.BypassChargingScreen
@@ -26,7 +27,6 @@ import org.lineageos.device.settings.ui.screens.GameBarSettingsScreen
 import org.lineageos.device.settings.ui.screens.HapticsScreen
 import org.lineageos.device.settings.ui.screens.MainScreen
 import org.lineageos.device.settings.ui.screens.RefreshRateScreen
-import org.lineageos.device.settings.ui.screens.SoundEffectsScreen
 import org.lineageos.device.settings.ui.screens.SpeakerCleanerScreen
 
 private val PageIn = fadeIn(tween(200))
@@ -38,7 +38,6 @@ enum class DeviceSettingsDest(val route: String) {
     Refresh("refresh"),
     GameBar("gamebar"),
     Haptics("haptics"),
-    SoundEffects("sound_effects"),
     BatteryHealth("battery_health"),
     SpeakerCleaner("speaker_cleaner"),
 }
@@ -53,7 +52,9 @@ fun DeviceSettingsApp(
     BackHandler {
         if (!navController.popBackStack()) onFinish()
     }
-    CompositionLocalProvider(LocalPanelRate provides panelRate) {
+    CompositionLocalProvider(
+        LocalPanelRate provides panelRate,
+    ) {
         DeviceSettingsScaffold(
             onBack = {
                 if (!navController.popBackStack()) onFinish()
@@ -82,9 +83,6 @@ fun DeviceSettingsApp(
                         onOpenRefresh = { navController.navigate(DeviceSettingsDest.Refresh.route) },
                         onOpenGameBar = { navController.navigate(DeviceSettingsDest.GameBar.route) },
                         onOpenHaptics = { navController.navigate(DeviceSettingsDest.Haptics.route) },
-                        onOpenSoundEffects = {
-                            navController.navigate(DeviceSettingsDest.SoundEffects.route)
-                        },
                         onOpenSpeakerCleaner = {
                             navController.navigate(DeviceSettingsDest.SpeakerCleaner.route)
                         },
@@ -104,9 +102,6 @@ fun DeviceSettingsApp(
                 }
                 composable(DeviceSettingsDest.Haptics.route) {
                     HapticsScreen(contentPadding = padding)
-                }
-                composable(DeviceSettingsDest.SoundEffects.route) {
-                    SoundEffectsScreen(contentPadding = padding)
                 }
                 composable(DeviceSettingsDest.SpeakerCleaner.route) {
                     SpeakerCleanerScreen(contentPadding = padding)

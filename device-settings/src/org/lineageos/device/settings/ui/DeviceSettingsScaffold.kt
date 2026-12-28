@@ -47,11 +47,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
+import org.lineageos.device.settings.ui.banner.BANNER_ASPECT
 import org.lineageos.device.settings.ui.banner.CollapsedBanner
 import org.lineageos.device.settings.ui.banner.LiveBanner
 
-/** Expanded and collapsed banner heights per unit of width. */
-private const val BANNER_ASPECT = 662f / 1080f
+/** Collapsed banner height per unit of width. */
 private const val STRIP_ASPECT = 182f / 1080f
 
 /** 22 units on a 358-wide banner. */
@@ -100,10 +100,8 @@ fun DeviceSettingsScaffold(
         val barHeight = with(density) {
             (expandedPx + scrollBehavior.state.heightOffset).toDp()
         }
-        val expandedAlpha =
-            (1f - scrollBehavior.state.collapsedFraction).coerceIn(0f, 1f)
-        val collapsedAlpha =
-            scrollBehavior.state.collapsedFraction.coerceIn(0f, 1f)
+        val expandedAlpha = (1f - scrollBehavior.state.collapsedFraction).coerceIn(0f, 1f)
+        val collapsedAlpha = scrollBehavior.state.collapsedFraction.coerceIn(0f, 1f)
 
         Scaffold(
             modifier = Modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
